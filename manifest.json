@@ -1,0 +1,16 @@
+{
+  "name": "DentaGest V3 - Correcciones V&V",
+  "id": "1564872319048234513",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  },
+  "parameterOnly": false
+}
