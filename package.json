@@ -1,0 +1,15 @@
+{
+  "name": "dentagest-analisis-estatico",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DentaGest V3 (plugin de Figma) analizado con ESLint para la práctica de análisis estático de V&V",
+  "scripts": {
+    "lint": "eslint code.js",
+    "lint:json": "eslint code.js -f json -o reportes/eslint.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0"
+  }
+}
