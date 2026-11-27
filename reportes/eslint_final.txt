@@ -1,0 +1,238 @@
+
+F:\Documentos UTEQ\Tareas materias\VV\Analisis estatico\DentaGest\code.js
+    5:11   warning  Async arrow function has a complexity of 11. Maximum allowed is 10    complexity
+    8:49   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   19:19   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   21:1    warning  This line has a length of 236. Maximum allowed is 120                 max-len
+   21:1    warning  Function 'rect' has too many parameters (9). Maximum allowed is 5     max-params
+   21:49   warning  This line has 13 statements. Maximum allowed is 1                     max-statements-per-line
+   21:53   warning  'z' is never reassigned. Use 'const' instead                          prefer-const
+   22:1    warning  This line has a length of 254. Maximum allowed is 120                 max-len
+   22:1    warning  Function 'frame' has too many parameters (9). Maximum allowed is 5    max-params
+   22:50   warning  This line has 14 statements. Maximum allowed is 1                     max-statements-per-line
+   22:54   warning  'z' is never reassigned. Use 'const' instead                          prefer-const
+   23:1    warning  Function 'text' has too many parameters (10). Maximum allowed is 5    max-params
+   24:5    warning  'z' is never reassigned. Use 'const' instead                          prefer-const
+   24:26   warning  This line has 13 statements. Maximum allowed is 1                     max-statements-per-line
+   26:25   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   27:1    warning  Function 'button' has too many parameters (9). Maximum allowed is 5   max-params
+   27:75   warning  This line has 7 statements. Maximum allowed is 1                      max-statements-per-line
+   27:216  warning  'bg' is never reassigned. Use 'const' instead                         prefer-const
+   27:219  warning  'fg' is never reassigned. Use 'const' instead                         prefer-const
+   27:259  warning  'f' is never reassigned. Use 'const' instead                          prefer-const
+   28:1    warning  Function 'pill' has too many parameters (6). Maximum allowed is 5     max-params
+   28:44   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+   28:181  warning  'bg' is never reassigned. Use 'const' instead                         prefer-const
+   28:184  warning  'fg' is never reassigned. Use 'const' instead                         prefer-const
+   29:1    warning  Function 'panel' has too many parameters (6). Maximum allowed is 5    max-params
+   29:33   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   30:1    warning  Function 'field' has too many parameters (7). Maximum allowed is 5    max-params
+   30:1    warning  Function 'field' has a complexity of 17. Maximum allowed is 10        complexity
+   32:5    warning  'box' is never reassigned. Use 'const' instead                        prefer-const
+   39:24   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   40:1    warning  Function 'cell' has too many parameters (6). Maximum allowed is 5     max-params
+   40:40   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   41:1    warning  Function 'message' has too many parameters (6). Maximum allowed is 5  max-params
+   41:42   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+   43:31   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   45:16   warning  This line has 10 statements. Maximum allowed is 1                     max-statements-per-line
+   45:20   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+   46:44   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+   47:24   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+   47:28   warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+   47:43   warning  'n' is never reassigned. Use 'const' instead                          prefer-const
+   48:20   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   49:51   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+   51:1    warning  Function 'login' has a complexity of 11. Maximum allowed is 10        complexity
+   52:16   warning  This line has 9 statements. Maximum allowed is 1                      max-statements-per-line
+   52:20   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+   53:48   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+   54:29   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   56:69   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   58:75   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   60:9    warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   71:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+   72:42   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   73:52   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   74:56   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   76:36   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   77:128  warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   78:32   warning  Arrow function has a complexity of 11. Maximum allowed is 10          complexity
+   78:35   warning  This line has 11 statements. Maximum allowed is 1                     max-statements-per-line
+   78:39   warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+   78:159  warning  'paid' is never reassigned. Use 'const' instead                       prefer-const
+   78:280  warning  't' is never reassigned. Use 'const' instead                          prefer-const
+   78:282  warning  Do not nest ternary expressions                                       no-nested-ternary
+   78:342  warning  Do not nest ternary expressions                                       no-nested-ternary
+   82:27   warning  This line has 8 statements. Maximum allowed is 1                      max-statements-per-line
+   82:232  warning  'otherSent' is never reassigned. Use 'const' instead                  prefer-const
+   82:274  warning  'reminderTarget' is never reassigned. Use 'const' instead             prefer-const
+   82:308  warning  Do not nest ternary expressions                                       no-nested-ternary
+   83:23   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   85:8    warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+   86:1    warning  Function 'reminder' has a complexity of 13. Maximum allowed is 10     complexity
+   86:55   warning  This line has 13 statements. Maximum allowed is 1                     max-statements-per-line
+   86:59   warning  'name' is never reassigned. Use 'const' instead                       prefer-const
+   86:110  warning  't' is never reassigned. Use 'const' instead                          prefer-const
+   86:146  warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+   86:691  warning  Do not nest ternary expressions                                       no-nested-ternary
+   86:824  warning  Do not nest ternary expressions                                       no-nested-ternary
+   87:36   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   88:59   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   89:46   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+   92:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+   94:57   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   95:40   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+   96:74   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+   98:26   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+   98:30   warning  'mins' is never reassigned. Use 'const' instead                       prefer-const
+   98:46   warning  'h' is never reassigned. Use 'const' instead                          prefer-const
+   98:68   warning  'm' is never reassigned. Use 'const' instead                          prefer-const
+   98:82   warning  't' is never reassigned. Use 'const' instead                          prefer-const
+   98:140  warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+   99:6    warning  'lunch' is never reassigned. Use 'const' instead                      prefer-const
+   99:26   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+  100:54   warning  This line has 8 statements. Maximum allowed is 1                      max-statements-per-line
+  100:59   warning  'h' is never reassigned. Use 'const' instead                          prefer-const
+  100:61   warning  'm' is never reassigned. Use 'const' instead                          prefer-const
+  100:93   warning  'idx' is never reassigned. Use 'const' instead                        prefer-const
+  100:119  warning  'x' is never reassigned. Use 'const' instead                          prefer-const
+  100:132  warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+  100:154  warning  'bg' is never reassigned. Use 'const' instead                         prefer-const
+  100:157  warning  Do not nest ternary expressions                                       no-nested-ternary
+  100:215  warning  'fg' is never reassigned. Use 'const' instead                         prefer-const
+  100:218  warning  Do not nest ternary expressions                                       no-nested-ternary
+  100:277  warning  'f' is never reassigned. Use 'const' instead                          prefer-const
+  101:86   warning  Do not nest ternary expressions                                       no-nested-ternary
+  107:10   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  110:1    warning  Function 'bk' has a complexity of 19. Maximum allowed is 10           complexity
+  110:31   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+  111:1    warning  Function 'booking' has too many parameters (7). Maximum allowed is 5  max-params
+  111:1    warning  Function 'booking' has a complexity of 21. Maximum allowed is 10      complexity
+  111:73   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  111:104  warning  'patientName' is never reassigned. Use 'const' instead                prefer-const
+  111:127  warning  'service' is never reassigned. Use 'const' instead                    prefer-const
+  111:146  warning  'hour' is never reassigned. Use 'const' instead                       prefer-const
+  111:163  warning  'conflict' is never reassigned. Use 'const' instead                   prefer-const
+  111:179  warning  'lunch' is never reassigned. Use 'const' instead                      prefer-const
+  111:196  warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  117:103  warning  Do not nest ternary expressions                                       no-nested-ternary
+  118:59   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  123:56   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  123:105  warning  Do not nest ternary expressions                                       no-nested-ternary
+  125:189  warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  125:193  warning  'yy' is never reassigned. Use 'const' instead                         prefer-const
+  126:23   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+  126:27   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  127:23   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  127:27   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  128:20   warning  This line has 9 statements. Maximum allowed is 1                      max-statements-per-line
+  128:24   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  130:81   warning  'menu' is never reassigned. Use 'const' instead                       prefer-const
+  131:45   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  132:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  132:78   warning  This line has 8 statements. Maximum allowed is 1                      max-statements-per-line
+  133:1    warning  Function 'newPatient' has a complexity of 12. Maximum allowed is 10   complexity
+  134:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  134:93   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  135:6    warning  'named' is never reassigned. Use 'const' instead                      prefer-const
+  135:48   warning  'phone' is never reassigned. Use 'const' instead                      prefer-const
+  135:54   warning  Do not nest ternary expressions                                       no-nested-ternary
+  135:124  warning  'invalid' is never reassigned. Use 'const' instead                    prefer-const
+  138:67   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  139:95   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  140:56   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+  140:109  warning  Do not nest ternary expressions                                       no-nested-ternary
+  142:14   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  143:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  143:48   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  143:52   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  144:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  144:86   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  146:1    warning  Function 'patient' has a complexity of 14. Maximum allowed is 10      complexity
+  147:5    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  147:90   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  148:39   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  148:60   warning  Do not nest ternary expressions                                       no-nested-ternary
+  148:171  warning  Do not nest ternary expressions                                       no-nested-ternary
+  148:319  warning  Do not nest ternary expressions                                       no-nested-ternary
+  149:77   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+  149:113  warning  Do not nest ternary expressions                                       no-nested-ternary
+  150:58   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+  151:11   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  152:32   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  152:36   warning  'bad' is never reassigned. Use 'const' instead                        prefer-const
+  152:73   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  153:48   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  154:57   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  155:80   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  156:32   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+  157:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  157:108  warning  This line has 11 statements. Maximum allowed is 1                     max-statements-per-line
+  157:376  warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  159:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  159:75   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  160:56   warning  This line has 12 statements. Maximum allowed is 1                     max-statements-per-line
+  160:60   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  161:11   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  162:13   warning  This line has 7 statements. Maximum allowed is 1                      max-statements-per-line
+  162:17   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  163:64   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+  164:12   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+  167:1    warning  Function 'payment' has too many parameters (6). Maximum allowed is 5  max-params
+  167:1    warning  Function 'payment' has a complexity of 20. Maximum allowed is 10      complexity
+  167:114  warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  167:118  warning  'invalid' is never reassigned. Use 'const' instead                    prefer-const
+  167:146  warning  'value' is never reassigned. Use 'const' instead                      prefer-const
+  167:152  warning  Do not nest ternary expressions                                       no-nested-ternary
+  167:231  warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  168:57   warning  This line has 8 statements. Maximum allowed is 1                      max-statements-per-line
+  168:401  warning  Do not nest ternary expressions                                       no-nested-ternary
+  169:73   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  169:131  warning  'isGood' is never reassigned. Use 'const' instead                     prefer-const
+  169:205  warning  Do not nest ternary expressions                                       no-nested-ternary
+  170:47   warning  This line has 7 statements. Maximum allowed is 1                      max-statements-per-line
+  171:11   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  172:66   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  175:45   warning  This line has 9 statements. Maximum allowed is 1                      max-statements-per-line
+  175:49   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  175:152  warning  'm' is never reassigned. Use 'const' instead                          prefer-const
+  176:24   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  177:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  177:82   warning  This line has 6 statements. Maximum allowed is 1                      max-statements-per-line
+  177:86   warning  'm' is never reassigned. Use 'const' instead                          prefer-const
+  179:112  warning  This line has 9 statements. Maximum allowed is 1                      max-statements-per-line
+  179:116  warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  180:31   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  181:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  181:90   warning  This line has 7 statements. Maximum allowed is 1                      max-statements-per-line
+  182:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  182:78   warning  This line has 15 statements. Maximum allowed is 1                     max-statements-per-line
+  182:456  warning  'data' is never reassigned. Use 'const' instead                       prefer-const
+  182:594  warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+  183:41   warning  This line has 19 statements. Maximum allowed is 1                     max-statements-per-line
+  183:45   warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  183:355  warning  'rows' is never reassigned. Use 'const' instead                       prefer-const
+  183:639  warning  'y' is never reassigned. Use 'const' instead                          prefer-const
+  184:11   warning  This line has 2 statements. Maximum allowed is 1                      max-statements-per-line
+  185:1    warning  Function 'serviceForm' has a complexity of 14. Maximum allowed is 10  complexity
+  185:38   warning  This line has 12 statements. Maximum allowed is 1                     max-statements-per-line
+  185:42   warning  'isErr' is never reassigned. Use 'const' instead                      prefer-const
+  185:65   warning  'valid' is never reassigned. Use 'const' instead                      prefer-const
+  185:86   warning  'editing' is never reassigned. Use 'const' instead                    prefer-const
+  185:112  warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  185:387  warning  Do not nest ternary expressions                                       no-nested-ternary
+  185:871  warning  Do not nest ternary expressions                                       no-nested-ternary
+  186:28   warning  This line has 4 statements. Maximum allowed is 1                      max-statements-per-line
+  187:6    warning  'p' is never reassigned. Use 'const' instead                          prefer-const
+  187:48   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  187:52   warning  'd' is never reassigned. Use 'const' instead                          prefer-const
+  188:17   warning  'errors' is never reassigned. Use 'const' instead                     prefer-const
+  188:27   warning  This line has 10 statements. Maximum allowed is 1                     max-statements-per-line
+  188:54   warning  'target' is never reassigned. Use 'const' instead                     prefer-const
+  189:41   warning  This line has 5 statements. Maximum allowed is 1                      max-statements-per-line
+  190:33   warning  This line has 3 statements. Maximum allowed is 1                      max-statements-per-line
+
+✖ 232 problems (0 errors, 232 warnings)
+  0 errors and 74 warnings potentially fixable with the `--fix` option.
+
