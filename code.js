@@ -7,7 +7,15 @@
 const C={navy:'#132C3F',text:'#1C3445',muted:'#718697',bg:'#F4F8FB',white:'#FFFFFF',line:'#E1E9EE',teal:'#13858A',deep:'#0D666F',pale:'#E7F7F5',green:'#278469',greenbg:'#E5F6EA',red:'#C44451',redbg:'#FFF0F0',orange:'#B06B18',orangebg:'#FFF4DF',sky:'#E8F0FA',gray:'#EEF0F2'};
 const W=1440,H=900,SIDE=232, PAGES={}, LINKS=[];let seq=0;
 const fonts={Regular:{family:'Inter',style:'Regular'},Medium:{family:'Inter',style:'Medium'},Bold:{family:'Inter',style:'Bold'}};
-for(let k of Object.keys(fonts)){try{await figma.loadFontAsync(fonts[k]);}catch(e){fonts[k]=fonts.Regular;await figma.loadFontAsync(fonts.Regular);}}
+for(const k of Object.keys(fonts)){
+  try{
+    await figma.loadFontAsync(fonts[k]);
+  }catch(e){
+    console.warn('No se pudo cargar Inter '+k+'; se usa Regular.',e);
+    fonts[k]=fonts.Regular;
+    await figma.loadFontAsync(fonts.Regular);
+  }
+}
 function rgb(hex){hex=hex.replace('#','');return {r:parseInt(hex.slice(0,2),16)/255,g:parseInt(hex.slice(2,4),16)/255,b:parseInt(hex.slice(4,6),16)/255};}
 const paint=hex=>[{type:'SOLID',color:rgb(hex)}];
 function rect(p,n,x,y,w,h,bg,rad=0,border=null){let z=figma.createRectangle();z.name=n;z.resize(w,h);p.appendChild(z);z.x=x;z.y=y;z.fills=bg?paint(bg):[];z.cornerRadius=rad;if(border){z.strokes=paint(border);z.strokeWeight=1;}return z;}
