@@ -1,0 +1,1449 @@
+{
+  "PU-01-CP-01": {
+    "obtenido": {
+      "r": 0.07450980392156863,
+      "g": 0.5215686274509804,
+      "b": 0.5411764705882353
+    },
+    "comparado": {
+      "r": 0.07450980392156863,
+      "g": 0.5215686274509804,
+      "b": 0.5411764705882353
+    }
+  },
+  "PU-01-CP-02": {
+    "obtenido": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    },
+    "comparado": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    }
+  },
+  "PU-01-CP-03": {
+    "obtenido": {
+      "r": 1,
+      "g": 1,
+      "b": 1
+    },
+    "comparado": {
+      "r": 1,
+      "g": 1,
+      "b": 1
+    }
+  },
+  "PU-01-CP-04": {
+    "obtenido": {
+      "r": 1,
+      "g": 0.058823529411764705,
+      "b": "NaN"
+    },
+    "comparado": {
+      "r": 1,
+      "g": 0.058823529411764705,
+      "b": "NaN"
+    }
+  },
+  "PU-01-CP-05": {
+    "obtenido": {
+      "lanzaError": false,
+      "valor": {
+        "r": "NaN",
+        "g": 0.07058823529411765,
+        "b": 0.20392156862745098
+      }
+    },
+    "comparado": {
+      "lanzaError": false
+    }
+  },
+  "PU-02-CP-01": {
+    "obtenido": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        }
+      }
+    ],
+    "comparado": [
+      {
+        "type": "SOLID",
+        "color": {
+          "r": 1,
+          "g": 1,
+          "b": 1
+        }
+      }
+    ]
+  },
+  "PU-02-CP-02": {
+    "obtenido": {
+      "mismoContenido": true,
+      "mismaReferencia": false
+    },
+    "comparado": {
+      "mismoContenido": true,
+      "mismaReferencia": false
+    }
+  },
+  "PU-02-CP-03": {
+    "obtenido": {
+      "lanzaError": true,
+      "error": "TypeError: Cannot read properties of undefined (reading 'replace')"
+    },
+    "comparado": {
+      "lanzaError": true
+    }
+  },
+  "PU-03-CP-01": {
+    "obtenido": {
+      "nombre": "Caja",
+      "x": 10,
+      "y": 20,
+      "ancho": 100,
+      "alto": 50,
+      "fondo": "white",
+      "borde": "line",
+      "grosor": 1,
+      "radio": 8,
+      "recorta": null,
+      "enPadre": true
+    },
+    "comparado": {
+      "nombre": "Caja",
+      "x": 10,
+      "y": 20,
+      "ancho": 100,
+      "alto": 50,
+      "fondo": "white",
+      "borde": "line",
+      "grosor": 1,
+      "radio": 8,
+      "enPadre": true
+    }
+  },
+  "PU-03-CP-02": {
+    "obtenido": {
+      "nombre": "Caja",
+      "x": 0,
+      "y": 0,
+      "ancho": 40,
+      "alto": 40,
+      "fondo": "transparente",
+      "borde": null,
+      "grosor": null,
+      "radio": 0,
+      "recorta": null
+    },
+    "comparado": {
+      "fondo": "transparente",
+      "borde": null,
+      "grosor": null,
+      "radio": 0
+    }
+  },
+  "PU-03-CP-03": {
+    "obtenido": {
+      "nombre": "Caja",
+      "x": 5,
+      "y": 5,
+      "ancho": 30,
+      "alto": 30,
+      "fondo": "transparente",
+      "borde": "red",
+      "grosor": 1,
+      "radio": 4,
+      "recorta": null
+    },
+    "comparado": {
+      "fondo": "transparente",
+      "borde": "red",
+      "grosor": 1,
+      "radio": 4
+    }
+  },
+  "PU-04-CP-01": {
+    "obtenido": {
+      "nombre": "Marco",
+      "x": 10,
+      "y": 20,
+      "ancho": 200,
+      "alto": 100,
+      "fondo": "pale",
+      "borde": "line",
+      "grosor": 1,
+      "radio": 12,
+      "recorta": false
+    },
+    "comparado": {
+      "nombre": "Marco",
+      "x": 10,
+      "y": 20,
+      "ancho": 200,
+      "alto": 100,
+      "fondo": "pale",
+      "borde": "line",
+      "grosor": 1,
+      "radio": 12,
+      "recorta": false
+    }
+  },
+  "PU-04-CP-02": {
+    "obtenido": {
+      "nombre": "Marco",
+      "x": 0,
+      "y": 0,
+      "ancho": 50,
+      "alto": 50,
+      "fondo": "white",
+      "borde": null,
+      "grosor": null,
+      "radio": 0,
+      "recorta": false
+    },
+    "comparado": {
+      "fondo": "white",
+      "borde": null,
+      "radio": 0,
+      "recorta": false
+    }
+  },
+  "PU-04-CP-03": {
+    "obtenido": {
+      "hijos": 1,
+      "padreDelTexto": true,
+      "fondo": "transparente"
+    },
+    "comparado": {
+      "hijos": 1,
+      "padreDelTexto": true,
+      "fondo": "transparente"
+    }
+  },
+  "PU-05-CP-01": {
+    "obtenido": {
+      "nombre": "Saludo",
+      "contenido": "Hola",
+      "fuente": "Regular",
+      "tam": 15,
+      "color": "text",
+      "x": 5,
+      "y": 6,
+      "ancho": 300,
+      "alto": 22.5,
+      "alineacion": "LEFT",
+      "autoajuste": "HEIGHT"
+    },
+    "comparado": {
+      "contenido": "Hola",
+      "fuente": "Regular",
+      "tam": 15,
+      "color": "text",
+      "x": 5,
+      "y": 6,
+      "ancho": 300,
+      "alto": 22.5,
+      "alineacion": "LEFT",
+      "autoajuste": "HEIGHT"
+    }
+  },
+  "PU-05-CP-02": {
+    "obtenido": {
+      "nombre": "Nota",
+      "contenido": "Hola",
+      "fuente": "Bold",
+      "tam": 11,
+      "color": "red",
+      "x": 0,
+      "y": 0,
+      "ancho": 120,
+      "alto": 20,
+      "alineacion": "CENTER",
+      "autoajuste": "HEIGHT"
+    },
+    "comparado": {
+      "alto": 20,
+      "ancho": 120,
+      "fuente": "Bold",
+      "tam": 11,
+      "color": "red",
+      "alineacion": "CENTER"
+    }
+  },
+  "PU-05-CP-03": {
+    "obtenido": {
+      "nombre": "Precio",
+      "contenido": "35",
+      "fuente": "Regular",
+      "tam": 15,
+      "color": "text",
+      "x": 0,
+      "y": 0,
+      "ancho": 300,
+      "alto": 22.5,
+      "alineacion": "LEFT",
+      "autoajuste": "HEIGHT"
+    },
+    "comparado": {
+      "contenido": "35"
+    }
+  },
+  "PU-06-CP-01": {
+    "obtenido": {
+      "mismoNodo": true,
+      "enlacesNuevos": 1,
+      "clave": "P02"
+    },
+    "comparado": {
+      "mismoNodo": true,
+      "enlacesNuevos": 1,
+      "clave": "P02"
+    }
+  },
+  "PU-06-CP-02": {
+    "obtenido": {
+      "mismoNodo": true,
+      "enlacesNuevos": 0
+    },
+    "comparado": {
+      "mismoNodo": true,
+      "enlacesNuevos": 0
+    }
+  },
+  "PU-06-CP-03": {
+    "obtenido": {
+      "mismoNodo": true,
+      "enlacesNuevos": 0
+    },
+    "comparado": {
+      "mismoNodo": true,
+      "enlacesNuevos": 0
+    }
+  },
+  "PU-06-CP-04": {
+    "obtenido": {
+      "enlaces": 1987,
+      "sinDestino": 0
+    },
+    "comparado": {
+      "sinDestino": 0
+    }
+  },
+  "PU-07-CP-01": {
+    "obtenido": {
+      "nombre": "Botón · Guardar",
+      "x": 0,
+      "y": 0,
+      "ancho": 160,
+      "alto": 44,
+      "fondo": "teal",
+      "borde": null,
+      "grosor": null,
+      "radio": 10,
+      "recorta": false,
+      "texto": "Guardar",
+      "colorTexto": "white",
+      "fuente": "Bold",
+      "alineacion": "CENTER",
+      "destino": null
+    },
+    "comparado": {
+      "nombre": "Botón · Guardar",
+      "ancho": 160,
+      "alto": 44,
+      "fondo": "teal",
+      "borde": null,
+      "radio": 10,
+      "texto": "Guardar",
+      "colorTexto": "white",
+      "fuente": "Bold",
+      "alineacion": "CENTER",
+      "destino": null
+    }
+  },
+  "PU-07-CP-02": {
+    "obtenido": {
+      "nombre": "Botón · Volver",
+      "x": 0,
+      "y": 0,
+      "ancho": 160,
+      "alto": 44,
+      "fondo": "white",
+      "borde": "line",
+      "grosor": 1,
+      "radio": 10,
+      "recorta": false,
+      "texto": "Volver",
+      "colorTexto": "teal",
+      "fuente": "Bold",
+      "alineacion": "CENTER",
+      "destino": "P09"
+    },
+    "comparado": {
+      "fondo": "white",
+      "borde": "line",
+      "colorTexto": "teal",
+      "destino": "P09"
+    }
+  },
+  "PU-07-CP-03": {
+    "obtenido": {
+      "nombre": "Botón · Eliminar",
+      "x": 0,
+      "y": 0,
+      "ancho": 160,
+      "alto": 44,
+      "fondo": "redbg",
+      "borde": null,
+      "grosor": null,
+      "radio": 10,
+      "recorta": false,
+      "texto": "Eliminar",
+      "colorTexto": "red",
+      "fuente": "Bold",
+      "alineacion": "CENTER",
+      "destino": null
+    },
+    "comparado": {
+      "fondo": "redbg",
+      "colorTexto": "red",
+      "borde": null
+    }
+  },
+  "PU-07-CP-04": {
+    "obtenido": {
+      "lanzaError": false,
+      "nombre": "Botón · X",
+      "x": 0,
+      "y": 0,
+      "ancho": 160,
+      "alto": 44,
+      "fondo": "teal",
+      "borde": null,
+      "grosor": null,
+      "radio": 10,
+      "recorta": false,
+      "texto": "X",
+      "colorTexto": "white",
+      "fuente": "Bold",
+      "alineacion": "CENTER",
+      "destino": null
+    },
+    "comparado": {
+      "lanzaError": false,
+      "fondo": "teal",
+      "colorTexto": "white"
+    }
+  },
+  "PU-07-CP-05": {
+    "obtenido": {
+      "yAlto20": 7,
+      "yAlto44": 11.5
+    },
+    "comparado": {
+      "yAlto20": 7,
+      "yAlto44": 11.5
+    }
+  },
+  "PU-08-CP-01": {
+    "obtenido": {
+      "nombre": "Estado Activo",
+      "fondo": "greenbg",
+      "ancho": 118,
+      "alto": 28,
+      "radio": 15,
+      "texto": "Activo",
+      "colorTexto": "green",
+      "anchoTexto": 106,
+      "alineacion": "CENTER"
+    },
+    "comparado": {
+      "nombre": "Estado Activo",
+      "fondo": "greenbg",
+      "ancho": 118,
+      "alto": 28,
+      "radio": 15,
+      "texto": "Activo",
+      "colorTexto": "green",
+      "anchoTexto": 106,
+      "alineacion": "CENTER"
+    }
+  },
+  "PU-08-CP-02": {
+    "obtenido": {
+      "nombre": "Estado Pendiente",
+      "fondo": "orangebg",
+      "ancho": 95,
+      "alto": 28,
+      "radio": 15,
+      "texto": "Pendiente",
+      "colorTexto": "orange",
+      "anchoTexto": 83,
+      "alineacion": "CENTER"
+    },
+    "comparado": {
+      "fondo": "orangebg",
+      "colorTexto": "orange",
+      "anchoTexto": 83
+    }
+  },
+  "PU-08-CP-03": {
+    "obtenido": {
+      "nombre": "Estado Cerrado",
+      "fondo": "sky",
+      "ancho": 102,
+      "alto": 28,
+      "radio": 15,
+      "texto": "Cerrado",
+      "colorTexto": "muted",
+      "anchoTexto": 90,
+      "alineacion": "CENTER"
+    },
+    "comparado": {
+      "fondo": "sky",
+      "colorTexto": "muted"
+    }
+  },
+  "PU-08-CP-04": {
+    "obtenido": {
+      "lanzaError": true,
+      "error": "TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))"
+    },
+    "comparado": {
+      "lanzaError": true
+    }
+  },
+  "PU-09-CP-01": {
+    "obtenido": {
+      "elementos": 2,
+      "fondo": "white",
+      "borde": "line",
+      "radio": 16,
+      "titulo": "Datos",
+      "tituloX": 34,
+      "tituloY": 42,
+      "tituloAncho": 252,
+      "tituloTam": 18,
+      "tituloColor": "navy",
+      "tituloFuente": "Bold"
+    },
+    "comparado": {
+      "elementos": 2,
+      "fondo": "white",
+      "borde": "line",
+      "radio": 16,
+      "titulo": "Datos",
+      "tituloX": 34,
+      "tituloY": 42,
+      "tituloAncho": 252,
+      "tituloTam": 18,
+      "tituloColor": "navy",
+      "tituloFuente": "Bold"
+    }
+  },
+  "PU-09-CP-02": {
+    "obtenido": {
+      "elementos": 1,
+      "tipos": [
+        "RECTANGLE"
+      ]
+    },
+    "comparado": {
+      "elementos": 1,
+      "tipos": [
+        "RECTANGLE"
+      ]
+    }
+  },
+  "PU-09-CP-03": {
+    "obtenido": {
+      "elementos": 1,
+      "tipos": [
+        "RECTANGLE"
+      ]
+    },
+    "comparado": {
+      "elementos": 1,
+      "tipos": [
+        "RECTANGLE"
+      ]
+    }
+  },
+  "PU-10-CP-01": {
+    "obtenido": {
+      "etiqueta": "Nombre",
+      "devuelveCaja": true,
+      "cajaY": 45,
+      "cajaAlto": 47,
+      "cajaAncho": 310,
+      "fondo": "white",
+      "borde": "line",
+      "contenido": "Ana",
+      "colorContenido": "text",
+      "invalido": false,
+      "destino": null,
+      "desplegable": false,
+      "ayuda": null,
+      "colorAyuda": null,
+      "ayudaY": null
+    },
+    "comparado": {
+      "etiqueta": "Nombre",
+      "devuelveCaja": true,
+      "cajaY": 45,
+      "cajaAlto": 47,
+      "cajaAncho": 310,
+      "fondo": "white",
+      "borde": "line",
+      "contenido": "Ana",
+      "colorContenido": "text",
+      "ayuda": null,
+      "desplegable": false,
+      "destino": null
+    }
+  },
+  "PU-10-CP-02": {
+    "obtenido": {
+      "etiqueta": "Paciente *",
+      "devuelveCaja": true,
+      "cajaY": 25,
+      "cajaAlto": 47,
+      "cajaAncho": 310,
+      "fondo": "white",
+      "borde": "line",
+      "contenido": "Seleccionar...",
+      "colorContenido": "muted",
+      "invalido": false,
+      "destino": null,
+      "desplegable": false,
+      "ayuda": null,
+      "colorAyuda": null,
+      "ayudaY": null
+    },
+    "comparado": {
+      "contenido": "Seleccionar...",
+      "colorContenido": "muted"
+    }
+  },
+  "PU-10-CP-03": {
+    "obtenido": {
+      "etiqueta": "Monto",
+      "devuelveCaja": true,
+      "cajaY": 25,
+      "cajaAlto": 47,
+      "cajaAncho": 345,
+      "fondo": "redbg",
+      "borde": "red",
+      "contenido": "0.00",
+      "colorContenido": "text",
+      "invalido": true,
+      "destino": null,
+      "desplegable": false,
+      "ayuda": "El monto debe ser mayor que cero.",
+      "colorAyuda": "red",
+      "ayudaY": 79
+    },
+    "comparado": {
+      "fondo": "redbg",
+      "borde": "red",
+      "invalido": true,
+      "ayuda": "El monto debe ser mayor que cero.",
+      "colorAyuda": "red",
+      "ayudaY": 79
+    }
+  },
+  "PU-10-CP-04": {
+    "obtenido": {
+      "etiqueta": "Hora *",
+      "devuelveCaja": true,
+      "cajaY": 25,
+      "cajaAlto": 47,
+      "cajaAncho": 322,
+      "fondo": "white",
+      "borde": "line",
+      "contenido": "10:00",
+      "colorContenido": "muted",
+      "invalido": false,
+      "destino": "P04_X",
+      "desplegable": true,
+      "ayuda": null,
+      "colorAyuda": null,
+      "ayudaY": null
+    },
+    "comparado": {
+      "desplegable": true,
+      "destino": "P04_X",
+      "contenido": "10:00",
+      "colorContenido": "muted"
+    }
+  },
+  "PU-11-CP-01": {
+    "obtenido": {
+      "tipo": "texto",
+      "contenido": "10:00",
+      "x": 102,
+      "y": 208,
+      "ancho": 51,
+      "tam": 13,
+      "color": "text"
+    },
+    "comparado": {
+      "tipo": "texto",
+      "contenido": "10:00",
+      "x": 102,
+      "y": 208,
+      "ancho": 51,
+      "tam": 13,
+      "color": "text"
+    }
+  },
+  "PU-11-CP-02": {
+    "obtenido": {
+      "tipo": "etiqueta",
+      "fondo": "greenbg",
+      "y": 2,
+      "ancho": 91,
+      "texto": "Atendida"
+    },
+    "comparado": {
+      "tipo": "etiqueta",
+      "fondo": "greenbg",
+      "y": 2,
+      "ancho": 91,
+      "texto": "Atendida"
+    }
+  },
+  "PU-11-CP-03": {
+    "obtenido": {
+      "lanzaError": true,
+      "error": "TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))"
+    },
+    "comparado": {
+      "lanzaError": true
+    }
+  },
+  "PU-12-CP-01": {
+    "obtenido": {
+      "fondo": "redbg",
+      "alto": 54,
+      "radio": 9,
+      "texto": "Horario ocupado",
+      "colorTexto": "red",
+      "fuente": "Bold",
+      "textoX": 25,
+      "textoY": 37,
+      "textoAncho": 670
+    },
+    "comparado": {
+      "fondo": "redbg",
+      "alto": 54,
+      "radio": 9,
+      "texto": "Horario ocupado",
+      "colorTexto": "red",
+      "fuente": "Bold",
+      "textoX": 25,
+      "textoY": 37,
+      "textoAncho": 670
+    }
+  },
+  "PU-12-CP-02": {
+    "obtenido": {
+      "fondo": "pale",
+      "alto": 54,
+      "radio": 9,
+      "texto": "Revise los datos",
+      "colorTexto": "deep",
+      "fuente": "Bold",
+      "textoX": 15,
+      "textoY": 17,
+      "textoAncho": 670
+    },
+    "comparado": {
+      "fondo": "pale",
+      "colorTexto": "deep"
+    }
+  },
+  "PU-12-CP-03": {
+    "obtenido": {
+      "lanzaError": false,
+      "fondo": "pale",
+      "alto": 54,
+      "radio": 9,
+      "texto": "Aviso",
+      "colorTexto": "deep",
+      "fuente": "Bold",
+      "textoX": 15,
+      "textoY": 17,
+      "textoAncho": 670
+    },
+    "comparado": {
+      "lanzaError": false,
+      "fondo": "pale",
+      "colorTexto": "deep"
+    }
+  },
+  "PU-13-CP-01": {
+    "obtenido": "P04",
+    "comparado": "P04"
+  },
+  "PU-13-CP-02": {
+    "obtenido": "P04_READY",
+    "comparado": "P04_READY"
+  },
+  "PU-13-CP-03": {
+    "obtenido": "P04_CONFLICT",
+    "comparado": "P04_CONFLICT"
+  },
+  "PU-13-CP-04": {
+    "obtenido": "P04_LUNCH",
+    "comparado": "P04_LUNCH"
+  },
+  "PU-13-CP-05": {
+    "obtenido": "P04_B_212_MAIN",
+    "comparado": "P04_B_212_MAIN"
+  },
+  "PU-13-CP-06": {
+    "obtenido": "P04_B_112_HOUR",
+    "comparado": "P04_B_112_HOUR"
+  },
+  "PU-13-CP-07": {
+    "obtenido": {
+      "combinaciones": 96,
+      "sinPantalla": 0
+    },
+    "comparado": {
+      "combinaciones": 96,
+      "sinPantalla": 0
+    }
+  },
+  "PU-14-CP-01": {
+    "obtenido": {
+      "nombre": "PRUEBA_A · Prueba",
+      "ancho": 1440,
+      "alto": 900,
+      "recorta": true,
+      "titulo": "Prueba",
+      "subtitulo": "Subtítulo",
+      "activa": [
+        "Navegación · Cobros"
+      ],
+      "enlacesMenu": [
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P08",
+        "P09"
+      ],
+      "registrada": true
+    },
+    "comparado": {
+      "nombre": "PRUEBA_A · Prueba",
+      "ancho": 1440,
+      "alto": 900,
+      "recorta": true,
+      "registrada": true,
+      "titulo": "Prueba",
+      "subtitulo": "Subtítulo",
+      "activa": [
+        "Navegación · Cobros"
+      ],
+      "enlacesMenu": [
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P08",
+        "P09"
+      ]
+    }
+  },
+  "PU-14-CP-02": {
+    "obtenido": {
+      "nombre": "PRUEBA_B · Prueba",
+      "ancho": 1440,
+      "alto": 900,
+      "recorta": true,
+      "titulo": "Prueba",
+      "subtitulo": null,
+      "activa": [
+        "Navegación · Inicio"
+      ],
+      "enlacesMenu": [
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P08",
+        "P09"
+      ]
+    },
+    "comparado": {
+      "subtitulo": null,
+      "activa": [
+        "Navegación · Inicio"
+      ]
+    }
+  },
+  "PU-14-CP-03": {
+    "obtenido": {
+      "nombre": "PRUEBA_C · Prueba",
+      "ancho": 1440,
+      "alto": 900,
+      "recorta": true,
+      "titulo": "Prueba",
+      "subtitulo": null,
+      "activa": [],
+      "enlacesMenu": [
+        "P02",
+        "P03",
+        "P05",
+        "P07",
+        "P08",
+        "P09"
+      ]
+    },
+    "comparado": {
+      "activa": []
+    }
+  },
+  "PU-14-CP-04": {
+    "obtenido": {
+      "pantallas": 160,
+      "claves": 160,
+      "iguales": true
+    },
+    "comparado": {
+      "iguales": true
+    }
+  },
+  "PU-15-CP-01": {
+    "obtenido": {
+      "titulo": "Nueva cita",
+      "paciente": "Beatriz Vega",
+      "servicio": "Limpieza dental · $35.00",
+      "hora": "11:30",
+      "horaInvalida": false,
+      "ayudaHora": null,
+      "mensaje": "Revise los datos antes de confirmar.",
+      "agendar": "P04_SUCCESS"
+    },
+    "comparado": {
+      "titulo": "Nueva cita",
+      "paciente": "Beatriz Vega",
+      "servicio": "Limpieza dental · $35.00",
+      "hora": "11:30",
+      "horaInvalida": false,
+      "mensaje": "Revise los datos antes de confirmar.",
+      "agendar": "P04_SUCCESS"
+    }
+  },
+  "PU-15-CP-02": {
+    "obtenido": {
+      "titulo": "Nueva cita",
+      "paciente": "Beatriz Vega",
+      "servicio": "Limpieza dental · $35.00",
+      "hora": "10:00",
+      "horaInvalida": true,
+      "ayudaHora": "Horario ocupado. Seleccione otra hora.",
+      "mensaje": "Este horario ya está ocupado.",
+      "agendar": "PRUEBA_BK2"
+    },
+    "comparado": {
+      "hora": "10:00",
+      "horaInvalida": true,
+      "ayudaHora": "Horario ocupado. Seleccione otra hora.",
+      "mensaje": "Este horario ya está ocupado.",
+      "agendar": "PRUEBA_BK2"
+    }
+  },
+  "PU-15-CP-03": {
+    "obtenido": {
+      "titulo": "Nueva cita",
+      "paciente": "Beatriz Vega",
+      "servicio": "Limpieza dental · $35.00",
+      "hora": "13:00",
+      "horaInvalida": true,
+      "ayudaHora": "El consultorio cierra de 13:00 a 14:00.",
+      "mensaje": "No se permiten citas durante el almuerzo.",
+      "agendar": "PRUEBA_BK3"
+    },
+    "comparado": {
+      "hora": "13:00",
+      "horaInvalida": true,
+      "ayudaHora": "El consultorio cierra de 13:00 a 14:00.",
+      "mensaje": "No se permiten citas durante el almuerzo.",
+      "agendar": "PRUEBA_BK3"
+    }
+  },
+  "PU-15-CP-04": {
+    "obtenido": {
+      "titulo": "Nueva cita",
+      "paciente": "Seleccionar...",
+      "servicio": "Seleccionar...",
+      "hora": "Seleccionar...",
+      "horaInvalida": false,
+      "ayudaHora": null,
+      "mensaje": "Complete paciente, servicio y hora antes de continuar.",
+      "agendar": "P04_REQUIRED"
+    },
+    "comparado": {
+      "paciente": "Seleccionar...",
+      "servicio": "Seleccionar...",
+      "hora": "Seleccionar...",
+      "mensaje": "Complete paciente, servicio y hora antes de continuar.",
+      "agendar": "P04_REQUIRED"
+    }
+  },
+  "PU-15-CP-05": {
+    "obtenido": {
+      "titulo": "Atención sin cita",
+      "paciente": "Beatriz Vega",
+      "servicio": "Limpieza dental · $35.00",
+      "hora": "11:30",
+      "horaInvalida": false,
+      "ayudaHora": null,
+      "mensaje": "Revise los datos antes de confirmar.",
+      "agendar": "P04_SUCCESS"
+    },
+    "comparado": {
+      "titulo": "Atención sin cita",
+      "agendar": "P04_SUCCESS"
+    }
+  },
+  "PU-15-CP-06": {
+    "obtenido": {
+      "menu": true,
+      "opciones": {
+        "10:00": "P04_CONFLICT",
+        "11:30": "P04_READY",
+        "13:00": "P04_LUNCH"
+      }
+    },
+    "comparado": {
+      "menu": true,
+      "opciones": {
+        "10:00": "P04_CONFLICT",
+        "11:30": "P04_READY",
+        "13:00": "P04_LUNCH"
+      }
+    }
+  },
+  "PU-15-CP-07": {
+    "obtenido": {
+      "destino": "P04_SUCCESS",
+      "detalle": "Beatriz Vega · Limpieza dental · martes 24 de noviembre, 11:30",
+      "contienePaciente": false
+    },
+    "comparado": {
+      "contienePaciente": false
+    }
+  },
+  "PU-16-CP-01": {
+    "obtenido": {
+      "estado": "Pendiente",
+      "para": "María Pérez · martes 24 de noviembre de 2026 · 10:00",
+      "mensaje": "Hola, María Pérez. Le recordamos su cita odontológica del martes 24/11 a las 10:00. ¡Le esperamos!",
+      "botones": {
+        "Marcar como enviado": "P02_MARIA_SENT",
+        "Ver historial": "P05_MARIA"
+      }
+    },
+    "comparado": {
+      "estado": "Pendiente",
+      "para": "María Pérez · martes 24 de noviembre de 2026 · 10:00",
+      "botones": {
+        "Marcar como enviado": "P02_MARIA_SENT",
+        "Ver historial": "P05_MARIA"
+      }
+    }
+  },
+  "PU-16-CP-02": {
+    "obtenido": {
+      "estado": "Enviado",
+      "para": "Pablo Solís · martes 24 de noviembre de 2026 · 12:30",
+      "mensaje": "Hola, Pablo Solís. Le recordamos su cita odontológica del martes 24/11 a las 12:30. ¡Le esperamos!",
+      "botones": {
+        "Volver al inicio": "P02_PABLO_SENT",
+        "Ver historial": "P05_PABLO"
+      }
+    },
+    "comparado": {
+      "estado": "Enviado",
+      "botones": {
+        "Volver al inicio": "P02_PABLO_SENT",
+        "Ver historial": "P05_PABLO"
+      }
+    }
+  },
+  "PU-16-CP-03": {
+    "obtenido": {
+      "estado": "Pendiente",
+      "para": "María Pérez · martes 24 de noviembre de 2026 · 10:00",
+      "mensaje": "Hola, María Pérez. Le recordamos su cita odontológica del martes 24/11 a las 10:00. ¡Le esperamos!",
+      "botones": {
+        "Marcar como enviado": "P02_BOTH_SENT",
+        "Ver historial": "P05_MARIA"
+      }
+    },
+    "comparado": {
+      "botones": {
+        "Marcar como enviado": "P02_BOTH_SENT",
+        "Ver historial": "P05_MARIA"
+      }
+    }
+  },
+  "PU-16-CP-04": {
+    "obtenido": {
+      "estado": "Pendiente",
+      "para": "Pablo Solís · martes 24 de noviembre de 2026 · 12:30",
+      "mensaje": "Hola, Pablo Solís. Le recordamos su cita odontológica del martes 24/11 a las 12:30. ¡Le esperamos!",
+      "botones": {
+        "Marcar como enviado": "P02_PABLO_SENT",
+        "Ver historial": "P05_PABLO"
+      }
+    },
+    "comparado": {
+      "mensaje": "Hola, Pablo Solís. Le recordamos su cita odontológica del martes 24/11 a las 12:30. ¡Le esperamos!"
+    }
+  },
+  "PU-17-CP-01": {
+    "obtenido": {
+      "monto": "Seleccionar...",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_AMOUNT",
+      "ayuda": null,
+      "mensaje": null,
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "sesiones": "No",
+      "enlaceSesiones": "P07_SESSIONS_YES",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_INVALID",
+        "Ver ficha del paciente": "P05"
+      }
+    },
+    "comparado": {
+      "monto": "Seleccionar...",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_AMOUNT",
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_INVALID",
+        "Ver ficha del paciente": "P05"
+      }
+    }
+  },
+  "PU-17-CP-02": {
+    "obtenido": {
+      "monto": "35.00",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_AMOUNT",
+      "ayuda": null,
+      "mensaje": null,
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "sesiones": "No",
+      "enlaceSesiones": "P07_SESSIONS_YES",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_SUCCESS",
+        "Ver ficha del paciente": "P05"
+      },
+      "registrar": "P07_SUCCESS"
+    },
+    "comparado": {
+      "monto": "35.00",
+      "montoInvalido": false,
+      "mensaje": null,
+      "registrar": "P07_SUCCESS"
+    }
+  },
+  "PU-17-CP-03": {
+    "obtenido": {
+      "monto": "0.00",
+      "montoInvalido": true,
+      "enlaceMonto": "P07_AMOUNT",
+      "ayuda": "El monto debe ser mayor que cero.",
+      "mensaje": "Introduzca un monto mayor que cero.",
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "sesiones": "No",
+      "enlaceSesiones": "P07_SESSIONS_YES",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_INVALID",
+        "Ver ficha del paciente": "P05"
+      },
+      "registrar": "P07_INVALID"
+    },
+    "comparado": {
+      "monto": "0.00",
+      "montoInvalido": true,
+      "ayuda": "El monto debe ser mayor que cero.",
+      "mensaje": "Introduzca un monto mayor que cero.",
+      "registrar": "P07_INVALID"
+    }
+  },
+  "PU-17-CP-04": {
+    "obtenido": {
+      "monto": "0.00",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_AMOUNT",
+      "ayuda": null,
+      "mensaje": null,
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "sesiones": "No",
+      "enlaceSesiones": "P07_SESSIONS_YES",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_INVALID",
+        "Ver ficha del paciente": "P05"
+      },
+      "registrar": "P07_INVALID"
+    },
+    "comparado": {
+      "monto": "0.00",
+      "montoInvalido": false,
+      "mensaje": null,
+      "registrar": "P07_INVALID"
+    }
+  },
+  "PU-17-CP-05": {
+    "obtenido": {
+      "monto": "20.00",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_CARLA_AMOUNT",
+      "ayuda": null,
+      "mensaje": null,
+      "precioSugerido": "USD 20.00",
+      "total": "$20.00",
+      "sesiones": "No",
+      "enlaceSesiones": "P07_SESSIONS_YES",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_CARLA_SUCCESS"
+      }
+    },
+    "comparado": {
+      "total": "$20.00",
+      "enlaceMonto": "P07_CARLA_AMOUNT",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_CARLA_SUCCESS"
+      }
+    }
+  },
+  "PU-17-CP-06": {
+    "obtenido": {
+      "monto": "Seleccionar...",
+      "montoInvalido": false,
+      "enlaceMonto": "P07_AMOUNT_YES",
+      "ayuda": null,
+      "mensaje": null,
+      "precioSugerido": "USD 35.00",
+      "total": "$35.00",
+      "sesiones": "Sí",
+      "enlaceSesiones": "P07_VALID",
+      "botones": {
+        "Cancelar": "P02",
+        "Registrar pago": "P07_INVALID",
+        "Ver ficha del paciente": "P05"
+      }
+    },
+    "comparado": {
+      "sesiones": "Sí",
+      "enlaceSesiones": "P07_VALID",
+      "enlaceMonto": "P07_AMOUNT_YES"
+    }
+  },
+  "PU-18-CP-01": {
+    "obtenido": {
+      "titulo": "Monto recibido (USD)",
+      "opciones": {
+        "0.00": "P07_ZERO",
+        "35.00": "P07_VALID",
+        "Cancelar": "P07"
+      }
+    },
+    "comparado": {
+      "titulo": "Monto recibido (USD)",
+      "opciones": {
+        "0.00": "P07_ZERO",
+        "35.00": "P07_VALID",
+        "Cancelar": "P07"
+      }
+    }
+  },
+  "PU-18-CP-02": {
+    "obtenido": {
+      "paciente": "Carla Torres",
+      "opciones": {
+        "0.00": "P07_CARLA_ZERO",
+        "20.00": "P07_CARLA_VALID",
+        "Cancelar": "P07_CARLA"
+      }
+    },
+    "comparado": {
+      "paciente": "Carla Torres",
+      "opciones": {
+        "0.00": "P07_CARLA_ZERO",
+        "20.00": "P07_CARLA_VALID",
+        "Cancelar": "P07_CARLA"
+      }
+    }
+  },
+  "PU-18-CP-03": {
+    "obtenido": {
+      "enSelector": "Revisión",
+      "enCobro": "Control general",
+      "coinciden": false
+    },
+    "comparado": {
+      "coinciden": false
+    }
+  },
+  "PU-19-CP-01": {
+    "obtenido": {
+      "titulo": "¡Pago registrado!",
+      "detalle": "Ana Morales · Limpieza dental · $35.00 en efectivo",
+      "botones": {
+        "Ver pago en historial": "PATIENT_PAID",
+        "Volver al inicio": "P02_ANA_PAID"
+      }
+    },
+    "comparado": {
+      "titulo": "¡Pago registrado!",
+      "detalle": "Ana Morales · Limpieza dental · $35.00 en efectivo",
+      "botones": {
+        "Ver pago en historial": "PATIENT_PAID",
+        "Volver al inicio": "P02_ANA_PAID"
+      }
+    }
+  },
+  "PU-19-CP-02": {
+    "obtenido": {
+      "titulo": "¡Pago registrado!",
+      "detalle": "Carla Torres · Control general · $20.00 en efectivo",
+      "botones": {
+        "Ver pago en historial": "P02",
+        "Volver al inicio": "P02"
+      }
+    },
+    "comparado": {
+      "detalle": "Carla Torres · Control general · $20.00 en efectivo",
+      "botones": {
+        "Ver pago en historial": "P02",
+        "Volver al inicio": "P02"
+      }
+    }
+  },
+  "PU-19-CP-03": {
+    "obtenido": {
+      "titulo": "¡Pago registrado!",
+      "detalle": "Ana Morales · Consulta · $12.50 en efectivo",
+      "botones": {
+        "Ver pago en historial": "PATIENT_PAID",
+        "Volver al inicio": "P02_ANA_PAID"
+      }
+    },
+    "comparado": {
+      "detalle": "Ana Morales · Consulta · $12.50 en efectivo"
+    }
+  },
+  "PU-20-CP-01": {
+    "obtenido": {
+      "titulo": "Nuevo servicio",
+      "nombre": "Fluorización",
+      "precio": "0.00",
+      "precioInvalido": false,
+      "enlacePrecio": "SERVICE_PRICE_PICK",
+      "ayuda": null,
+      "mensaje": null,
+      "guardar": "SERVICE_INVALID"
+    },
+    "comparado": {
+      "titulo": "Nuevo servicio",
+      "nombre": "Fluorización",
+      "precio": "0.00",
+      "precioInvalido": false,
+      "enlacePrecio": "SERVICE_PRICE_PICK",
+      "mensaje": null,
+      "guardar": "SERVICE_INVALID"
+    }
+  },
+  "PU-20-CP-02": {
+    "obtenido": {
+      "titulo": "Nuevo servicio",
+      "nombre": "Fluorización",
+      "precio": "0.00",
+      "precioInvalido": true,
+      "enlacePrecio": "SERVICE_PRICE_PICK",
+      "ayuda": "El precio debe ser mayor que cero.",
+      "mensaje": "No se puede guardar un precio igual a cero.",
+      "guardar": "SERVICE_INVALID"
+    },
+    "comparado": {
+      "precioInvalido": true,
+      "ayuda": "El precio debe ser mayor que cero.",
+      "mensaje": "No se puede guardar un precio igual a cero.",
+      "guardar": "SERVICE_INVALID"
+    }
+  },
+  "PU-20-CP-03": {
+    "obtenido": {
+      "titulo": "Nuevo servicio",
+      "nombre": "Fluorización",
+      "precio": "25.00",
+      "precioInvalido": false,
+      "enlacePrecio": "SERVICE_PRICE_PICK",
+      "ayuda": null,
+      "mensaje": null,
+      "guardar": "SERVICE_CATALOG_SAVED"
+    },
+    "comparado": {
+      "precio": "25.00",
+      "precioInvalido": false,
+      "guardar": "SERVICE_CATALOG_SAVED"
+    }
+  },
+  "PU-20-CP-04": {
+    "obtenido": {
+      "titulo": "Editar servicio",
+      "nombre": "Limpieza dental",
+      "precio": "35.00",
+      "precioInvalido": false,
+      "enlacePrecio": "SERVICE_VALID",
+      "ayuda": null,
+      "mensaje": null,
+      "guardar": "P09"
+    },
+    "comparado": {
+      "titulo": "Editar servicio",
+      "nombre": "Limpieza dental",
+      "precio": "35.00",
+      "guardar": "P09"
+    }
+  },
+  "PU-20-CP-05": {
+    "obtenido": {
+      "destino": "SERVICE_VALID",
+      "tituloDestino": "Nuevo servicio",
+      "nombreDestino": "Fluorización"
+    },
+    "comparado": {
+      "tituloDestino": "Nuevo servicio",
+      "nombreDestino": "Fluorización"
+    }
+  }
+}

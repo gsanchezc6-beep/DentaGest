@@ -1,0 +1,498 @@
+{
+  "fecha": "2026-12-05T07:19:03.834Z",
+  "node": "v25.9.0",
+  "resultados": [
+    {
+      "id": "PU-01-CP-01",
+      "estado": "Aprobado",
+      "ms": 1.8072,
+      "error": null
+    },
+    {
+      "id": "PU-01-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1507,
+      "error": null
+    },
+    {
+      "id": "PU-01-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.0904,
+      "error": null
+    },
+    {
+      "id": "PU-01-CP-04",
+      "estado": "Fallido",
+      "ms": 0.9668,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   b: NaN,\n+   g: 0.058823529411764705,\n-   b: 1,\n-   g: 1,\n    r: 1\n  }\n"
+    },
+    {
+      "id": "PU-01-CP-05",
+      "estado": "Fallido",
+      "ms": 0.2788,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   lanzaError: false\n-   lanzaError: true\n  }\n"
+    },
+    {
+      "id": "PU-02-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1323,
+      "error": null
+    },
+    {
+      "id": "PU-02-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.122,
+      "error": null
+    },
+    {
+      "id": "PU-02-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1507,
+      "error": null
+    },
+    {
+      "id": "PU-03-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.2575,
+      "error": null
+    },
+    {
+      "id": "PU-03-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.158,
+      "error": null
+    },
+    {
+      "id": "PU-03-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1125,
+      "error": null
+    },
+    {
+      "id": "PU-04-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1437,
+      "error": null
+    },
+    {
+      "id": "PU-04-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0817,
+      "error": null
+    },
+    {
+      "id": "PU-04-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.0822,
+      "error": null
+    },
+    {
+      "id": "PU-05-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1058,
+      "error": null
+    },
+    {
+      "id": "PU-05-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0841,
+      "error": null
+    },
+    {
+      "id": "PU-05-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.0527,
+      "error": null
+    },
+    {
+      "id": "PU-06-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.0813,
+      "error": null
+    },
+    {
+      "id": "PU-06-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0568,
+      "error": null
+    },
+    {
+      "id": "PU-06-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.0436,
+      "error": null
+    },
+    {
+      "id": "PU-06-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.6211,
+      "error": null
+    },
+    {
+      "id": "PU-07-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.2359,
+      "error": null
+    },
+    {
+      "id": "PU-07-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0949,
+      "error": null
+    },
+    {
+      "id": "PU-07-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1073,
+      "error": null
+    },
+    {
+      "id": "PU-07-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.1692,
+      "error": null
+    },
+    {
+      "id": "PU-07-CP-05",
+      "estado": "Aprobado",
+      "ms": 0.0744,
+      "error": null
+    },
+    {
+      "id": "PU-08-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1194,
+      "error": null
+    },
+    {
+      "id": "PU-08-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.4,
+      "error": null
+    },
+    {
+      "id": "PU-08-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.3012,
+      "error": null
+    },
+    {
+      "id": "PU-08-CP-04",
+      "estado": "Fallido",
+      "ms": 0.4922,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   colorTexto: undefined,\n+   fondo: undefined,\n+   lanzaError: true\n-   colorTexto: 'green',\n-   fondo: 'greenbg',\n-   lanzaError: false\n  }\n"
+    },
+    {
+      "id": "PU-09-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1696,
+      "error": null
+    },
+    {
+      "id": "PU-09-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0948,
+      "error": null
+    },
+    {
+      "id": "PU-09-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.0677,
+      "error": null
+    },
+    {
+      "id": "PU-10-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.2989,
+      "error": null
+    },
+    {
+      "id": "PU-10-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.155,
+      "error": null
+    },
+    {
+      "id": "PU-10-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1733,
+      "error": null
+    },
+    {
+      "id": "PU-10-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.1299,
+      "error": null
+    },
+    {
+      "id": "PU-11-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1226,
+      "error": null
+    },
+    {
+      "id": "PU-11-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0959,
+      "error": null
+    },
+    {
+      "id": "PU-11-CP-03",
+      "estado": "Fallido",
+      "ms": 0.3812,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   lanzaError: true,\n+   tipo: undefined\n-   lanzaError: false,\n-   tipo: 'etiqueta'\n  }\n"
+    },
+    {
+      "id": "PU-12-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1695,
+      "error": null
+    },
+    {
+      "id": "PU-12-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1173,
+      "error": null
+    },
+    {
+      "id": "PU-12-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1053,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.0589,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.0367,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.031,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.0429,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-05",
+      "estado": "Aprobado",
+      "ms": 0.0333,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-06",
+      "estado": "Aprobado",
+      "ms": 0.03,
+      "error": null
+    },
+    {
+      "id": "PU-13-CP-07",
+      "estado": "Aprobado",
+      "ms": 0.1383,
+      "error": null
+    },
+    {
+      "id": "PU-14-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.3292,
+      "error": null
+    },
+    {
+      "id": "PU-14-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1831,
+      "error": null
+    },
+    {
+      "id": "PU-14-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1324,
+      "error": null
+    },
+    {
+      "id": "PU-14-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.0578,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.5576,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.3827,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.326,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.3099,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-05",
+      "estado": "Aprobado",
+      "ms": 2.4962,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-06",
+      "estado": "Aprobado",
+      "ms": 0.3364,
+      "error": null
+    },
+    {
+      "id": "PU-15-CP-07",
+      "estado": "Fallido",
+      "ms": 0.4358,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   contienePaciente: false\n-   contienePaciente: true\n  }\n"
+    },
+    {
+      "id": "PU-16-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1888,
+      "error": null
+    },
+    {
+      "id": "PU-16-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1427,
+      "error": null
+    },
+    {
+      "id": "PU-16-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.123,
+      "error": null
+    },
+    {
+      "id": "PU-16-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.1143,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.3276,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.3654,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.3133,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.3937,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-05",
+      "estado": "Aprobado",
+      "ms": 0.2924,
+      "error": null
+    },
+    {
+      "id": "PU-17-CP-06",
+      "estado": "Aprobado",
+      "ms": 0.265,
+      "error": null
+    },
+    {
+      "id": "PU-18-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.1759,
+      "error": null
+    },
+    {
+      "id": "PU-18-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1887,
+      "error": null
+    },
+    {
+      "id": "PU-18-CP-03",
+      "estado": "Fallido",
+      "ms": 0.367,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   coinciden: false\n-   coinciden: true\n  }\n"
+    },
+    {
+      "id": "PU-19-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.2176,
+      "error": null
+    },
+    {
+      "id": "PU-19-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.1618,
+      "error": null
+    },
+    {
+      "id": "PU-19-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1249,
+      "error": null
+    },
+    {
+      "id": "PU-20-CP-01",
+      "estado": "Aprobado",
+      "ms": 0.4613,
+      "error": null
+    },
+    {
+      "id": "PU-20-CP-02",
+      "estado": "Aprobado",
+      "ms": 0.227,
+      "error": null
+    },
+    {
+      "id": "PU-20-CP-03",
+      "estado": "Aprobado",
+      "ms": 0.1909,
+      "error": null
+    },
+    {
+      "id": "PU-20-CP-04",
+      "estado": "Aprobado",
+      "ms": 0.1892,
+      "error": null
+    },
+    {
+      "id": "PU-20-CP-05",
+      "estado": "Fallido",
+      "ms": 0.4584,
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   nombreDestino: 'Fluorización',\n+   tituloDestino: 'Nuevo servicio'\n-   nombreDestino: 'Limpieza dental',\n-   tituloDestino: 'Editar servicio'\n  }\n"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+% Generado por pruebas/generar_fichas.mjs a partir de la ejecución del 2026-12-05T07:19:03.834Z. No editar a mano.
+\needspace{20\baselineskip}\subsection{PU-01: \texttt{rgb}}
+\begin{table}[H]\centering\caption{Identificación de PU-01}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-01\\
+Módulo & Utilidades de color\\
+Función & \texttt{rgb}\\
+Descripción & Convierte un color hexadecimal en el objeto \{r, g, b\} con componentes de 0 a 1 que usa la API de Figma.\\
+Parámetros & hex: cadena con o sin «\#».\\
+Reglas y restricciones & Supone 6 dígitos hexadecimales; no valida el formato.\\
+Comportamiento esperado & Devuelve \{r, g, b\} con cada par hexadecimal dividido entre 255.\\
+Casos diseñados & 5\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-01 (code.js, línea 19)}]
+function rgb(hex){hex=hex.replace('#','');return {r:parseInt(hex.slice(0,2),16)/255,g:parseInt(hex.slice(2,4),16)/255,b:parseInt(hex.slice(4,6),16)/255};}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-02: \texttt{paint}}
+\begin{table}[H]\centering\caption{Identificación de PU-02}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-02\\
+Módulo & Utilidades de color\\
+Función & \texttt{paint}\\
+Descripción & Construye el relleno sólido de un nodo a partir de un color.\\
+Parámetros & hex: cadena de color.\\
+Reglas y restricciones & Depende de rgb().\\
+Comportamiento esperado & Devuelve [\{type: \textquotesingle{}SOLID\textquotesingle{}, color: rgb(hex)\}], un arreglo nuevo en cada llamada.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-02 (code.js, línea 20)}]
+const paint=hex=>[{type:'SOLID',color:rgb(hex)}];
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-03: \texttt{rect}}
+\begin{table}[H]\centering\caption{Identificación de PU-03}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-03\\
+Módulo & Componentes base\\
+Función & \texttt{rect}\\
+Descripción & Crea un rectángulo, lo agrega al padre y aplica tamaño, posición, relleno, radio y borde.\\
+Parámetros & p: nodo padre; n: nombre; x, y, w, h: geometría; bg: color o vacío; rad = 0; border = null.\\
+Reglas y restricciones & Sin bg el relleno es []; el borde solo se aplica si se indica, con grosor 1.\\
+Comportamiento esperado & Devuelve el rectángulo creado.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-03 (code.js, línea 21)}]
+function rect(p,n,x,y,w,h,bg,rad=0,border=null){let z=figma.createRectangle();z.name=n;z.resize(w,h);p.appendChild(z);z.x=x;z.y=y;z.fills=bg?paint(bg):[];z.cornerRadius=rad;if(border){z.strokes=paint(border);z.strokeWeight=1;}return z;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-04: \texttt{frame}}
+\begin{table}[H]\centering\caption{Identificación de PU-04}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-04\\
+Módulo & Componentes base\\
+Función & \texttt{frame}\\
+Descripción & Crea un marco (frame) con las mismas opciones que rect().\\
+Parámetros & Iguales a rect().\\
+Reglas y restricciones & clipsContent = false, para que menús y etiquetas puedan sobresalir.\\
+Comportamiento esperado & Devuelve el marco, que puede contener otros nodos.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-04 (code.js, línea 22)}]
+function frame(p,n,x,y,w,h,bg,rad=0,border=null){let z=figma.createFrame();z.name=n;z.resize(w,h);p.appendChild(z);z.x=x;z.y=y;z.fills=bg?paint(bg):[];z.cornerRadius=rad;z.clipsContent=false;if(border){z.strokes=paint(border);z.strokeWeight=1;}return z;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-05: \texttt{text}}
+\begin{table}[H]\centering\caption{Identificación de PU-05}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-05\\
+Módulo & Componentes base\\
+Función & \texttt{text}\\
+Descripción & Crea un nodo de texto con fuente Inter, tamaño, color y alineación.\\
+Parámetros & p, n, s: contenido; x, y; w = 300; size = 15; col = C.text; bold = false; align = \textquotesingle{}LEFT\textquotesingle{}.\\
+Reglas y restricciones & El contenido se convierte con String(s); el alto mínimo es 20 px (size $\times$ 1.5 si es mayor).\\
+Comportamiento esperado & Devuelve el texto con auto-ajuste de alto.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-05 (code.js, línea 23)}]
+function text(p,n,s,x,y,w=300,size=15,col=C.text,bold=false,align='LEFT'){
+let z=figma.createText();z.name=n;p.appendChild(z);z.fontName=fonts[bold?'Bold':'Regular'];z.fontSize=size;z.fills=paint(col);z.characters=String(s);z.textAutoResize='HEIGHT';z.resize(w,Math.max(20,size*1.5));z.x=x;z.y=y;z.textAlignHorizontal=align;return z;
+}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-06: \texttt{bind}}
+\begin{table}[H]\centering\caption{Identificación de PU-06}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-06\\
+Módulo & Navegación\\
+Función & \texttt{bind}\\
+Descripción & Registra un nodo y la clave de la pantalla de destino para enlazarlos al final del plugin.\\
+Parámetros & node: nodo; key: clave de pantalla.\\
+Reglas y restricciones & Solo registra si key no es vacía ni nula.\\
+Comportamiento esperado & Agrega \{node, key\} a LINKS y devuelve el mismo nodo.\\
+Casos diseñados & 4\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-06 (code.js, línea 26)}]
+function bind(node,key){if(key)LINKS.push({node,key});return node;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-07: \texttt{button}}
+\begin{table}[H]\centering\caption{Identificación de PU-07}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-07\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{button}\\
+Descripción & Dibuja un botón (marco con texto centrado) con uno de cinco estilos.\\
+Parámetros & p, label, x, y; w = 160; h = 44; style = \textquotesingle{}primary\textquotesingle{}; target = null; sz = 14.\\
+Reglas y restricciones & Estilos primary, secondary, soft, danger y ghost; un estilo desconocido usa primary; solo secondary lleva borde; margen superior mínimo del texto de 7 px.\\
+Comportamiento esperado & Devuelve el marco del botón, enlazado a target si se indica.\\
+Casos diseñados & 5\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-07 (code.js, línea 27)}]
+function button(p,label,x,y,w=160,h=44,style='primary',target=null,sz=14){const palette={primary:[C.teal,C.white],secondary:[C.white,C.teal],soft:[C.pale,C.teal],danger:[C.redbg,C.red],ghost:[C.white,C.muted]};let [bg,fg]=palette[style]||palette.primary;let f=frame(p,'Botón · '+label,x,y,w,h,bg,10,style==='secondary'?C.line:null);text(f,'Texto · '+label,label,7,Math.max(7,(h-sz*1.5)/2),w-14,sz,fg,true,'CENTER');bind(f,target);return f;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-08: \texttt{pill}}
+\begin{table}[H]\centering\caption{Identificación de PU-08}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-08\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{pill}\\
+Descripción & Dibuja una etiqueta de estado (rectángulo redondeado con texto).\\
+Parámetros & p, s: texto; x, y; w = 118; style = \textquotesingle{}green\textquotesingle{}.\\
+Reglas y restricciones & Estilos green, orange, red, teal y gray; el texto ocupa w $-$ 12.\\
+Comportamiento esperado & Agrega el rectángulo y el texto al padre; no devuelve valor.\\
+Casos diseñados & 4\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-08 (code.js, línea 28)}]
+function pill(p,s,x,y,w=118,style='green'){const colors={green:[C.greenbg,C.green],orange:[C.orangebg,C.orange],red:[C.redbg,C.red],teal:[C.pale,C.teal],gray:[C.sky,C.muted]};let [bg,fg]=colors[style];rect(p,'Estado '+s,x,y,w,28,bg,15);text(p,'Etiqueta estado',s,x+6,y+5,w-12,11,fg,true,'CENTER');}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-09: \texttt{panel}}
+\begin{table}[H]\centering\caption{Identificación de PU-09}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-09\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{panel}\\
+Descripción & Dibuja una tarjeta blanca con borde y, opcionalmente, un título.\\
+Parámetros & p, title, x, y, w, h.\\
+Reglas y restricciones & Si title es vacío o nulo no se dibuja el título; el título va en (x + 24, y + 22).\\
+Comportamiento esperado & Agrega la tarjeta al padre; no devuelve valor.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-09 (code.js, línea 29)}]
+function panel(p,title,x,y,w,h){rect(p,'Tarjeta · '+title,x,y,w,h,C.white,16,C.line);if(title)text(p,'Título tarjeta',title,x+24,y+22,w-48,18,C.navy,true);}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-10: \texttt{field}}
+\begin{table}[H]\centering\caption{Identificación de PU-10}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-10\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{field}\\
+Descripción & Dibuja un campo de formulario: etiqueta, caja con contenido y, opcionalmente, ayuda e icono de desplegable.\\
+Parámetros & p, label, value, x, y; w = 310; opciones \{invalid, help, to, placeholder, dropdown\}.\\
+Reglas y restricciones & Sin valor muestra \textquotesingle{}Seleccionar...\textquotesingle{}; invalid pinta la caja de rojo; to enlaza la caja.\\
+Comportamiento esperado & Devuelve la caja del campo.\\
+Casos diseñados & 4\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-10 (code.js, línea 30)}]
+function field(p,label,value,x,y,w=310,{invalid=false,help='',to=null,placeholder=false,dropdown=false}={}){
+text(p,'Etiqueta campo · '+label,label,x,y,w,13,C.text,true);
+let box=frame(p,'Campo editable · '+label,x,y+25,w,47,invalid?C.redbg:C.white,9,invalid?C.red:C.line);
+text(box,'Contenido · '+label,value||'Seleccionar...',14,13,w-28,14,(placeholder||!value)?C.muted:C.text);
+if(dropdown)text(box,'Desplegable','⌄',w-36,13,25,17,C.muted,true,'CENTER');
+if(to)bind(box,to);
+if(help)text(p,'Mensaje campo',help,x,y+79,w,12,invalid?C.red:C.muted);
+return box;
+}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-11: \texttt{cell}}
+\begin{table}[H]\centering\caption{Identificación de PU-11}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-11\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{cell}\\
+Descripción & Dibuja una celda de tabla como texto o como etiqueta de estado.\\
+Parámetros & p, s, x, y, w; style = \textquotesingle{}plain\textquotesingle{}.\\
+Reglas y restricciones & plain dibuja texto; cualquier otro estilo delega en pill().\\
+Comportamiento esperado & Agrega la celda al padre; no devuelve valor.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-11 (code.js, línea 40)}]
+function cell(p,s,x,y,w,style='plain'){if(style!=='plain')pill(p,s,x,y+2,w-8,style);else text(p,'Valor de tabla',s,x+2,y+8,w-6,13,C.text);}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-12: \texttt{message}}
+\begin{table}[H]\centering\caption{Identificación de PU-12}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-12\\
+Módulo & Componentes de interfaz\\
+Función & \texttt{message}\\
+Descripción & Dibuja un mensaje de error o informativo.\\
+Parámetros & p, s, x, y, w; kind = \textquotesingle{}error\textquotesingle{}.\\
+Reglas y restricciones & Solo kind = \textquotesingle{}error\textquotesingle{} usa la paleta roja; el resto usa la informativa.\\
+Comportamiento esperado & Agrega el mensaje al padre; no devuelve valor.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-12 (code.js, línea 41)}]
+function message(p,s,x,y,w,kind='error'){const fail=kind==='error';rect(p,'Mensaje',x,y,w,54,fail?C.redbg:C.pale,9);text(p,'Mensaje',s,x+15,y+17,w-30,13,fail?C.red:C.deep,true);}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-13: \texttt{bk}}
+\begin{table}[H]\centering\caption{Identificación de PU-13}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-13\\
+Módulo & Navegación\\
+Función & \texttt{bk}\\
+Descripción & Calcula la clave de la pantalla de Nueva cita según paciente, servicio, hora y menú abierto.\\
+Parámetros & pa: paciente (0–2); sv: servicio (0–1); hr: hora (0–3); menu = \textquotesingle{}\textquotesingle{}.\\
+Reglas y restricciones & Claves con nombre: P04, P04\_READY, P04\_CONFLICT y P04\_LUNCH; el resto, P04\_B\_<pa><sv><hr>\_<MENÚ>.\\
+Comportamiento esperado & Devuelve la clave como cadena.\\
+Casos diseñados & 7\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-13 (code.js, línea 110)}]
+function bk(pa,sv,hr,menu=''){if(!pa&&!sv&&!hr&&!menu)return 'P04';if(pa===1&&sv===1&&hr===2&&!menu)return 'P04_READY';if(pa===1&&sv===1&&hr===1&&!menu)return 'P04_CONFLICT';if(pa===1&&sv===1&&hr===3&&!menu)return 'P04_LUNCH';return 'P04_B_'+pa+sv+hr+'_'+(menu||'MAIN').toUpperCase();}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-14: \texttt{screen}}
+\begin{table}[H]\centering\caption{Identificación de PU-14}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-14\\
+Módulo & Navegación\\
+Función & \texttt{screen}\\
+Descripción & Crea una pantalla de 1440$\times$900 con barra lateral, menú, barra superior y título, y la registra en PAGES.\\
+Parámetros & key, title; nav = \textquotesingle{}P02\textquotesingle{}; subtitle = \textquotesingle{}\textquotesingle{}.\\
+Reglas y restricciones & Resalta la sección nav del menú; el subtítulo es opcional.\\
+Comportamiento esperado & Devuelve el marco de la pantalla.\\
+Casos diseñados & 4\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-14 (code.js, línea 44)}]
+function screen(key,title,nav='P02',subtitle=''){
+const ix=seq++;let p=figma.createFrame();p.name=key+' · '+title;p.resize(W,H);page.appendChild(p);p.x=(ix%4)*1540;p.y=Math.floor(ix/4)*1010;p.fills=paint(C.bg);p.clipsContent=true;PAGES[key]=p;
+rect(p,'Barra lateral',0,0,SIDE,H,C.white);rect(p,'Logo',27,28,40,40,C.teal,12);text(p,'Inicial marca','D',38,35,20,22,C.white,true,'CENTER');text(p,'Nombre marca','DentaGest',78,34,150,23,C.navy,true);text(p,'Tipo de servicio','CONSULTORIO DENTAL',27,98,186,11,C.muted,true);
+NAV.forEach((item,i)=>{let y=132+61*i;let n=frame(p,'Navegación · '+item[0],17,y,198,45,item[1]===nav?C.pale:C.white,9);rect(n,'Indicador',13,13,7,18,item[1]===nav?C.teal:'#C9D6DD',3);text(n,'Nombre sección',item[0],34,13,155,14,item[1]===nav?C.teal:C.muted,item[1]===nav);bind(n,item[1]);});
+rule(p,24,817,182);text(p,'Perfil','Dra. Sofía Vega',27,835,185,13,C.text,true);text(p,'Consultorio','Consultorio odontológico',27,857,186,11,C.muted);
+rect(p,'Barra superior',SIDE,0,W-SIDE,75,C.white);rule(p,SIDE,75,W-SIDE);text(p,'Título pantalla',title,271,103,900,29,C.navy,true);if(subtitle)text(p,'Descripción de sección',subtitle,272,145,975,14,C.muted);text(p,'Fecha','Lun 23 de noviembre de 2026',1133,28,273,13,C.muted,false,'RIGHT');return p;
+}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-15: \texttt{booking}}
+\begin{table}[H]\centering\caption{Identificación de PU-15}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-15\\
+Módulo & Agenda\\
+Función & \texttt{booking}\\
+Descripción & Dibuja el formulario de Nueva cita o de Atención sin cita con validación de horario.\\
+Parámetros & pa, sv, hr; menu = \textquotesingle{}\textquotesingle{}; key = bk(...); walkin = false; required = false.\\
+Reglas y restricciones & Hora 10:00 ocupada (sin superposición); 13:00 en almuerzo; required avisa campos vacíos; solo 11:30 con paciente y servicio permite agendar.\\
+Comportamiento esperado & Devuelve la pantalla, con los menús de selección cuando corresponde.\\
+Casos diseñados & 7\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-15 (code.js, línea 111)}]
+function booking(pa,sv,hr,menu='',key=null,walkin=false,required=false){key=key||bk(pa,sv,hr,menu);let patientName=BK_PAT[pa],service=BK_SRV[sv],hour=BK_HOUR[hr],conflict=hr===1,lunch=hr===3;let p=screen(key,walkin?'Atención sin cita':'Nueva cita','P03','Complete los datos para registrar la atención.');
+ panel(p,'Datos de la cita',272,207,754,599);
+ field(p,'Paciente *',patientName,299,261,320,{to:bk(pa,sv,hr,'PATIENT'),dropdown:true});
+ button(p,'+ Nuevo paciente',500,350,172,34,'secondary','NEW_PATIENT',12);
+ field(p,'Servicio *',service,671,261,322,{to:bk(pa,sv,hr,'SERVICE'),dropdown:true});
+ field(p,'Fecha *','Martes 24/11/2026',299,402,320);
+ field(p,'Hora *',hour,671,402,322,{to:bk(pa,sv,hr,'HOUR'),dropdown:true,invalid:conflict||lunch,help:conflict?'Horario ocupado. Seleccione otra hora.':lunch?'El consultorio cierra de 13:00 a 14:00.':''});
+ field(p,'Duración referencial','45 minutos',299,517,320);field(p,'Estado','Programada',671,517,322);
+ if(required)message(p,'Complete paciente, servicio y hora antes de continuar.',298,639,694);
+ else if(conflict)message(p,'Este horario ya está ocupado.',298,639,694);
+ else if(lunch)message(p,'No se permiten citas durante el almuerzo.',298,639,694);
+ else message(p,'Revise los datos antes de confirmar.',298,639,694,'info');
+ button(p,'Cancelar',299,735,187,45,'secondary','P03');button(p,'Agendar cita',755,735,237,45,'primary',pa&&sv&&hr===2?'P04_SUCCESS':(conflict||lunch)?key:'P04_REQUIRED');
+ panel(p,'Horarios del día',1043,207,359,397);
+ [['10:00 · María Pérez','Ocupado','orange'],['11:30 · Disponible','Libre','green'],['12:30 · Pablo Solís','Ocupado','orange'],['13:00–14:00 · Almuerzo','Cerrado','gray']].forEach((r,i)=>{let yy=280+75*i;text(p,'Hora',r[0],1064,yy,265,14,C.text,true);pill(p,r[1],1280,yy-7,102,r[2]);if(i!==3)rule(p,1063,yy+45,313);});
+ if(menu==='PATIENT'){let d=frame(p,'Seleccionar paciente',300,362,327,224,C.white,12,C.line);text(d,'Título','Seleccionar paciente',14,14,291,14,C.navy,true);button(d,'Beatriz Vega',12,47,303,43,'soft',bk(1,sv,hr));button(d,'Lucía Ramírez',12,99,303,43,'secondary',bk(2,sv,hr));button(d,'+ Nuevo paciente',12,151,303,43,'secondary','NEW_PATIENT');}
+ if(menu==='SERVICE'){let d=frame(p,'Seleccionar servicio',670,360,324,172,C.white,12,C.line);text(d,'Título','Seleccionar servicio',14,12,286,14,C.navy,true);button(d,'Limpieza dental · $35',12,45,296,44,'soft',bk(pa,1,hr));button(d,'Ver catálogo de servicios',12,101,296,43,'secondary','P09');}
+ if(menu==='HOUR'){let d=frame(p,'Seleccionar hora',668,492,326,234,C.white,12,C.line);text(d,'Título','Seleccione un horario',13,13,300,13,C.navy,true);button(d,'10:00',12,42,138,39,'secondary',bk(pa,sv,1));pill(d,'Ocupado',168,48,143,'orange');button(d,'11:30',12,94,138,39,'secondary',bk(pa,sv,2));pill(d,'Libre',168,100,143,'green');button(d,'13:00',12,146,138,39,'secondary',bk(pa,sv,3));pill(d,'Almuerzo',168,152,143,'gray');}
+ return p;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-16: \texttt{reminder}}
+\begin{table}[H]\centering\caption{Identificación de PU-16}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-16\\
+Módulo & Recordatorios\\
+Función & \texttt{reminder}\\
+Descripción & Dibuja la confirmación del recordatorio por WhatsApp del día anterior.\\
+Parámetros & key, who (\textquotesingle{}MARIA\textquotesingle{} o \textquotesingle{}PABLO\textquotesingle{}); sent = false; otherSent = false.\\
+Reglas y restricciones & El estado y el destino del botón dependen de si se envió este recordatorio y el del otro paciente.\\
+Comportamiento esperado & Devuelve la pantalla con el mensaje preparado.\\
+Casos diseñados & 4\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-16 (code.js, línea 86)}]
+function reminder(key,who,sent=false,otherSent=false){let name=who==='MARIA'?'María Pérez':'Pablo Solís';let t=who==='MARIA'?'10:00':'12:30';let p=screen(key,'Recordatorio de cita','P02','Confirme el envío del recordatorio');panel(p,'Recordatorio por WhatsApp',323,218,1009,468);pill(p,sent?'Enviado':'Pendiente',356,261,133,sent?'green':'orange');text(p,'Para',name+' · martes 24 de noviembre de 2026 · '+t,353,333,893,19,C.navy,true);rect(p,'Mensaje preparado',353,385,920,105,C.sky,11);text(p,'Texto','Hola, '+name+'. Le recordamos su cita odontológica del martes 24/11 a las '+t+'. ¡Le esperamos!',367,406,884,16,C.text);if(!sent)button(p,'Marcar como enviado',354,557,266,49,'primary',otherSent?'P02_BOTH_SENT':who==='MARIA'?'P02_MARIA_SENT':'P02_PABLO_SENT');else button(p,'Volver al inicio',354,557,266,49,'primary',otherSent?'P02_BOTH_SENT':who==='MARIA'?'P02_MARIA_SENT':'P02_PABLO_SENT');button(p,'Ver historial',636,557,218,49,'secondary',who==='MARIA'?'P05_MARIA':'P05_PABLO');return p;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-17: \texttt{payment}}
+\begin{table}[H]\centering\caption{Identificación de PU-17}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-17\\
+Módulo & Cobros\\
+Función & \texttt{payment}\\
+Descripción & Dibuja el registro de cobro en efectivo previo a la atención.\\
+Parámetros & key; state = \textquotesingle{}blank\textquotesingle{} (blank, zero, error, valid); patientName; service; price = 35; yes = false.\\
+Reglas y restricciones & Monto 0 rechazado; las claves P07\_CARLA usan destinos propios; la opción de varias sesiones cambia los destinos.\\
+Comportamiento esperado & Devuelve la pantalla de cobro.\\
+Casos diseñados & 6\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-17 (code.js, línea 167)}]
+function payment(key='P07',state='blank',patientName='Ana Morales',service='Limpieza dental',price=35,yes=false){let invalid=state==='error';let value=state==='blank'?'':state==='zero'||state==='error'?'0.00':price.toFixed(2);let p=screen(key,'Registrar cobro','P07','Cita programada · pago previo a la atención');
+panel(p,'Cobro · cita de '+patientName,273,207,770,553);pill(p,'Programada',838,228,170,'teal');field(p,'Paciente',patientName,298,284,345);field(p,'Servicio',service,677,284,340);field(p,'Precio sugerido','USD '+price.toFixed(2),298,398,345);field(p,'Medio de pago','Efectivo',677,398,340);field(p,'Monto recibido *',value,298,512,345,{invalid,help:invalid?'El monto debe ser mayor que cero.':'',to:key.startsWith('P07_CARLA')?'P07_CARLA_AMOUNT':yes?'P07_AMOUNT_YES':'P07_AMOUNT'});field(p,'Tratamiento de varias sesiones',yes?'Sí':'No',677,512,340,{to:yes?'P07_VALID':'P07_SESSIONS_YES'});
+if(invalid)message(p,'Introduzca un monto mayor que cero.',297,607,718);button(p,'Cancelar',299,693,195,47,'secondary','P02');let isGood=state==='valid';button(p,'Registrar pago',779,693,243,47,'primary',isGood?(key.startsWith('P07_CARLA')?'P07_CARLA_SUCCESS':'P07_SUCCESS'):(key.startsWith('P07_CARLA')?'P07_CARLA_INVALID':'P07_INVALID'));
+panel(p,'Resumen del cobro',1061,207,339,346);text(p,'Total','Importe a pagar',1083,288,280,15,C.muted);text(p,'Monto','$'+price.toFixed(2),1082,329,268,36,C.navy,true);rule(p,1083,401,286);text(p,'Detalle','Efectivo',1083,423,237,14,C.text);if(FICHAS[patientName])button(p,'Ver ficha del paciente',1079,592,295,46,'soft',FICHAS[patientName]);return p;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-18: \texttt{amtModal}}
+\begin{table}[H]\centering\caption{Identificación de PU-18}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-18\\
+Módulo & Cobros\\
+Función & \texttt{amtModal}\\
+Descripción & Dibuja el selector de monto sobre la pantalla de cobro.\\
+Parámetros & key; price = 35; carla = false.\\
+Reglas y restricciones & Ofrece 0.00 y el precio; los destinos cambian para Carla Torres.\\
+Comportamiento esperado & Devuelve la pantalla con el selector.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-18 (code.js, línea 175)}]
+function amtModal(key,price=35,carla=false){let p=payment(key,'blank',carla?'Carla Torres':'Ana Morales',carla?'Revisión':'Limpieza dental',price);let m=frame(p,'Selector de monto',297,473,346,228,C.white,14,C.line);text(m,'Título selector','Monto recibido (USD)',19,17,301,17,C.navy,true);text(m,'Ayuda','Seleccione el importe para registrar.',19,50,300,12,C.muted);button(m,'0.00',17,92,145,48,'secondary',carla?'P07_CARLA_ZERO':'P07_ZERO');button(m,price.toFixed(2),183,92,146,48,'primary',carla?'P07_CARLA_VALID':'P07_VALID');button(m,'Cancelar',19,165,309,42,'secondary',carla?'P07_CARLA':'P07');return p;}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-19: \texttt{paymentSuccess}}
+\begin{table}[H]\centering\caption{Identificación de PU-19}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-19\\
+Módulo & Cobros\\
+Función & \texttt{paymentSuccess}\\
+Descripción & Dibuja la confirmación de pago registrado.\\
+Parámetros & key; patientName; service; cost = 35; target = \textquotesingle{}PATIENT\_PAID\textquotesingle{}.\\
+Reglas y restricciones & El importe se muestra con dos decimales; P07\_CARLA\_SUCCESS vuelve a P02.\\
+Comportamiento esperado & Registra la pantalla en PAGES; no devuelve valor.\\
+Casos diseñados & 3\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-19 (code.js, línea 179)}]
+function paymentSuccess(key,patientName='Ana Morales',service='Limpieza dental',cost=35,target='PATIENT_PAID'){let p=screen(key,'Pago registrado','P07','Confirmación del pago');panel(p,'Cobro registrado correctamente',369,224,949,442);rect(p,'Sello de éxito',778,274,92,92,C.greenbg,46);text(p,'Check','✓',799,288,45,45,C.green,true,'CENTER');text(p,'Título','¡Pago registrado!',588,395,542,30,C.navy,true,'CENTER');text(p,'Detalle',patientName+' · '+service+' · $'+cost.toFixed(2)+' en efectivo',504,461,674,16,C.text,false,'CENTER');button(p,'Ver pago en historial',587,560,300,49,'primary',target);button(p,'Volver al inicio',906,560,210,49,'secondary',key==='P07_CARLA_SUCCESS'?'P02':'P02_ANA_PAID');}
+\end{lstlisting}
+
+\needspace{20\baselineskip}\subsection{PU-20: \texttt{serviceForm}}
+\begin{table}[H]\centering\caption{Identificación de PU-20}\small\renewcommand{\arraystretch}{1.3}\begin{tabularx}{\linewidth}{@{}p{4.3cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
+Identificador & PU-20\\
+Módulo & Servicios\\
+Función & \texttt{serviceForm}\\
+Descripción & Dibuja el formulario de nuevo servicio o de edición.\\
+Parámetros & key; mode = \textquotesingle{}new\textquotesingle{} (new, invalid, valid, edit).\\
+Reglas y restricciones & Precio 0 rechazado; en edición se muestra Limpieza dental a 35.00.\\
+Comportamiento esperado & Devuelve la pantalla del formulario.\\
+Casos diseñados & 5\\
+\bottomrule\end{tabularx}\end{table}
+\begin{lstlisting}[caption={Código de PU-20 (code.js, línea 185)}]
+function serviceForm(key,mode='new'){let isErr=mode==='invalid',valid=mode==='valid',editing=mode==='edit';let p=screen(key,editing?'Editar servicio':'Nuevo servicio','P09','Ingrese los datos del servicio.');panel(p,editing?'Editar datos del servicio':'Datos del servicio',273,207,910,522);field(p,'Nombre *',editing?'Limpieza dental':'Fluorización',302,287,401);field(p,'Precio USD *',editing?'35.00':valid?'25.00':'0.00',742,287,408,{invalid:isErr,help:isErr?'El precio debe ser mayor que cero.':'',to:editing?'SERVICE_VALID':'SERVICE_PRICE_PICK'});field(p,'Duración referencial',editing?'45 minutos':'30 minutos',302,405,401);field(p,'Estado',editing?'Activo':'Activo',742,405,408);if(isErr)message(p,'No se puede guardar un precio igual a cero.',303,535,845);button(p,'Cancelar',304,648,207,46,'secondary','P09');button(p,'Guardar servicio',896,648,253,46,'primary',editing?'P09':valid?'SERVICE_CATALOG_SAVED':'SERVICE_INVALID');return p;}
+\end{lstlisting}

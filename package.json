@@ -5,7 +5,9 @@
   "description": "DentaGest V3 (plugin de Figma) analizado con ESLint para la práctica de análisis estático de V&V",
   "scripts": {
     "lint": "eslint code.js",
-    "lint:json": "eslint code.js -f json -o reportes/eslint.json"
+    "lint:json": "eslint code.js -f json -o reportes/eslint.json",
+    "test": "node --test --test-reporter=spec --test-reporter-destination=stdout --test-reporter=spec --test-reporter-destination=reportes/pruebas_consola.txt --test-reporter=./pruebas/reporte-json.mjs --test-reporter-destination=reportes/pruebas_resultados.json \"pruebas/*.test.mjs\"",
+    "fichas": "node pruebas/generar_fichas.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
