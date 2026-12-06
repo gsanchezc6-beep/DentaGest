@@ -1,498 +1,498 @@
 {
-  "fecha": "2026-12-05T07:19:03.834Z",
+  "fecha": "2026-12-06T20:12:49.097Z",
   "node": "v25.9.0",
   "resultados": [
     {
       "id": "PU-01-CP-01",
       "estado": "Aprobado",
-      "ms": 1.8072,
+      "ms": 1.5849,
       "error": null
     },
     {
       "id": "PU-01-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1507,
+      "ms": 0.1156,
       "error": null
     },
     {
       "id": "PU-01-CP-03",
       "estado": "Aprobado",
-      "ms": 0.0904,
+      "ms": 0.0766,
       "error": null
     },
     {
       "id": "PU-01-CP-04",
       "estado": "Fallido",
-      "ms": 0.9668,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   b: NaN,\n+   g: 0.058823529411764705,\n-   b: 1,\n-   g: 1,\n    r: 1\n  }\n"
+      "ms": 0.9698,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   b: NaN,\n\u001b[32m+\u001b[39m   g: 0.058823529411764705,\n\u001b[31m-\u001b[39m   b: 1,\n\u001b[31m-\u001b[39m   g: 1,\n\u001b[39m    r: 1\n\u001b[39m  }\n"
     },
     {
       "id": "PU-01-CP-05",
       "estado": "Fallido",
-      "ms": 0.2788,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   lanzaError: false\n-   lanzaError: true\n  }\n"
+      "ms": 0.2871,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   lanzaError: false\n\u001b[31m-\u001b[39m   lanzaError: true\n\u001b[39m  }\n"
     },
     {
       "id": "PU-02-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1323,
+      "ms": 0.134,
       "error": null
     },
     {
       "id": "PU-02-CP-02",
       "estado": "Aprobado",
-      "ms": 0.122,
+      "ms": 0.1244,
       "error": null
     },
     {
       "id": "PU-02-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1507,
+      "ms": 0.4208,
       "error": null
     },
     {
       "id": "PU-03-CP-01",
       "estado": "Aprobado",
-      "ms": 0.2575,
+      "ms": 0.2735,
       "error": null
     },
     {
       "id": "PU-03-CP-02",
       "estado": "Aprobado",
-      "ms": 0.158,
+      "ms": 0.1624,
       "error": null
     },
     {
       "id": "PU-03-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1125,
+      "ms": 0.1212,
       "error": null
     },
     {
       "id": "PU-04-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1437,
+      "ms": 0.1053,
       "error": null
     },
     {
       "id": "PU-04-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0817,
+      "ms": 0.0869,
       "error": null
     },
     {
       "id": "PU-04-CP-03",
       "estado": "Aprobado",
-      "ms": 0.0822,
+      "ms": 0.0781,
       "error": null
     },
     {
       "id": "PU-05-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1058,
+      "ms": 0.1059,
       "error": null
     },
     {
       "id": "PU-05-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0841,
+      "ms": 0.1432,
       "error": null
     },
     {
       "id": "PU-05-CP-03",
       "estado": "Aprobado",
-      "ms": 0.0527,
+      "ms": 0.0979,
       "error": null
     },
     {
       "id": "PU-06-CP-01",
       "estado": "Aprobado",
-      "ms": 0.0813,
+      "ms": 0.1103,
       "error": null
     },
     {
       "id": "PU-06-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0568,
+      "ms": 0.058,
       "error": null
     },
     {
       "id": "PU-06-CP-03",
       "estado": "Aprobado",
-      "ms": 0.0436,
+      "ms": 0.0456,
       "error": null
     },
     {
       "id": "PU-06-CP-04",
       "estado": "Aprobado",
-      "ms": 0.6211,
+      "ms": 0.4063,
       "error": null
     },
     {
       "id": "PU-07-CP-01",
       "estado": "Aprobado",
-      "ms": 0.2359,
+      "ms": 0.182,
       "error": null
     },
     {
       "id": "PU-07-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0949,
+      "ms": 0.0941,
       "error": null
     },
     {
       "id": "PU-07-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1073,
+      "ms": 0.1034,
       "error": null
     },
     {
       "id": "PU-07-CP-04",
       "estado": "Aprobado",
-      "ms": 0.1692,
+      "ms": 0.153,
       "error": null
     },
     {
       "id": "PU-07-CP-05",
       "estado": "Aprobado",
-      "ms": 0.0744,
+      "ms": 0.0777,
       "error": null
     },
     {
       "id": "PU-08-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1194,
+      "ms": 0.1238,
       "error": null
     },
     {
       "id": "PU-08-CP-02",
       "estado": "Aprobado",
-      "ms": 0.4,
+      "ms": 0.088,
       "error": null
     },
     {
       "id": "PU-08-CP-03",
       "estado": "Aprobado",
-      "ms": 0.3012,
+      "ms": 0.0858,
       "error": null
     },
     {
       "id": "PU-08-CP-04",
       "estado": "Fallido",
-      "ms": 0.4922,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   colorTexto: undefined,\n+   fondo: undefined,\n+   lanzaError: true\n-   colorTexto: 'green',\n-   fondo: 'greenbg',\n-   lanzaError: false\n  }\n"
+      "ms": 0.3382,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   colorTexto: undefined,\n\u001b[32m+\u001b[39m   fondo: undefined,\n\u001b[32m+\u001b[39m   lanzaError: true\n\u001b[31m-\u001b[39m   colorTexto: 'green',\n\u001b[31m-\u001b[39m   fondo: 'greenbg',\n\u001b[31m-\u001b[39m   lanzaError: false\n\u001b[39m  }\n"
     },
     {
       "id": "PU-09-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1696,
+      "ms": 0.1445,
       "error": null
     },
     {
       "id": "PU-09-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0948,
+      "ms": 0.0944,
       "error": null
     },
     {
       "id": "PU-09-CP-03",
       "estado": "Aprobado",
-      "ms": 0.0677,
+      "ms": 0.0686,
       "error": null
     },
     {
       "id": "PU-10-CP-01",
       "estado": "Aprobado",
-      "ms": 0.2989,
+      "ms": 0.2718,
       "error": null
     },
     {
       "id": "PU-10-CP-02",
       "estado": "Aprobado",
-      "ms": 0.155,
+      "ms": 0.146,
       "error": null
     },
     {
       "id": "PU-10-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1733,
+      "ms": 0.1517,
       "error": null
     },
     {
       "id": "PU-10-CP-04",
       "estado": "Aprobado",
-      "ms": 0.1299,
+      "ms": 0.1178,
       "error": null
     },
     {
       "id": "PU-11-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1226,
+      "ms": 0.1112,
       "error": null
     },
     {
       "id": "PU-11-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0959,
+      "ms": 0.1784,
       "error": null
     },
     {
       "id": "PU-11-CP-03",
       "estado": "Fallido",
-      "ms": 0.3812,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   lanzaError: true,\n+   tipo: undefined\n-   lanzaError: false,\n-   tipo: 'etiqueta'\n  }\n"
+      "ms": 0.317,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   lanzaError: true,\n\u001b[32m+\u001b[39m   tipo: undefined\n\u001b[31m-\u001b[39m   lanzaError: false,\n\u001b[31m-\u001b[39m   tipo: 'etiqueta'\n\u001b[39m  }\n"
     },
     {
       "id": "PU-12-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1695,
+      "ms": 0.5744,
       "error": null
     },
     {
       "id": "PU-12-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1173,
+      "ms": 0.1568,
       "error": null
     },
     {
       "id": "PU-12-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1053,
+      "ms": 0.1168,
       "error": null
     },
     {
       "id": "PU-13-CP-01",
       "estado": "Aprobado",
-      "ms": 0.0589,
+      "ms": 0.0536,
       "error": null
     },
     {
       "id": "PU-13-CP-02",
       "estado": "Aprobado",
-      "ms": 0.0367,
+      "ms": 0.0337,
       "error": null
     },
     {
       "id": "PU-13-CP-03",
       "estado": "Aprobado",
-      "ms": 0.031,
+      "ms": 0.0242,
       "error": null
     },
     {
       "id": "PU-13-CP-04",
       "estado": "Aprobado",
-      "ms": 0.0429,
+      "ms": 0.0411,
       "error": null
     },
     {
       "id": "PU-13-CP-05",
       "estado": "Aprobado",
-      "ms": 0.0333,
+      "ms": 0.0294,
       "error": null
     },
     {
       "id": "PU-13-CP-06",
       "estado": "Aprobado",
-      "ms": 0.03,
+      "ms": 0.027,
       "error": null
     },
     {
       "id": "PU-13-CP-07",
       "estado": "Aprobado",
-      "ms": 0.1383,
+      "ms": 0.1408,
       "error": null
     },
     {
       "id": "PU-14-CP-01",
       "estado": "Aprobado",
-      "ms": 0.3292,
+      "ms": 0.3142,
       "error": null
     },
     {
       "id": "PU-14-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1831,
+      "ms": 0.1598,
       "error": null
     },
     {
       "id": "PU-14-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1324,
+      "ms": 0.1639,
       "error": null
     },
     {
       "id": "PU-14-CP-04",
       "estado": "Aprobado",
-      "ms": 0.0578,
+      "ms": 0.082,
       "error": null
     },
     {
       "id": "PU-15-CP-01",
       "estado": "Aprobado",
-      "ms": 0.5576,
+      "ms": 0.4917,
       "error": null
     },
     {
       "id": "PU-15-CP-02",
       "estado": "Aprobado",
-      "ms": 0.3827,
+      "ms": 0.3354,
       "error": null
     },
     {
       "id": "PU-15-CP-03",
       "estado": "Aprobado",
-      "ms": 0.326,
+      "ms": 0.2996,
       "error": null
     },
     {
       "id": "PU-15-CP-04",
       "estado": "Aprobado",
-      "ms": 0.3099,
+      "ms": 0.2739,
       "error": null
     },
     {
       "id": "PU-15-CP-05",
       "estado": "Aprobado",
-      "ms": 2.4962,
+      "ms": 2.2732,
       "error": null
     },
     {
       "id": "PU-15-CP-06",
       "estado": "Aprobado",
-      "ms": 0.3364,
+      "ms": 0.3015,
       "error": null
     },
     {
       "id": "PU-15-CP-07",
       "estado": "Fallido",
-      "ms": 0.4358,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   contienePaciente: false\n-   contienePaciente: true\n  }\n"
+      "ms": 0.3762,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   contienePaciente: false\n\u001b[31m-\u001b[39m   contienePaciente: true\n\u001b[39m  }\n"
     },
     {
       "id": "PU-16-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1888,
+      "ms": 0.1883,
       "error": null
     },
     {
       "id": "PU-16-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1427,
+      "ms": 0.1255,
       "error": null
     },
     {
       "id": "PU-16-CP-03",
       "estado": "Aprobado",
-      "ms": 0.123,
+      "ms": 0.1816,
       "error": null
     },
     {
       "id": "PU-16-CP-04",
       "estado": "Aprobado",
-      "ms": 0.1143,
+      "ms": 0.1379,
       "error": null
     },
     {
       "id": "PU-17-CP-01",
       "estado": "Aprobado",
-      "ms": 0.3276,
+      "ms": 0.2829,
       "error": null
     },
     {
       "id": "PU-17-CP-02",
       "estado": "Aprobado",
-      "ms": 0.3654,
+      "ms": 0.2351,
       "error": null
     },
     {
       "id": "PU-17-CP-03",
       "estado": "Aprobado",
-      "ms": 0.3133,
+      "ms": 0.2098,
       "error": null
     },
     {
       "id": "PU-17-CP-04",
       "estado": "Aprobado",
-      "ms": 0.3937,
+      "ms": 0.3457,
       "error": null
     },
     {
       "id": "PU-17-CP-05",
       "estado": "Aprobado",
-      "ms": 0.2924,
+      "ms": 0.2376,
       "error": null
     },
     {
       "id": "PU-17-CP-06",
       "estado": "Aprobado",
-      "ms": 0.265,
+      "ms": 0.2252,
       "error": null
     },
     {
       "id": "PU-18-CP-01",
       "estado": "Aprobado",
-      "ms": 0.1759,
+      "ms": 0.1583,
       "error": null
     },
     {
       "id": "PU-18-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1887,
+      "ms": 0.1628,
       "error": null
     },
     {
       "id": "PU-18-CP-03",
       "estado": "Fallido",
-      "ms": 0.367,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   coinciden: false\n-   coinciden: true\n  }\n"
+      "ms": 0.297,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   coinciden: false\n\u001b[31m-\u001b[39m   coinciden: true\n\u001b[39m  }\n"
     },
     {
       "id": "PU-19-CP-01",
       "estado": "Aprobado",
-      "ms": 0.2176,
+      "ms": 0.1485,
       "error": null
     },
     {
       "id": "PU-19-CP-02",
       "estado": "Aprobado",
-      "ms": 0.1618,
+      "ms": 0.1163,
       "error": null
     },
     {
       "id": "PU-19-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1249,
+      "ms": 0.0949,
       "error": null
     },
     {
       "id": "PU-20-CP-01",
       "estado": "Aprobado",
-      "ms": 0.4613,
+      "ms": 0.1789,
       "error": null
     },
     {
       "id": "PU-20-CP-02",
       "estado": "Aprobado",
-      "ms": 0.227,
+      "ms": 0.155,
       "error": null
     },
     {
       "id": "PU-20-CP-03",
       "estado": "Aprobado",
-      "ms": 0.1909,
+      "ms": 0.1446,
       "error": null
     },
     {
       "id": "PU-20-CP-04",
       "estado": "Aprobado",
-      "ms": 0.1892,
+      "ms": 0.1521,
       "error": null
     },
     {
       "id": "PU-20-CP-05",
       "estado": "Fallido",
-      "ms": 0.4584,
-      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n+   nombreDestino: 'Fluorización',\n+   tituloDestino: 'Nuevo servicio'\n-   nombreDestino: 'Limpieza dental',\n-   tituloDestino: 'Editar servicio'\n  }\n"
+      "ms": 0.5497,
+      "error": "Expected values to be strictly deep-equal:\n\u001b[32m+ actual\u001b[39m \u001b[31m- expected\u001b[39m\n\n\u001b[39m  {\n\u001b[32m+\u001b[39m   nombreDestino: 'Fluorización',\n\u001b[32m+\u001b[39m   tituloDestino: 'Nuevo servicio'\n\u001b[31m-\u001b[39m   nombreDestino: 'Limpieza dental',\n\u001b[31m-\u001b[39m   tituloDestino: 'Editar servicio'\n\u001b[39m  }\n"
     }
   ]
 }

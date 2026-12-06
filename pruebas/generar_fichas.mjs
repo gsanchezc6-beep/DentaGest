@@ -39,10 +39,10 @@ const ficha = (c) => {
   const obs = [c.obs, fallo ? `Defecto ${DEFECTOS[c.id] ?? '[PENDIENTE] sin clasificar'} registrado.` : 'Sin defectos observados.'].filter(Boolean).join(' ');
   const filas = [
     ['ID del caso', c.id], ['Nombre', tex(c.nombre)],
-    ['Precondiciones', `Node.js ${node}; code.js del commit ${commit} sin modificar, cargado con el objeto figma simulado.`],
+    ['Precondiciones', `Node.js ${node}; code.js del commit ${commit}, cargado sin cambios con figma simulado.`],
     ['Objetivo', tex(c.obj)], ['Módulo o función', `${c.unidad} / ${tex(c.funcion)}()`],
     ['Datos de entrada', '\\texttt{' + tex(c.entrada) + '}'], ['Resultado esperado', tex(c.esp)],
-    ['Pasos de ejecución', `1) En la raíz del repositorio, ejecutar \\texttt{node -{}-test -{}-test-name-pattern=${c.id} pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca ${tex(c.funcion)}() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.`],
+    ['Pasos de ejecución', `1) En la raíz del repositorio, ejecutar \\texttt{node -{}-test -{}-test-name-pattern=${c.id} pruebas/unidades.test.mjs}. 2) El caso invoca ${tex(c.funcion)}() y compara lo obtenido con lo esperado.`],
     ['Resultado obtenido', '\\texttt{' + tex(fmt(fallo ? o.obtenido : o.comparado)) + '}'],
     ['Estado', fallo ? '\\textbf{Fallido}' : 'Aprobado'], ['Tiempo de ejecución', ms(r.ms)], ['Observaciones', tex(obs)],
   ];
@@ -92,7 +92,8 @@ writeFileSync(new URL('../reportes/unidades.tex', import.meta.url), unidadesTex)
 console.log('Unidades: ' + UNIDADES.length);
 
 // Datos de la ejecución como macros LaTeX, y salida de consola sin trazas de pila, para la sección de evidencias.
-const consola = readFileSync(new URL('../reportes/pruebas_consola.txt', import.meta.url), 'utf8');
+// En una terminal real el reporter spec escribe colores ANSI también en el archivo: se quitan.
+const consola = readFileSync(new URL('../reportes/pruebas_consola.txt', import.meta.url), 'utf8').replace(/\x1b\[[0-9;]*m/g, '');
 const duracion = Number(consola.match(/duration_ms ([\d.]+)/)?.[1]);
 const cuando = new Date(fecha).toLocaleString('es-EC', { dateStyle: 'long', timeStyle: 'short', timeZone: 'America/Guayaquil' });
 const macros = { pruebasTotal: CASOS.length, pruebasAprobados: aprobados, pruebasFallidos: CASOS.length - aprobados,

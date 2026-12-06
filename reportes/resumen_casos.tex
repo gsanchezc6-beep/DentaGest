@@ -1,87 +1,87 @@
-% Generado por pruebas/generar_fichas.mjs a partir de la ejecución del 2026-12-05T07:19:03.834Z. No editar a mano.
+% Generado por pruebas/generar_fichas.mjs a partir de la ejecución del 2026-12-06T20:12:49.097Z. No editar a mano.
 \begin{longtable}{@{}lllp{4.6cm}lr@{}}\caption{Registro resumido de casos de prueba}\label{tab:resumen}\\\toprule ID & Función & Tipo & Nombre & Estado & Tiempo\\ \midrule\endfirsthead
 \toprule ID & Función & Tipo & Nombre & Estado & Tiempo\\ \midrule\endhead
-PU-01-CP-01 & rgb & Positivo & Convierte un color de la paleta & Aprobado & 1,807 ms\\
-PU-01-CP-02 & rgb & Límite & Negro, valor mínimo & Aprobado & 0,151 ms\\
-PU-01-CP-03 & rgb & Límite & Blanco sin «\#», valor máximo & Aprobado & 0,090 ms\\
-PU-01-CP-04 & rgb & Excepcional & Notación abreviada de 3 dígitos & Fallido & 0,967 ms\\
-PU-01-CP-05 & rgb & Negativo & Caracteres no hexadecimales & Fallido & 0,279 ms\\
-PU-02-CP-01 & paint & Positivo & Relleno sólido blanco & Aprobado & 0,132 ms\\
-PU-02-CP-02 & paint & Positivo & Rellenos independientes & Aprobado & 0,122 ms\\
-PU-02-CP-03 & paint & Excepcional & Color ausente & Aprobado & 0,151 ms\\
-PU-03-CP-01 & rect & Positivo & Rectángulo con fondo, radio y borde & Aprobado & 0,258 ms\\
-PU-03-CP-02 & rect & Límite & Sin fondo y valores por defecto & Aprobado & 0,158 ms\\
-PU-03-CP-03 & rect & Combinación & Borde sin fondo & Aprobado & 0,113 ms\\
-PU-04-CP-01 & frame & Positivo & Marco completo & Aprobado & 0,144 ms\\
-PU-04-CP-02 & frame & Límite & Valores por defecto & Aprobado & 0,082 ms\\
-PU-04-CP-03 & frame & Combinación & Marco como contenedor & Aprobado & 0,082 ms\\
+PU-01-CP-01 & rgb & Positivo & Convierte un color de la paleta & Aprobado & 1,585 ms\\
+PU-01-CP-02 & rgb & Límite & Negro, valor mínimo & Aprobado & 0,116 ms\\
+PU-01-CP-03 & rgb & Límite & Blanco sin «\#», valor máximo & Aprobado & 0,077 ms\\
+PU-01-CP-04 & rgb & Excepcional & Notación abreviada de 3 dígitos & Fallido & 0,970 ms\\
+PU-01-CP-05 & rgb & Negativo & Caracteres no hexadecimales & Fallido & 0,287 ms\\
+PU-02-CP-01 & paint & Positivo & Relleno sólido blanco & Aprobado & 0,134 ms\\
+PU-02-CP-02 & paint & Positivo & Rellenos independientes & Aprobado & 0,124 ms\\
+PU-02-CP-03 & paint & Excepcional & Color ausente & Aprobado & 0,421 ms\\
+PU-03-CP-01 & rect & Positivo & Rectángulo con fondo, radio y borde & Aprobado & 0,274 ms\\
+PU-03-CP-02 & rect & Límite & Sin fondo y valores por defecto & Aprobado & 0,162 ms\\
+PU-03-CP-03 & rect & Combinación & Borde sin fondo & Aprobado & 0,121 ms\\
+PU-04-CP-01 & frame & Positivo & Marco completo & Aprobado & 0,105 ms\\
+PU-04-CP-02 & frame & Límite & Valores por defecto & Aprobado & 0,087 ms\\
+PU-04-CP-03 & frame & Combinación & Marco como contenedor & Aprobado & 0,078 ms\\
 PU-05-CP-01 & text & Positivo & Texto con valores por defecto & Aprobado & 0,106 ms\\
-PU-05-CP-02 & text & Límite & Alto mínimo con letra pequeña & Aprobado & 0,084 ms\\
-PU-05-CP-03 & text & Combinación & Contenido numérico & Aprobado & 0,053 ms\\
-PU-06-CP-01 & bind & Positivo & Registra un enlace & Aprobado & 0,081 ms\\
-PU-06-CP-02 & bind & Negativo & Destino nulo & Aprobado & 0,057 ms\\
-PU-06-CP-03 & bind & Límite & Destino vacío & Aprobado & 0,044 ms\\
-PU-06-CP-04 & bind & Combinación & Todos los enlaces del prototipo tienen destino & Aprobado & 0,621 ms\\
-PU-07-CP-01 & button & Positivo & Botón primario por defecto & Aprobado & 0,236 ms\\
-PU-07-CP-02 & button & Positivo & Botón secundario con destino & Aprobado & 0,095 ms\\
-PU-07-CP-03 & button & Positivo & Botón de peligro & Aprobado & 0,107 ms\\
-PU-07-CP-04 & button & Negativo & Estilo inexistente & Aprobado & 0,169 ms\\
-PU-07-CP-05 & button & Límite & Margen vertical mínimo del texto & Aprobado & 0,074 ms\\
-PU-08-CP-01 & pill & Positivo & Etiqueta verde por defecto & Aprobado & 0,119 ms\\
-PU-08-CP-02 & pill & Positivo & Etiqueta naranja de pendiente & Aprobado & 0,400 ms\\
-PU-08-CP-03 & pill & Positivo & Etiqueta gris de cerrado & Aprobado & 0,301 ms\\
-PU-08-CP-04 & pill & Negativo & Estilo inexistente & Fallido & 0,492 ms\\
-PU-09-CP-01 & panel & Positivo & Tarjeta con título & Aprobado & 0,170 ms\\
-PU-09-CP-02 & panel & Límite & Título vacío & Aprobado & 0,095 ms\\
-PU-09-CP-03 & panel & Negativo & Título nulo & Aprobado & 0,068 ms\\
-PU-10-CP-01 & field & Positivo & Campo con valor & Aprobado & 0,299 ms\\
-PU-10-CP-02 & field & Límite & Campo vacío & Aprobado & 0,155 ms\\
-PU-10-CP-03 & field & Negativo & Campo inválido con ayuda & Aprobado & 0,173 ms\\
-PU-10-CP-04 & field & Combinación & Desplegable con destino y marcador & Aprobado & 0,130 ms\\
-PU-11-CP-01 & cell & Positivo & Celda de texto plano & Aprobado & 0,123 ms\\
-PU-11-CP-02 & cell & Positivo & Celda con etiqueta de estado & Aprobado & 0,096 ms\\
-PU-11-CP-03 & cell & Negativo & Estilo de celda inexistente & Fallido & 0,381 ms\\
-PU-12-CP-01 & message & Positivo & Mensaje de error por defecto & Aprobado & 0,170 ms\\
-PU-12-CP-02 & message & Positivo & Mensaje informativo & Aprobado & 0,117 ms\\
-PU-12-CP-03 & message & Negativo & Tipo no previsto & Aprobado & 0,105 ms\\
-PU-13-CP-01 & bk & Límite & Formulario vacío & Aprobado & 0,059 ms\\
-PU-13-CP-02 & bk & Positivo & Cita lista para agendar & Aprobado & 0,037 ms\\
-PU-13-CP-03 & bk & Negativo & Horario ocupado & Aprobado & 0,031 ms\\
-PU-13-CP-04 & bk & Negativo & Hora de almuerzo & Aprobado & 0,043 ms\\
-PU-13-CP-05 & bk & Positivo & Otra paciente & Aprobado & 0,033 ms\\
-PU-13-CP-06 & bk & Combinación & Menú en minúsculas & Aprobado & 0,030 ms\\
-PU-13-CP-07 & bk & Combinación & Todas las claves tienen pantalla & Aprobado & 0,138 ms\\
-PU-14-CP-01 & screen & Positivo & Pantalla completa & Aprobado & 0,329 ms\\
-PU-14-CP-02 & screen & Límite & Valores por defecto & Aprobado & 0,183 ms\\
-PU-14-CP-03 & screen & Negativo & Sección inexistente & Aprobado & 0,132 ms\\
-PU-14-CP-04 & screen & Combinación & Claves únicas en el prototipo & Aprobado & 0,058 ms\\
-PU-15-CP-01 & booking & Positivo & Cita en horario libre & Aprobado & 0,558 ms\\
-PU-15-CP-02 & booking & Negativo & Cita superpuesta & Aprobado & 0,383 ms\\
-PU-15-CP-03 & booking & Negativo & Cita en el almuerzo & Aprobado & 0,326 ms\\
-PU-15-CP-04 & booking & Límite & Campos obligatorios vacíos & Aprobado & 0,310 ms\\
-PU-15-CP-05 & booking & Positivo & Atención sin cita & Aprobado & 2,496 ms\\
-PU-15-CP-06 & booking & Combinación & Menú de horas & Aprobado & 0,336 ms\\
-PU-15-CP-07 & booking & Combinación & Confirmación de otra paciente & Fallido & 0,436 ms\\
-PU-16-CP-01 & reminder & Positivo & Recordatorio pendiente de María & Aprobado & 0,189 ms\\
-PU-16-CP-02 & reminder & Positivo & Recordatorio ya enviado de Pablo & Aprobado & 0,143 ms\\
-PU-16-CP-03 & reminder & Combinación & El otro recordatorio ya se envió & Aprobado & 0,123 ms\\
-PU-16-CP-04 & reminder & Positivo & Texto del mensaje de WhatsApp & Aprobado & 0,114 ms\\
-PU-17-CP-01 & payment & Positivo & Cobro inicial sin monto & Aprobado & 0,328 ms\\
-PU-17-CP-02 & payment & Positivo & Monto válido & Aprobado & 0,365 ms\\
-PU-17-CP-03 & payment & Negativo & Monto cero rechazado & Aprobado & 0,313 ms\\
-PU-17-CP-04 & payment & Límite & Monto cero aún no enviado & Aprobado & 0,394 ms\\
-PU-17-CP-05 & payment & Combinación & Cobro de Carla Torres & Aprobado & 0,292 ms\\
-PU-17-CP-06 & payment & Combinación & Tratamiento de varias sesiones & Aprobado & 0,265 ms\\
-PU-18-CP-01 & amtModal & Positivo & Selector de monto de Ana & Aprobado & 0,176 ms\\
-PU-18-CP-02 & amtModal & Positivo & Selector de monto de Carla & Aprobado & 0,189 ms\\
-PU-18-CP-03 & amtModal & Combinación & Servicio coherente con la pantalla de cobro & Fallido & 0,367 ms\\
-PU-19-CP-01 & paymentSuccess & Positivo & Confirmación con valores por defecto & Aprobado & 0,218 ms\\
-PU-19-CP-02 & paymentSuccess & Combinación & Confirmación de Carla & Aprobado & 0,162 ms\\
-PU-19-CP-03 & paymentSuccess & Límite & Formato de importe con decimales & Aprobado & 0,125 ms\\
-PU-20-CP-01 & serviceForm & Positivo & Nuevo servicio & Aprobado & 0,461 ms\\
-PU-20-CP-02 & serviceForm & Negativo & Precio cero rechazado & Aprobado & 0,227 ms\\
-PU-20-CP-03 & serviceForm & Positivo & Precio válido & Aprobado & 0,191 ms\\
-PU-20-CP-04 & serviceForm & Positivo & Editar servicio & Aprobado & 0,189 ms\\
-PU-20-CP-05 & serviceForm & Combinación & Navegación desde el precio en edición & Fallido & 0,458 ms\\
+PU-05-CP-02 & text & Límite & Alto mínimo con letra pequeña & Aprobado & 0,143 ms\\
+PU-05-CP-03 & text & Combinación & Contenido numérico & Aprobado & 0,098 ms\\
+PU-06-CP-01 & bind & Positivo & Registra un enlace & Aprobado & 0,110 ms\\
+PU-06-CP-02 & bind & Negativo & Destino nulo & Aprobado & 0,058 ms\\
+PU-06-CP-03 & bind & Límite & Destino vacío & Aprobado & 0,046 ms\\
+PU-06-CP-04 & bind & Combinación & Todos los enlaces del prototipo tienen destino & Aprobado & 0,406 ms\\
+PU-07-CP-01 & button & Positivo & Botón primario por defecto & Aprobado & 0,182 ms\\
+PU-07-CP-02 & button & Positivo & Botón secundario con destino & Aprobado & 0,094 ms\\
+PU-07-CP-03 & button & Positivo & Botón de peligro & Aprobado & 0,103 ms\\
+PU-07-CP-04 & button & Negativo & Estilo inexistente & Aprobado & 0,153 ms\\
+PU-07-CP-05 & button & Límite & Margen vertical mínimo del texto & Aprobado & 0,078 ms\\
+PU-08-CP-01 & pill & Positivo & Etiqueta verde por defecto & Aprobado & 0,124 ms\\
+PU-08-CP-02 & pill & Positivo & Etiqueta naranja de pendiente & Aprobado & 0,088 ms\\
+PU-08-CP-03 & pill & Positivo & Etiqueta gris de cerrado & Aprobado & 0,086 ms\\
+PU-08-CP-04 & pill & Negativo & Estilo inexistente & Fallido & 0,338 ms\\
+PU-09-CP-01 & panel & Positivo & Tarjeta con título & Aprobado & 0,144 ms\\
+PU-09-CP-02 & panel & Límite & Título vacío & Aprobado & 0,094 ms\\
+PU-09-CP-03 & panel & Negativo & Título nulo & Aprobado & 0,069 ms\\
+PU-10-CP-01 & field & Positivo & Campo con valor & Aprobado & 0,272 ms\\
+PU-10-CP-02 & field & Límite & Campo vacío & Aprobado & 0,146 ms\\
+PU-10-CP-03 & field & Negativo & Campo inválido con ayuda & Aprobado & 0,152 ms\\
+PU-10-CP-04 & field & Combinación & Desplegable con destino y marcador & Aprobado & 0,118 ms\\
+PU-11-CP-01 & cell & Positivo & Celda de texto plano & Aprobado & 0,111 ms\\
+PU-11-CP-02 & cell & Positivo & Celda con etiqueta de estado & Aprobado & 0,178 ms\\
+PU-11-CP-03 & cell & Negativo & Estilo de celda inexistente & Fallido & 0,317 ms\\
+PU-12-CP-01 & message & Positivo & Mensaje de error por defecto & Aprobado & 0,574 ms\\
+PU-12-CP-02 & message & Positivo & Mensaje informativo & Aprobado & 0,157 ms\\
+PU-12-CP-03 & message & Negativo & Tipo no previsto & Aprobado & 0,117 ms\\
+PU-13-CP-01 & bk & Límite & Formulario vacío & Aprobado & 0,054 ms\\
+PU-13-CP-02 & bk & Positivo & Cita lista para agendar & Aprobado & 0,034 ms\\
+PU-13-CP-03 & bk & Negativo & Horario ocupado & Aprobado & 0,024 ms\\
+PU-13-CP-04 & bk & Negativo & Hora de almuerzo & Aprobado & 0,041 ms\\
+PU-13-CP-05 & bk & Positivo & Otra paciente & Aprobado & 0,029 ms\\
+PU-13-CP-06 & bk & Combinación & Menú en minúsculas & Aprobado & 0,027 ms\\
+PU-13-CP-07 & bk & Combinación & Todas las claves tienen pantalla & Aprobado & 0,141 ms\\
+PU-14-CP-01 & screen & Positivo & Pantalla completa & Aprobado & 0,314 ms\\
+PU-14-CP-02 & screen & Límite & Valores por defecto & Aprobado & 0,160 ms\\
+PU-14-CP-03 & screen & Negativo & Sección inexistente & Aprobado & 0,164 ms\\
+PU-14-CP-04 & screen & Combinación & Claves únicas en el prototipo & Aprobado & 0,082 ms\\
+PU-15-CP-01 & booking & Positivo & Cita en horario libre & Aprobado & 0,492 ms\\
+PU-15-CP-02 & booking & Negativo & Cita superpuesta & Aprobado & 0,335 ms\\
+PU-15-CP-03 & booking & Negativo & Cita en el almuerzo & Aprobado & 0,300 ms\\
+PU-15-CP-04 & booking & Límite & Campos obligatorios vacíos & Aprobado & 0,274 ms\\
+PU-15-CP-05 & booking & Positivo & Atención sin cita & Aprobado & 2,273 ms\\
+PU-15-CP-06 & booking & Combinación & Menú de horas & Aprobado & 0,301 ms\\
+PU-15-CP-07 & booking & Combinación & Confirmación de otra paciente & Fallido & 0,376 ms\\
+PU-16-CP-01 & reminder & Positivo & Recordatorio pendiente de María & Aprobado & 0,188 ms\\
+PU-16-CP-02 & reminder & Positivo & Recordatorio ya enviado de Pablo & Aprobado & 0,126 ms\\
+PU-16-CP-03 & reminder & Combinación & El otro recordatorio ya se envió & Aprobado & 0,182 ms\\
+PU-16-CP-04 & reminder & Positivo & Texto del mensaje de WhatsApp & Aprobado & 0,138 ms\\
+PU-17-CP-01 & payment & Positivo & Cobro inicial sin monto & Aprobado & 0,283 ms\\
+PU-17-CP-02 & payment & Positivo & Monto válido & Aprobado & 0,235 ms\\
+PU-17-CP-03 & payment & Negativo & Monto cero rechazado & Aprobado & 0,210 ms\\
+PU-17-CP-04 & payment & Límite & Monto cero aún no enviado & Aprobado & 0,346 ms\\
+PU-17-CP-05 & payment & Combinación & Cobro de Carla Torres & Aprobado & 0,238 ms\\
+PU-17-CP-06 & payment & Combinación & Tratamiento de varias sesiones & Aprobado & 0,225 ms\\
+PU-18-CP-01 & amtModal & Positivo & Selector de monto de Ana & Aprobado & 0,158 ms\\
+PU-18-CP-02 & amtModal & Positivo & Selector de monto de Carla & Aprobado & 0,163 ms\\
+PU-18-CP-03 & amtModal & Combinación & Servicio coherente con la pantalla de cobro & Fallido & 0,297 ms\\
+PU-19-CP-01 & paymentSuccess & Positivo & Confirmación con valores por defecto & Aprobado & 0,148 ms\\
+PU-19-CP-02 & paymentSuccess & Combinación & Confirmación de Carla & Aprobado & 0,116 ms\\
+PU-19-CP-03 & paymentSuccess & Límite & Formato de importe con decimales & Aprobado & 0,095 ms\\
+PU-20-CP-01 & serviceForm & Positivo & Nuevo servicio & Aprobado & 0,179 ms\\
+PU-20-CP-02 & serviceForm & Negativo & Precio cero rechazado & Aprobado & 0,155 ms\\
+PU-20-CP-03 & serviceForm & Positivo & Precio válido & Aprobado & 0,145 ms\\
+PU-20-CP-04 & serviceForm & Positivo & Editar servicio & Aprobado & 0,152 ms\\
+PU-20-CP-05 & serviceForm & Combinación & Navegación desde el precio en edición & Fallido & 0,550 ms\\
 \midrule\multicolumn{6}{@{}l}{Total: 82 casos; 75 aprobados; 7 fallidos.}\\
 \bottomrule\end{longtable}

@@ -1,223 +1,223 @@
-% Generado por pruebas/generar_fichas.mjs a partir de la ejecución del 2026-12-05T07:19:03.834Z. No editar a mano.
+% Generado por pruebas/generar_fichas.mjs a partir de la ejecución del 2026-12-06T20:12:49.097Z. No editar a mano.
 \begin{table}[H]\centering\caption{Ficha del caso PU-01-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-01-CP-01\\
 Nombre & Convierte un color de la paleta\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un color hexadecimal de 6 dígitos con «\#» se convierte a componentes entre 0 y 1.\\
 Módulo o función & PU-01 / rgb()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}\#13858A\textquotesingle{}}\\
 Resultado esperado & \{r: 19/255, g: 133/255, b: 138/255\}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rgb() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca rgb() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{r: 0.07450980392156863, g: 0.5215686274509804, b: 0.5411764705882353\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 1,807 ms\\
+Tiempo de ejecución & 1,585 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-01-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-01-CP-02\\
 Nombre & Negro, valor mínimo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el extremo inferior del rango de cada componente.\\
 Módulo o función & PU-01 / rgb()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}\#000000\textquotesingle{}}\\
 Resultado esperado & \{r: 0, g: 0, b: 0\}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rgb() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca rgb() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{r: 0, g: 0, b: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,151 ms\\
+Tiempo de ejecución & 0,116 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-01-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-01-CP-03\\
 Nombre & Blanco sin «\#», valor máximo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el extremo superior y que el «\#» es opcional.\\
 Módulo o función & PU-01 / rgb()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}FFFFFF\textquotesingle{}}\\
 Resultado esperado & \{r: 1, g: 1, b: 1\}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rgb() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca rgb() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{r: 1, g: 1, b: 1\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,090 ms\\
+Tiempo de ejecución & 0,077 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-01-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-01-CP-04\\
 Nombre & Notación abreviada de 3 dígitos\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que la notación abreviada de CSS (\#RGB) se interpreta como \#RRGGBB.\\
 Módulo o función & PU-01 / rgb()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}\#FFF\textquotesingle{}}\\
 Resultado esperado & \{r: 1, g: 1, b: 1\}, igual que \#FFFFFF\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rgb() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca rgb() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{r: 1, g: 0.058823529411764705, b: NaN\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,967 ms\\
+Tiempo de ejecución & 0,970 ms\\
 Observaciones & Hoy el plugin solo llama a rgb() con los colores de 6 dígitos de la constante C; el defecto está latente. Defecto D-01 (robustez, latente) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-01-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-01-CP-05\\
 Nombre & Caracteres no hexadecimales\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un color inválido se rechaza en lugar de producir valores NaN.\\
 Módulo o función & PU-01 / rgb()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}zz1234\textquotesingle{}}\\
 Resultado esperado & Lanza un error de color inválido\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rgb() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-01-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca rgb() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: false, valor: \{r: NaN, g: 0.07058823529411765, b: 0.20392156862745098\}\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,279 ms\\
+Tiempo de ejecución & 0,287 ms\\
 Observaciones & Un NaN llegaría sin aviso a la propiedad fills de Figma. Defecto D-02 (robustez, latente) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-02-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-02-CP-01\\
 Nombre & Relleno sólido blanco\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la estructura de relleno que espera la API de Figma.\\
 Módulo o función & PU-02 / paint()\\
 Datos de entrada & \texttt{hex = \textquotesingle{}\#FFFFFF\textquotesingle{}}\\
 Resultado esperado & [\{type: \textquotesingle{}SOLID\textquotesingle{}, color: \{r: 1, g: 1, b: 1\}\}]\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paint() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca paint() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{[\{type: \textquotesingle{}SOLID\textquotesingle{}, color: \{r: 1, g: 1, b: 1\}\}]}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,132 ms\\
+Tiempo de ejecución & 0,134 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-02-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-02-CP-02\\
 Nombre & Rellenos independientes\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que cada llamada devuelve un arreglo nuevo, para que modificar un nodo no afecte a otro.\\
 Módulo o función & PU-02 / paint()\\
 Datos de entrada & \texttt{Dos llamadas con hex = \textquotesingle{}\#13858A\textquotesingle{}}\\
 Resultado esperado & Mismo contenido y distinta referencia\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paint() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca paint() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{mismoContenido: true, mismaReferencia: false\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,122 ms\\
+Tiempo de ejecución & 0,124 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-02-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-02-CP-03\\
 Nombre & Color ausente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que la ausencia de color no produce un relleno silencioso.\\
 Módulo o función & PU-02 / paint()\\
 Datos de entrada & \texttt{hex = undefined}\\
 Resultado esperado & Lanza un error\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paint() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-02-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca paint() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: true\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,151 ms\\
+Tiempo de ejecución & 0,421 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-03-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-03-CP-01\\
 Nombre & Rectángulo con fondo, radio y borde\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que se aplican todos los parámetros y se añade al padre.\\
 Módulo o función & PU-03 / rect()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Caja\textquotesingle{}, 10, 20, 100, 50, C.white, 8, C.line}\\
 Resultado esperado & Nodo «Caja» en (10, 20), 100$\times$50, fondo white, borde line de 1 px, radio 8, dentro de p\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rect() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca rect() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{nombre: \textquotesingle{}Caja\textquotesingle{}, x: 10, y: 20, ancho: 100, alto: 50, fondo: \textquotesingle{}white\textquotesingle{}, borde: \textquotesingle{}line\textquotesingle{}, grosor: 1, radio: 8, enPadre: true\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,258 ms\\
+Tiempo de ejecución & 0,274 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-03-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-03-CP-02\\
 Nombre & Sin fondo y valores por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar los valores por defecto de radio (0) y borde (ninguno) con fondo nulo.\\
 Módulo o función & PU-03 / rect()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Caja\textquotesingle{}, 0, 0, 40, 40, null}\\
 Resultado esperado & Relleno transparente, sin borde, radio 0\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rect() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca rect() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}transparente\textquotesingle{}, borde: null, grosor: null, radio: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,158 ms\\
+Tiempo de ejecución & 0,162 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-03-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-03-CP-03\\
 Nombre & Borde sin fondo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el borde se dibuja aunque el fondo sea una cadena vacía.\\
 Módulo o función & PU-03 / rect()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Caja\textquotesingle{}, 5, 5, 30, 30, \textquotesingle{}\textquotesingle{}, 4, C.red}\\
 Resultado esperado & Relleno transparente, borde red de 1 px, radio 4\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca rect() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-03-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca rect() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}transparente\textquotesingle{}, borde: \textquotesingle{}red\textquotesingle{}, grosor: 1, radio: 4\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,113 ms\\
+Tiempo de ejecución & 0,121 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-04-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-04-CP-01\\
 Nombre & Marco completo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar parámetros, borde y que el marco no recorta su contenido.\\
 Módulo o función & PU-04 / frame()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Marco\textquotesingle{}, 10, 20, 200, 100, C.pale, 12, C.line}\\
 Resultado esperado & Marco 200$\times$100 en (10, 20), fondo pale, borde line, radio 12, clipsContent = false\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca frame() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca frame() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{nombre: \textquotesingle{}Marco\textquotesingle{}, x: 10, y: 20, ancho: 200, alto: 100, fondo: \textquotesingle{}pale\textquotesingle{}, borde: \textquotesingle{}line\textquotesingle{}, grosor: 1, radio: 12, recorta: false\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,144 ms\\
+Tiempo de ejecución & 0,105 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-04-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-04-CP-02\\
 Nombre & Valores por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar radio 0 y ausencia de borde cuando no se indican.\\
 Módulo o función & PU-04 / frame()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Marco\textquotesingle{}, 0, 0, 50, 50, C.white}\\
 Resultado esperado & Fondo white, sin borde, radio 0, sin recorte\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca frame() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca frame() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}white\textquotesingle{}, borde: null, radio: 0, recorta: false\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,082 ms\\
+Tiempo de ejecución & 0,087 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-04-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-04-CP-03\\
 Nombre & Marco como contenedor\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el marco devuelto puede recibir hijos (uso en botones y menús).\\
 Módulo o función & PU-04 / frame()\\
 Datos de entrada & \texttt{f = frame(p, \textquotesingle{}Marco\textquotesingle{}, 0, 0, 100, 100, null); text(f, \textquotesingle{}T\textquotesingle{}, \textquotesingle{}x\textquotesingle{}, 0, 0)}\\
 Resultado esperado & El marco tiene 1 hijo y el texto lo reconoce como padre\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca frame() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-04-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca frame() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{hijos: 1, padreDelTexto: true, fondo: \textquotesingle{}transparente\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,082 ms\\
+Tiempo de ejecución & 0,078 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-05-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-05-CP-01\\
 Nombre & Texto con valores por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar fuente, tamaño, color, ancho, alto y alineación por defecto.\\
 Módulo o función & PU-05 / text()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Saludo\textquotesingle{}, \textquotesingle{}Hola\textquotesingle{}, 5, 6}\\
 Resultado esperado & Contenido \textquotesingle{}Hola\textquotesingle{}, Inter Regular 15, color text, 300$\times$22.5, alineado a la izquierda, auto-ajuste HEIGHT\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca text() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca text() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{contenido: \textquotesingle{}Hola\textquotesingle{}, fuente: \textquotesingle{}Regular\textquotesingle{}, tam: 15, color: \textquotesingle{}text\textquotesingle{}, x: 5, y: 6, ancho: 300, alto: 22.5, alineacion: \textquotesingle{}LEFT\textquotesingle{}, autoajuste: \textquotesingle{}HEIGHT\textquotesingle{}\}}\\
 Estado & Aprobado\\
 Tiempo de ejecución & 0,106 ms\\
@@ -227,1004 +227,1004 @@ Observaciones & Sin defectos observados.\\
 \begin{table}[H]\centering\caption{Ficha del caso PU-05-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-05-CP-02\\
 Nombre & Alto mínimo con letra pequeña\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el alto nunca baja de 20 px (11 $\times$ 1.5 = 16.5).\\
 Módulo o función & PU-05 / text()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Nota\textquotesingle{}, \textquotesingle{}Hola\textquotesingle{}, 0, 0, 120, 11, C.red, true, \textquotesingle{}CENTER\textquotesingle{}}\\
 Resultado esperado & Alto 20, Inter Bold, color red, centrado\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca text() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca text() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{alto: 20, ancho: 120, fuente: \textquotesingle{}Bold\textquotesingle{}, tam: 11, color: \textquotesingle{}red\textquotesingle{}, alineacion: \textquotesingle{}CENTER\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,084 ms\\
+Tiempo de ejecución & 0,143 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-05-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-05-CP-03\\
 Nombre & Contenido numérico\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un número se convierte a texto (precios y cantidades).\\
 Módulo o función & PU-05 / text()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Precio\textquotesingle{}, 35, 0, 0}\\
 Resultado esperado & Contenido \textquotesingle{}35\textquotesingle{} (cadena)\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca text() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-05-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca text() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{contenido: \textquotesingle{}35\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,053 ms\\
+Tiempo de ejecución & 0,098 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-06-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-06-CP-01\\
 Nombre & Registra un enlace\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un destino válido se agrega a LINKS y se devuelve el mismo nodo.\\
 Módulo o función & PU-06 / bind()\\
 Datos de entrada & \texttt{node = marco nuevo, key = \textquotesingle{}P02\textquotesingle{}}\\
 Resultado esperado & Un enlace nuevo con clave P02; devuelve el mismo nodo\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bind() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca bind() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{mismoNodo: true, enlacesNuevos: 1, clave: \textquotesingle{}P02\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,081 ms\\
+Tiempo de ejecución & 0,110 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-06-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-06-CP-02\\
 Nombre & Destino nulo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que sin destino no se registra ningún enlace.\\
 Módulo o función & PU-06 / bind()\\
 Datos de entrada & \texttt{node = marco nuevo, key = null}\\
 Resultado esperado & Ningún enlace nuevo; devuelve el mismo nodo\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bind() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca bind() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{mismoNodo: true, enlacesNuevos: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,057 ms\\
+Tiempo de ejecución & 0,058 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-06-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-06-CP-03\\
 Nombre & Destino vacío\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que una cadena vacía se trata como ausencia de destino.\\
 Módulo o función & PU-06 / bind()\\
 Datos de entrada & \texttt{node = marco nuevo, key = \textquotesingle{}\textquotesingle{}}\\
 Resultado esperado & Ningún enlace nuevo\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bind() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca bind() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{mismoNodo: true, enlacesNuevos: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,044 ms\\
+Tiempo de ejecución & 0,046 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-06-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-06-CP-04\\
 Nombre & Todos los enlaces del prototipo tienen destino\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar, tras ejecutar el plugin completo, que cada enlace registrado con bind() navega a una pantalla existente.\\
 Módulo o función & PU-06 / bind()\\
 Datos de entrada & \texttt{Enlaces registrados durante la carga del plugin}\\
 Resultado esperado & 0 enlaces sin destino\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bind() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-06-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca bind() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{sinDestino: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,621 ms\\
+Tiempo de ejecución & 0,406 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-07-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-07-CP-01\\
 Nombre & Botón primario por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar estilo, tamaño y texto del botón por defecto.\\
 Módulo o función & PU-07 / button()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Guardar\textquotesingle{}, 0, 0}\\
 Resultado esperado & Marco \textquotesingle{}Botón · Guardar\textquotesingle{} 160$\times$44, fondo teal, radio 10, sin borde; texto \textquotesingle{}Guardar\textquotesingle{} white, Bold, centrado; sin enlace\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca button() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca button() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{nombre: \textquotesingle{}Botón · Guardar\textquotesingle{}, ancho: 160, alto: 44, fondo: \textquotesingle{}teal\textquotesingle{}, borde: null, radio: 10, texto: \textquotesingle{}Guardar\textquotesingle{}, colorTexto: \textquotesingle{}white\textquotesingle{}, fuente: \textquotesingle{}Bold\textquotesingle{}, alineacion: \textquotesingle{}CENTER\textquotesingle{}, destino: null\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,236 ms\\
+Tiempo de ejecución & 0,182 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-07-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-07-CP-02\\
 Nombre & Botón secundario con destino\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el estilo secundario (único con borde) y el enlace.\\
 Módulo o función & PU-07 / button()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Volver\textquotesingle{}, 0, 0, 160, 44, \textquotesingle{}secondary\textquotesingle{}, \textquotesingle{}P09\textquotesingle{}}\\
 Resultado esperado & Fondo white, borde line, texto teal, destino P09\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca button() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca button() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}white\textquotesingle{}, borde: \textquotesingle{}line\textquotesingle{}, colorTexto: \textquotesingle{}teal\textquotesingle{}, destino: \textquotesingle{}P09\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,095 ms\\
+Tiempo de ejecución & 0,094 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-07-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-07-CP-03\\
 Nombre & Botón de peligro\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la paleta del estilo danger.\\
 Módulo o función & PU-07 / button()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Eliminar\textquotesingle{}, 0, 0, 160, 44, \textquotesingle{}danger\textquotesingle{}}\\
 Resultado esperado & Fondo redbg, texto red, sin borde\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca button() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca button() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}redbg\textquotesingle{}, colorTexto: \textquotesingle{}red\textquotesingle{}, borde: null\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,107 ms\\
+Tiempo de ejecución & 0,103 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-07-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-07-CP-04\\
 Nombre & Estilo inexistente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un estilo no definido usa la paleta primaria.\\
 Módulo o función & PU-07 / button()\\
 Datos de entrada & \texttt{p, \textquotesingle{}X\textquotesingle{}, 0, 0, 160, 44, \textquotesingle{}xyz\textquotesingle{}}\\
 Resultado esperado & Fondo teal y texto white (paleta primary), sin error\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca button() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca button() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: false, fondo: \textquotesingle{}teal\textquotesingle{}, colorTexto: \textquotesingle{}white\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,169 ms\\
+Tiempo de ejecución & 0,153 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-07-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-07-CP-05\\
 Nombre & Margen vertical mínimo del texto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el texto queda centrado y nunca a menos de 7 px del borde superior.\\
 Módulo o función & PU-07 / button()\\
 Datos de entrada & \texttt{Alto 20 y alto 44, tamaño de letra 14}\\
 Resultado esperado & Y del texto: 7 (mínimo) con alto 20 y 11.5 con alto 44\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca button() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-07-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca button() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{yAlto20: 7, yAlto44: 11.5\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,074 ms\\
+Tiempo de ejecución & 0,078 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-08-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-08-CP-01\\
 Nombre & Etiqueta verde por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la etiqueta de estado con los valores por defecto.\\
 Módulo o función & PU-08 / pill()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Activo\textquotesingle{}, 0, 0}\\
 Resultado esperado & Rectángulo \textquotesingle{}Estado Activo\textquotesingle{} 118$\times$28, greenbg, radio 15; texto \textquotesingle{}Activo\textquotesingle{} green, centrado, ancho 106\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca pill() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca pill() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{nombre: \textquotesingle{}Estado Activo\textquotesingle{}, fondo: \textquotesingle{}greenbg\textquotesingle{}, ancho: 118, alto: 28, radio: 15, texto: \textquotesingle{}Activo\textquotesingle{}, colorTexto: \textquotesingle{}green\textquotesingle{}, anchoTexto: 106, alineacion: \textquotesingle{}CENTER\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,119 ms\\
+Tiempo de ejecución & 0,124 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-08-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-08-CP-02\\
 Nombre & Etiqueta naranja de pendiente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el estilo orange y el ancho del texto (ancho $-$ 12).\\
 Módulo o función & PU-08 / pill()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Pendiente\textquotesingle{}, 0, 0, 95, \textquotesingle{}orange\textquotesingle{}}\\
 Resultado esperado & Fondo orangebg, texto orange, ancho del texto 83\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca pill() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca pill() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}orangebg\textquotesingle{}, colorTexto: \textquotesingle{}orange\textquotesingle{}, anchoTexto: 83\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,400 ms\\
+Tiempo de ejecución & 0,088 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-08-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-08-CP-03\\
 Nombre & Etiqueta gris de cerrado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el estilo gray usado para el almuerzo.\\
 Módulo o función & PU-08 / pill()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Cerrado\textquotesingle{}, 0, 0, 102, \textquotesingle{}gray\textquotesingle{}}\\
 Resultado esperado & Fondo sky, texto muted\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca pill() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca pill() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}sky\textquotesingle{}, colorTexto: \textquotesingle{}muted\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,301 ms\\
+Tiempo de ejecución & 0,086 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-08-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-08-CP-04\\
 Nombre & Estilo inexistente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un estilo no definido usa el estilo por defecto (green), como hace button().\\
 Módulo o función & PU-08 / pill()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Activo\textquotesingle{}, 0, 0, 118, \textquotesingle{}azul\textquotesingle{}}\\
 Resultado esperado & Sin error; fondo greenbg y texto green\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca pill() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-08-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca pill() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: true, error: \textquotesingle{}TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))\textquotesingle{}\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,492 ms\\
-Observaciones & Defecto D-03 (robustez, latente) registrado.\\
+Tiempo de ejecución & 0,338 ms\\
+Observaciones & Causa del defecto D-03: colors[style] no tiene valor por defecto. El plugin solo usa estilos válidos, por lo que hoy está latente. Defecto D-03 (robustez, latente) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-09-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-09-CP-01\\
 Nombre & Tarjeta con título\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la tarjeta y la posición del título (x + 24, y + 22, ancho $-$ 48).\\
 Módulo o función & PU-09 / panel()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Datos\textquotesingle{}, 10, 20, 300, 200}\\
 Resultado esperado & 2 elementos: tarjeta white con borde line y radio 16; título \textquotesingle{}Datos\textquotesingle{} navy Bold 18 en (34, 42), ancho 252\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca panel() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca panel() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{elementos: 2, fondo: \textquotesingle{}white\textquotesingle{}, borde: \textquotesingle{}line\textquotesingle{}, radio: 16, titulo: \textquotesingle{}Datos\textquotesingle{}, tituloX: 34, tituloY: 42, tituloAncho: 252, tituloTam: 18, tituloColor: \textquotesingle{}navy\textquotesingle{}, tituloFuente: \textquotesingle{}Bold\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,170 ms\\
+Tiempo de ejecución & 0,144 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-09-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-09-CP-02\\
 Nombre & Título vacío\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que con título vacío solo se dibuja la tarjeta.\\
 Módulo o función & PU-09 / panel()\\
 Datos de entrada & \texttt{p, \textquotesingle{}\textquotesingle{}, 0, 0, 300, 200}\\
 Resultado esperado & 1 elemento (rectángulo)\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca panel() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca panel() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{elementos: 1, tipos: [\textquotesingle{}RECTANGLE\textquotesingle{}]\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,095 ms\\
+Tiempo de ejecución & 0,094 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-09-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-09-CP-03\\
 Nombre & Título nulo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un título nulo no genera un texto «null».\\
 Módulo o función & PU-09 / panel()\\
 Datos de entrada & \texttt{p, null, 0, 0, 300, 200}\\
 Resultado esperado & 1 elemento (rectángulo)\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca panel() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-09-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca panel() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{elementos: 1, tipos: [\textquotesingle{}RECTANGLE\textquotesingle{}]\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,068 ms\\
+Tiempo de ejecución & 0,069 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-10-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-10-CP-01\\
 Nombre & Campo con valor\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar etiqueta, caja (25 px bajo la etiqueta, 47 de alto) y contenido.\\
 Módulo o función & PU-10 / field()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Nombre\textquotesingle{}, \textquotesingle{}Ana\textquotesingle{}, 10, 20}\\
 Resultado esperado & Etiqueta \textquotesingle{}Nombre\textquotesingle{}; caja 310$\times$47 en y = 45, fondo white, borde line; contenido \textquotesingle{}Ana\textquotesingle{} color text; devuelve la caja\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca field() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca field() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{etiqueta: \textquotesingle{}Nombre\textquotesingle{}, devuelveCaja: true, cajaY: 45, cajaAlto: 47, cajaAncho: 310, fondo: \textquotesingle{}white\textquotesingle{}, borde: \textquotesingle{}line\textquotesingle{}, contenido: \textquotesingle{}Ana\textquotesingle{}, colorContenido: \textquotesingle{}text\textquotesingle{}, ayuda: null, desplegable: false, destino: null\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,299 ms\\
+Tiempo de ejecución & 0,272 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-10-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-10-CP-02\\
 Nombre & Campo vacío\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el texto guía cuando no hay valor.\\
 Módulo o función & PU-10 / field()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Paciente *\textquotesingle{}, \textquotesingle{}\textquotesingle{}, 0, 0}\\
 Resultado esperado & Contenido \textquotesingle{}Seleccionar...\textquotesingle{} en color muted\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca field() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca field() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{contenido: \textquotesingle{}Seleccionar...\textquotesingle{}, colorContenido: \textquotesingle{}muted\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,155 ms\\
+Tiempo de ejecución & 0,146 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-10-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-10-CP-03\\
 Nombre & Campo inválido con ayuda\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el resaltado de error y el mensaje de ayuda 79 px bajo la etiqueta.\\
 Módulo o función & PU-10 / field()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Monto\textquotesingle{}, \textquotesingle{}0.00\textquotesingle{}, 0, 0, 345, \{invalid: true, help: \textquotesingle{}El monto debe ser mayor que cero.\textquotesingle{}\}}\\
 Resultado esperado & Caja redbg con borde red; ayuda en red en y = 79\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca field() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca field() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}redbg\textquotesingle{}, borde: \textquotesingle{}red\textquotesingle{}, invalido: true, ayuda: \textquotesingle{}El monto debe ser mayor que cero.\textquotesingle{}, colorAyuda: \textquotesingle{}red\textquotesingle{}, ayudaY: 79\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,173 ms\\
+Tiempo de ejecución & 0,152 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-10-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-10-CP-04\\
 Nombre & Desplegable con destino y marcador\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la combinación de opciones dropdown, to y placeholder.\\
 Módulo o función & PU-10 / field()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Hora *\textquotesingle{}, \textquotesingle{}10:00\textquotesingle{}, 0, 0, 322, \{dropdown: true, to: \textquotesingle{}P04\_X\textquotesingle{}, placeholder: true\}}\\
 Resultado esperado & Muestra el icono $\vee$, enlaza la caja a P04\_X y el contenido va en muted\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca field() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-10-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca field() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{desplegable: true, destino: \textquotesingle{}P04\_X\textquotesingle{}, contenido: \textquotesingle{}10:00\textquotesingle{}, colorContenido: \textquotesingle{}muted\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,130 ms\\
+Tiempo de ejecución & 0,118 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-11-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-11-CP-01\\
 Nombre & Celda de texto plano\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la celda simple de tabla (desplazada 2 px y 8 px, ancho $-$ 6).\\
 Módulo o función & PU-11 / cell()\\
 Datos de entrada & \texttt{p, \textquotesingle{}10:00\textquotesingle{}, 100, 200, 57}\\
 Resultado esperado & Texto \textquotesingle{}10:00\textquotesingle{} en (102, 208), ancho 51, tamaño 13, color text\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca cell() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca cell() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{tipo: \textquotesingle{}texto\textquotesingle{}, contenido: \textquotesingle{}10:00\textquotesingle{}, x: 102, y: 208, ancho: 51, tam: 13, color: \textquotesingle{}text\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,123 ms\\
+Tiempo de ejecución & 0,111 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-11-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-11-CP-02\\
 Nombre & Celda con etiqueta de estado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un estilo distinto de plain dibuja una etiqueta (y + 2, ancho $-$ 8).\\
 Módulo o función & PU-11 / cell()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Atendida\textquotesingle{}, 0, 0, 99, \textquotesingle{}green\textquotesingle{}}\\
 Resultado esperado & Etiqueta greenbg en y = 2, ancho 91, texto \textquotesingle{}Atendida\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca cell() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca cell() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{tipo: \textquotesingle{}etiqueta\textquotesingle{}, fondo: \textquotesingle{}greenbg\textquotesingle{}, y: 2, ancho: 91, texto: \textquotesingle{}Atendida\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,096 ms\\
+Tiempo de ejecución & 0,178 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-11-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-11-CP-03\\
 Nombre & Estilo de celda inexistente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un estilo no definido no interrumpe el dibujo de la tabla.\\
 Módulo o función & PU-11 / cell()\\
 Datos de entrada & \texttt{p, \textquotesingle{}X\textquotesingle{}, 0, 0, 99, \textquotesingle{}azul\textquotesingle{}}\\
 Resultado esperado & Sin error; se dibuja una etiqueta\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca cell() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-11-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca cell() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: true, error: \textquotesingle{}TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator))\textquotesingle{}\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,381 ms\\
-Observaciones & Defecto D-03 (robustez, latente) registrado.\\
+Tiempo de ejecución & 0,317 ms\\
+Observaciones & Mismo defecto D-03: cell() delega en pill() cualquier estilo distinto de plain y hereda su fallo. Defecto D-03 (robustez, latente) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-12-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-12-CP-01\\
 Nombre & Mensaje de error por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el mensaje de error y la posición del texto (x + 15, y + 17, ancho $-$ 30).\\
 Módulo o función & PU-12 / message()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Horario ocupado\textquotesingle{}, 10, 20, 700}\\
 Resultado esperado & Fondo redbg, alto 54, radio 9; texto red Bold en (25, 37), ancho 670\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca message() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca message() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}redbg\textquotesingle{}, alto: 54, radio: 9, texto: \textquotesingle{}Horario ocupado\textquotesingle{}, colorTexto: \textquotesingle{}red\textquotesingle{}, fuente: \textquotesingle{}Bold\textquotesingle{}, textoX: 25, textoY: 37, textoAncho: 670\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,170 ms\\
+Tiempo de ejecución & 0,574 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-12-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-12-CP-02\\
 Nombre & Mensaje informativo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la paleta del tipo info.\\
 Módulo o función & PU-12 / message()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Revise los datos\textquotesingle{}, 0, 0, 700, \textquotesingle{}info\textquotesingle{}}\\
 Resultado esperado & Fondo pale, texto deep\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca message() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca message() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{fondo: \textquotesingle{}pale\textquotesingle{}, colorTexto: \textquotesingle{}deep\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,117 ms\\
+Tiempo de ejecución & 0,157 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-12-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-12-CP-03\\
 Nombre & Tipo no previsto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un tipo distinto de error se muestra como informativo y no falla.\\
 Módulo o función & PU-12 / message()\\
 Datos de entrada & \texttt{p, \textquotesingle{}Aviso\textquotesingle{}, 0, 0, 700, \textquotesingle{}aviso\textquotesingle{}}\\
 Resultado esperado & Fondo pale, texto deep, sin error\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca message() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-12-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca message() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{lanzaError: false, fondo: \textquotesingle{}pale\textquotesingle{}, colorTexto: \textquotesingle{}deep\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,105 ms\\
+Tiempo de ejecución & 0,117 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-01\\
 Nombre & Formulario vacío\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la clave del estado inicial de Nueva cita.\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{0, 0, 0}\\
 Resultado esperado & \textquotesingle{}P04\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,059 ms\\
+Tiempo de ejecución & 0,054 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-02\\
 Nombre & Cita lista para agendar\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la clave cuando paciente, servicio y hora libre (11:30) están elegidos.\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{1, 1, 2}\\
 Resultado esperado & \textquotesingle{}P04\_READY\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\_READY\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,037 ms\\
+Tiempo de ejecución & 0,034 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-03\\
 Nombre & Horario ocupado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la clave del conflicto con la cita de las 10:00 (no se superponen citas).\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{1, 1, 1}\\
 Resultado esperado & \textquotesingle{}P04\_CONFLICT\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\_CONFLICT\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,031 ms\\
+Tiempo de ejecución & 0,024 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-04\\
 Nombre & Hora de almuerzo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la clave de la hora 13:00 (almuerzo de 13:00 a 14:00).\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{1, 1, 3}\\
 Resultado esperado & \textquotesingle{}P04\_LUNCH\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\_LUNCH\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,043 ms\\
+Tiempo de ejecución & 0,041 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-05\\
 Nombre & Otra paciente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la clave genérica de una combinación sin nombre propio.\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{2, 1, 2}\\
 Resultado esperado & \textquotesingle{}P04\_B\_212\_MAIN\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\_B\_212\_MAIN\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,033 ms\\
+Tiempo de ejecución & 0,029 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-06}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-06\\
 Nombre & Menú en minúsculas\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el nombre del menú se normaliza a mayúsculas.\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{1, 1, 2, \textquotesingle{}hour\textquotesingle{}}\\
 Resultado esperado & \textquotesingle{}P04\_B\_112\_HOUR\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-06 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-06 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\textquotesingle{}P04\_B\_112\_HOUR\textquotesingle{}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,030 ms\\
+Tiempo de ejecución & 0,027 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-13-CP-07}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-13-CP-07\\
 Nombre & Todas las claves tienen pantalla\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que las 96 combinaciones (3 pacientes $\times$ 2 servicios $\times$ 4 horas $\times$ 4 menús) producen claves con pantalla creada.\\
 Módulo o función & PU-13 / bk()\\
 Datos de entrada & \texttt{pa 0–2, sv 0–1, hr 0–3, menú vacío/PATIENT/SERVICE/HOUR}\\
 Resultado esperado & 96 combinaciones, 0 sin pantalla\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-07 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca bk() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-13-CP-07 pruebas/unidades.test.mjs}. 2) El caso invoca bk() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{combinaciones: 96, sinPantalla: 0\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,138 ms\\
+Tiempo de ejecución & 0,141 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-14-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-14-CP-01\\
 Nombre & Pantalla completa\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el marco de 1440$\times$900, su registro en PAGES, el título, el subtítulo y la sección activa del menú.\\
 Módulo o función & PU-14 / screen()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_A\textquotesingle{}, \textquotesingle{}Prueba\textquotesingle{}, \textquotesingle{}P07\textquotesingle{}, \textquotesingle{}Subtítulo\textquotesingle{}}\\
 Resultado esperado & Marco \textquotesingle{}PRUEBA\_A · Prueba\textquotesingle{} 1440$\times$900 registrado en PAGES; título y subtítulo; solo «Cobros» activa; menú enlazado a P02, P03, P05, P07, P08, P09\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca screen() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca screen() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{nombre: \textquotesingle{}PRUEBA\_A · Prueba\textquotesingle{}, ancho: 1440, alto: 900, recorta: true, registrada: true, titulo: \textquotesingle{}Prueba\textquotesingle{}, subtitulo: \textquotesingle{}Subtítulo\textquotesingle{}, activa: [\textquotesingle{}Navegación · Cobros\textquotesingle{}], enlacesMenu: [\textquotesingle{}P02\textquotesingle{}, \textquotesingle{}P03\textquotesingle{}, \textquotesingle{}P05\textquotesingle{}, \textquotesingle{}P07\textquotesingle{}, \textquotesingle{}P08\textquotesingle{}, \textquotesingle{}P09\textquotesingle{}]\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,329 ms\\
+Tiempo de ejecución & 0,314 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-14-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-14-CP-02\\
 Nombre & Valores por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que sin subtítulo no se dibuja la descripción y que la sección por defecto es Inicio.\\
 Módulo o función & PU-14 / screen()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_B\textquotesingle{}, \textquotesingle{}Prueba\textquotesingle{}}\\
 Resultado esperado & Sin subtítulo; activa «Inicio»\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca screen() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca screen() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{subtitulo: null, activa: [\textquotesingle{}Navegación · Inicio\textquotesingle{}]\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,183 ms\\
+Tiempo de ejecución & 0,160 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-14-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-14-CP-03\\
 Nombre & Sección inexistente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que una sección desconocida no resalta ningún elemento del menú.\\
 Módulo o función & PU-14 / screen()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_C\textquotesingle{}, \textquotesingle{}Prueba\textquotesingle{}, \textquotesingle{}P99\textquotesingle{}}\\
 Resultado esperado & Ninguna sección activa\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca screen() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca screen() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{activa: []\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,132 ms\\
+Tiempo de ejecución & 0,164 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-14-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-14-CP-04\\
 Nombre & Claves únicas en el prototipo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar, tras ejecutar el plugin completo, que ninguna pantalla sobrescribió a otra en PAGES.\\
 Módulo o función & PU-14 / screen()\\
 Datos de entrada & \texttt{Pantallas creadas durante la carga del plugin}\\
 Resultado esperado & Número de pantallas creadas igual al número de claves\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca screen() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-14-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca screen() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{iguales: true\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,058 ms\\
+Tiempo de ejecución & 0,082 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-01\\
 Nombre & Cita en horario libre\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el formulario completo con hora libre y que «Agendar cita» lleva a la confirmación.\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{1, 1, 2, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK1\textquotesingle{}}\\
 Resultado esperado & Título \textquotesingle{}Nueva cita\textquotesingle{}; Beatriz Vega, Limpieza dental · \$35.00, 11:30 sin error; mensaje informativo; Agendar $\rightarrow$ P04\_SUCCESS\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}Nueva cita\textquotesingle{}, paciente: \textquotesingle{}Beatriz Vega\textquotesingle{}, servicio: \textquotesingle{}Limpieza dental · \$35.00\textquotesingle{}, hora: \textquotesingle{}11:30\textquotesingle{}, horaInvalida: false, mensaje: \textquotesingle{}Revise los datos antes de confirmar.\textquotesingle{}, agendar: \textquotesingle{}P04\_SUCCESS\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,558 ms\\
+Tiempo de ejecución & 0,492 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-02\\
 Nombre & Cita superpuesta\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que la hora ocupada se marca y no permite avanzar (regla: sin citas superpuestas).\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{1, 1, 1, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK2\textquotesingle{}}\\
 Resultado esperado & Hora 10:00 en rojo con \textquotesingle{}Horario ocupado. Seleccione otra hora.\textquotesingle{}; mensaje \textquotesingle{}Este horario ya está ocupado.\textquotesingle{}; Agendar se queda en la misma pantalla\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{hora: \textquotesingle{}10:00\textquotesingle{}, horaInvalida: true, ayudaHora: \textquotesingle{}Horario ocupado. Seleccione otra hora.\textquotesingle{}, mensaje: \textquotesingle{}Este horario ya está ocupado.\textquotesingle{}, agendar: \textquotesingle{}PRUEBA\_BK2\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,383 ms\\
+Tiempo de ejecución & 0,335 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-03\\
 Nombre & Cita en el almuerzo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el bloqueo de 13:00 a 14:00 (regla: almuerzo).\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{1, 1, 3, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK3\textquotesingle{}}\\
 Resultado esperado & Hora 13:00 en rojo con \textquotesingle{}El consultorio cierra de 13:00 a 14:00.\textquotesingle{}; mensaje de almuerzo; Agendar se queda en la misma pantalla\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{hora: \textquotesingle{}13:00\textquotesingle{}, horaInvalida: true, ayudaHora: \textquotesingle{}El consultorio cierra de 13:00 a 14:00.\textquotesingle{}, mensaje: \textquotesingle{}No se permiten citas durante el almuerzo.\textquotesingle{}, agendar: \textquotesingle{}PRUEBA\_BK3\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,326 ms\\
+Tiempo de ejecución & 0,300 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-04\\
 Nombre & Campos obligatorios vacíos\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el aviso de obligatorios cuando no se eligió nada.\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{0, 0, 0, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK4\textquotesingle{}, false, true}\\
 Resultado esperado & Los tres campos en \textquotesingle{}Seleccionar...\textquotesingle{}; mensaje \textquotesingle{}Complete paciente, servicio y hora antes de continuar.\textquotesingle{}; Agendar $\rightarrow$ P04\_REQUIRED\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{paciente: \textquotesingle{}Seleccionar...\textquotesingle{}, servicio: \textquotesingle{}Seleccionar...\textquotesingle{}, hora: \textquotesingle{}Seleccionar...\textquotesingle{}, mensaje: \textquotesingle{}Complete paciente, servicio y hora antes de continuar.\textquotesingle{}, agendar: \textquotesingle{}P04\_REQUIRED\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,310 ms\\
+Tiempo de ejecución & 0,274 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-05\\
 Nombre & Atención sin cita\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el modo de paciente que llega sin cita (se atiende si está libre).\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{1, 1, 2, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK5\textquotesingle{}, true}\\
 Resultado esperado & Título \textquotesingle{}Atención sin cita\textquotesingle{}; Agendar $\rightarrow$ P04\_SUCCESS\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}Atención sin cita\textquotesingle{}, agendar: \textquotesingle{}P04\_SUCCESS\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 2,496 ms\\
+Tiempo de ejecución & 2,273 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-06}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-06\\
 Nombre & Menú de horas\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que cada hora del menú lleva al estado correspondiente.\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{1, 1, 0, \textquotesingle{}HOUR\textquotesingle{}, \textquotesingle{}PRUEBA\_BK6\textquotesingle{}}\\
 Resultado esperado & 10:00 $\rightarrow$ P04\_CONFLICT, 11:30 $\rightarrow$ P04\_READY, 13:00 $\rightarrow$ P04\_LUNCH\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-06 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-06 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{menu: true, opciones: \{10:00: \textquotesingle{}P04\_CONFLICT\textquotesingle{}, 11:30: \textquotesingle{}P04\_READY\textquotesingle{}, 13:00: \textquotesingle{}P04\_LUNCH\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,336 ms\\
+Tiempo de ejecución & 0,301 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-15-CP-07}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-15-CP-07\\
 Nombre & Confirmación de otra paciente\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que la confirmación muestra a la paciente elegida (Lucía Ramírez) y no otra.\\
 Módulo o función & PU-15 / booking()\\
 Datos de entrada & \texttt{2, 1, 2, \textquotesingle{}\textquotesingle{}, \textquotesingle{}PRUEBA\_BK7\textquotesingle{} y la pantalla de destino de «Agendar cita»}\\
 Resultado esperado & La confirmación contiene \textquotesingle{}Lucía Ramírez\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-07 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca booking() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-15-CP-07 pruebas/unidades.test.mjs}. 2) El caso invoca booking() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{destino: \textquotesingle{}P04\_SUCCESS\textquotesingle{}, detalle: \textquotesingle{}Beatriz Vega · Limpieza dental · martes 24 de noviembre, 11:30\textquotesingle{}, contienePaciente: false\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,436 ms\\
+Tiempo de ejecución & 0,376 ms\\
 Observaciones & El prototipo tiene una sola pantalla de confirmación con datos fijos. Defecto D-04 (funcional) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-16-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-16-CP-01\\
 Nombre & Recordatorio pendiente de María\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el destinatario, el estado y los destinos del recordatorio del día anterior.\\
 Módulo o función & PU-16 / reminder()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_R1\textquotesingle{}, \textquotesingle{}MARIA\textquotesingle{}}\\
 Resultado esperado & Estado \textquotesingle{}Pendiente\textquotesingle{}; para \textquotesingle{}María Pérez · martes 24 de noviembre de 2026 · 10:00\textquotesingle{}; Marcar como enviado $\rightarrow$ P02\_MARIA\_SENT; Ver historial $\rightarrow$ P05\_MARIA\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca reminder() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca reminder() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{estado: \textquotesingle{}Pendiente\textquotesingle{}, para: \textquotesingle{}María Pérez · martes 24 de noviembre de 2026 · 10:00\textquotesingle{}, botones: \{Marcar como enviado: \textquotesingle{}P02\_MARIA\_SENT\textquotesingle{}, Ver historial: \textquotesingle{}P05\_MARIA\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,189 ms\\
+Tiempo de ejecución & 0,188 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-16-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-16-CP-02\\
 Nombre & Recordatorio ya enviado de Pablo\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que un recordatorio enviado cambia el estado y el botón principal.\\
 Módulo o función & PU-16 / reminder()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_R2\textquotesingle{}, \textquotesingle{}PABLO\textquotesingle{}, true}\\
 Resultado esperado & Estado \textquotesingle{}Enviado\textquotesingle{}; Volver al inicio $\rightarrow$ P02\_PABLO\_SENT; Ver historial $\rightarrow$ P05\_PABLO\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca reminder() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca reminder() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{estado: \textquotesingle{}Enviado\textquotesingle{}, botones: \{Volver al inicio: \textquotesingle{}P02\_PABLO\_SENT\textquotesingle{}, Ver historial: \textquotesingle{}P05\_PABLO\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,143 ms\\
+Tiempo de ejecución & 0,126 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-16-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-16-CP-03\\
 Nombre & El otro recordatorio ya se envió\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que, si el otro paciente ya recibió el suyo, se vuelve al inicio con ambos enviados.\\
 Módulo o función & PU-16 / reminder()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_R3\textquotesingle{}, \textquotesingle{}MARIA\textquotesingle{}, false, true}\\
 Resultado esperado & Marcar como enviado $\rightarrow$ P02\_BOTH\_SENT\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca reminder() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca reminder() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{botones: \{Marcar como enviado: \textquotesingle{}P02\_BOTH\_SENT\textquotesingle{}, Ver historial: \textquotesingle{}P05\_MARIA\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,123 ms\\
+Tiempo de ejecución & 0,182 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-16-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-16-CP-04\\
 Nombre & Texto del mensaje de WhatsApp\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el mensaje preparado con el nombre y la hora del paciente.\\
 Módulo o función & PU-16 / reminder()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_R4\textquotesingle{}, \textquotesingle{}PABLO\textquotesingle{}}\\
 Resultado esperado & \textquotesingle{}Hola, Pablo Solís. Le recordamos su cita odontológica del martes 24/11 a las 12:30. ¡Le esperamos!\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca reminder() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-16-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca reminder() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{mensaje: \textquotesingle{}Hola, Pablo Solís. Le recordamos su cita odontológica del martes 24/11 a las 12:30. ¡Le esperamos!\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,114 ms\\
+Tiempo de ejecución & 0,138 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-01\\
 Nombre & Cobro inicial sin monto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el formulario de cobro en efectivo antes de ingresar el monto.\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_P1\textquotesingle{}}\\
 Resultado esperado & Monto \textquotesingle{}Seleccionar...\textquotesingle{}; precio sugerido \textquotesingle{}USD 35.00\textquotesingle{}; total \textquotesingle{}\$35.00\textquotesingle{}; Registrar pago $\rightarrow$ P07\_INVALID; Ver ficha $\rightarrow$ P05\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{monto: \textquotesingle{}Seleccionar...\textquotesingle{}, montoInvalido: false, enlaceMonto: \textquotesingle{}P07\_AMOUNT\textquotesingle{}, precioSugerido: \textquotesingle{}USD 35.00\textquotesingle{}, total: \textquotesingle{}\$35.00\textquotesingle{}, botones: \{Cancelar: \textquotesingle{}P02\textquotesingle{}, Registrar pago: \textquotesingle{}P07\_INVALID\textquotesingle{}, Ver ficha del paciente: \textquotesingle{}P05\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,328 ms\\
+Tiempo de ejecución & 0,283 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-02\\
 Nombre & Monto válido\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que con monto válido se puede registrar el pago.\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_P2\textquotesingle{}, \textquotesingle{}valid\textquotesingle{}}\\
 Resultado esperado & Monto \textquotesingle{}35.00\textquotesingle{}; Registrar pago $\rightarrow$ P07\_SUCCESS\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{monto: \textquotesingle{}35.00\textquotesingle{}, montoInvalido: false, mensaje: null, registrar: \textquotesingle{}P07\_SUCCESS\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,365 ms\\
+Tiempo de ejecución & 0,235 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-03\\
 Nombre & Monto cero rechazado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el error al intentar registrar un monto de cero.\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_P3\textquotesingle{}, \textquotesingle{}error\textquotesingle{}}\\
 Resultado esperado & Monto \textquotesingle{}0.00\textquotesingle{} en rojo; ayuda \textquotesingle{}El monto debe ser mayor que cero.\textquotesingle{}; mensaje \textquotesingle{}Introduzca un monto mayor que cero.\textquotesingle{}; Registrar $\rightarrow$ P07\_INVALID\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{monto: \textquotesingle{}0.00\textquotesingle{}, montoInvalido: true, ayuda: \textquotesingle{}El monto debe ser mayor que cero.\textquotesingle{}, mensaje: \textquotesingle{}Introduzca un monto mayor que cero.\textquotesingle{}, registrar: \textquotesingle{}P07\_INVALID\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,313 ms\\
+Tiempo de ejecución & 0,210 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-04\\
 Nombre & Monto cero aún no enviado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que 0.00 seleccionado no se marca como error hasta intentar registrar.\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_P4\textquotesingle{}, \textquotesingle{}zero\textquotesingle{}}\\
 Resultado esperado & Monto \textquotesingle{}0.00\textquotesingle{} sin resaltar; sin mensaje; Registrar $\rightarrow$ P07\_INVALID\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{monto: \textquotesingle{}0.00\textquotesingle{}, montoInvalido: false, mensaje: null, registrar: \textquotesingle{}P07\_INVALID\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,394 ms\\
+Tiempo de ejecución & 0,346 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-05\\
 Nombre & Cobro de Carla Torres\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que las claves que empiezan por P07\_CARLA usan los destinos de Carla y que sin ficha no aparece el botón.\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}P07\_CARLA\_PRUEBA\textquotesingle{}, \textquotesingle{}valid\textquotesingle{}, \textquotesingle{}Carla Torres\textquotesingle{}, \textquotesingle{}Control general\textquotesingle{}, 20}\\
 Resultado esperado & Total \textquotesingle{}\$20.00\textquotesingle{}; monto $\rightarrow$ P07\_CARLA\_AMOUNT; Registrar $\rightarrow$ P07\_CARLA\_SUCCESS; sin «Ver ficha del paciente»\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{total: \textquotesingle{}\$20.00\textquotesingle{}, enlaceMonto: \textquotesingle{}P07\_CARLA\_AMOUNT\textquotesingle{}, botones: \{Cancelar: \textquotesingle{}P02\textquotesingle{}, Registrar pago: \textquotesingle{}P07\_CARLA\_SUCCESS\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,292 ms\\
+Tiempo de ejecución & 0,238 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-17-CP-06}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-17-CP-06\\
 Nombre & Tratamiento de varias sesiones\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar la opción de tratamiento largo (se paga al inicio).\\
 Módulo o función & PU-17 / payment()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_P6\textquotesingle{}, \textquotesingle{}blank\textquotesingle{}, \textquotesingle{}Ana Morales\textquotesingle{}, \textquotesingle{}Limpieza dental\textquotesingle{}, 35, true}\\
 Resultado esperado & Varias sesiones \textquotesingle{}Sí\textquotesingle{} $\rightarrow$ P07\_VALID; monto $\rightarrow$ P07\_AMOUNT\_YES\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-06 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca payment() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-17-CP-06 pruebas/unidades.test.mjs}. 2) El caso invoca payment() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{sesiones: \textquotesingle{}Sí\textquotesingle{}, enlaceSesiones: \textquotesingle{}P07\_VALID\textquotesingle{}, enlaceMonto: \textquotesingle{}P07\_AMOUNT\_YES\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,265 ms\\
+Tiempo de ejecución & 0,225 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-18-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-18-CP-01\\
 Nombre & Selector de monto de Ana\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar las opciones del selector y sus destinos.\\
 Módulo o función & PU-18 / amtModal()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_M1\textquotesingle{}}\\
 Resultado esperado & Título \textquotesingle{}Monto recibido (USD)\textquotesingle{}; 0.00 $\rightarrow$ P07\_ZERO; 35.00 $\rightarrow$ P07\_VALID; Cancelar $\rightarrow$ P07\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca amtModal() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca amtModal() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}Monto recibido (USD)\textquotesingle{}, opciones: \{0.00: \textquotesingle{}P07\_ZERO\textquotesingle{}, 35.00: \textquotesingle{}P07\_VALID\textquotesingle{}, Cancelar: \textquotesingle{}P07\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,176 ms\\
+Tiempo de ejecución & 0,158 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-18-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-18-CP-02\\
 Nombre & Selector de monto de Carla\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar precio y destinos del selector de Carla Torres.\\
 Módulo o función & PU-18 / amtModal()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_M2\textquotesingle{}, 20, true}\\
 Resultado esperado & Paciente \textquotesingle{}Carla Torres\textquotesingle{}; 0.00 $\rightarrow$ P07\_CARLA\_ZERO; 20.00 $\rightarrow$ P07\_CARLA\_VALID; Cancelar $\rightarrow$ P07\_CARLA\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca amtModal() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca amtModal() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{paciente: \textquotesingle{}Carla Torres\textquotesingle{}, opciones: \{0.00: \textquotesingle{}P07\_CARLA\_ZERO\textquotesingle{}, 20.00: \textquotesingle{}P07\_CARLA\_VALID\textquotesingle{}, Cancelar: \textquotesingle{}P07\_CARLA\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,189 ms\\
+Tiempo de ejecución & 0,163 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-18-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-18-CP-03\\
 Nombre & Servicio coherente con la pantalla de cobro\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el selector de Carla muestra el mismo servicio que su pantalla de cobro (P07\_CARLA).\\
 Módulo o función & PU-18 / amtModal()\\
 Datos de entrada & \texttt{\textquotesingle{}P07\_CARLA\_AMOUNT\_PRUEBA\textquotesingle{}, 20, true y la pantalla P07\_CARLA}\\
 Resultado esperado & El servicio coincide en ambas pantallas\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca amtModal() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-18-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca amtModal() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{enSelector: \textquotesingle{}Revisión\textquotesingle{}, enCobro: \textquotesingle{}Control general\textquotesingle{}, coinciden: false\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,367 ms\\
+Tiempo de ejecución & 0,297 ms\\
 Observaciones & Defecto D-05 (funcional) registrado.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-19-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-19-CP-01\\
 Nombre & Confirmación con valores por defecto\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el detalle del pago y los destinos de la confirmación.\\
 Módulo o función & PU-19 / paymentSuccess()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_S1\textquotesingle{}}\\
 Resultado esperado & \textquotesingle{}¡Pago registrado!\textquotesingle{}; \textquotesingle{}Ana Morales · Limpieza dental · \$35.00 en efectivo\textquotesingle{}; historial $\rightarrow$ PATIENT\_PAID; inicio $\rightarrow$ P02\_ANA\_PAID\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paymentSuccess() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca paymentSuccess() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}¡Pago registrado!\textquotesingle{}, detalle: \textquotesingle{}Ana Morales · Limpieza dental · \$35.00 en efectivo\textquotesingle{}, botones: \{Ver pago en historial: \textquotesingle{}PATIENT\_PAID\textquotesingle{}, Volver al inicio: \textquotesingle{}P02\_ANA\_PAID\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,218 ms\\
+Tiempo de ejecución & 0,148 ms\\
 Observaciones & La función no devuelve el marco (return ausente); la prueba lo obtiene desde PAGES. Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-19-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-19-CP-02\\
 Nombre & Confirmación de Carla\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que la clave P07\_CARLA\_SUCCESS hace volver al inicio general.\\
 Módulo o función & PU-19 / paymentSuccess()\\
 Datos de entrada & \texttt{\textquotesingle{}P07\_CARLA\_SUCCESS\textquotesingle{}, \textquotesingle{}Carla Torres\textquotesingle{}, \textquotesingle{}Control general\textquotesingle{}, 20, \textquotesingle{}P02\textquotesingle{}}\\
 Resultado esperado & \textquotesingle{}Carla Torres · Control general · \$20.00 en efectivo\textquotesingle{}; ambos botones $\rightarrow$ P02\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paymentSuccess() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca paymentSuccess() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{detalle: \textquotesingle{}Carla Torres · Control general · \$20.00 en efectivo\textquotesingle{}, botones: \{Ver pago en historial: \textquotesingle{}P02\textquotesingle{}, Volver al inicio: \textquotesingle{}P02\textquotesingle{}\}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,162 ms\\
+Tiempo de ejecución & 0,116 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-19-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-19-CP-03\\
 Nombre & Formato de importe con decimales\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que el importe siempre se muestra con dos decimales.\\
 Módulo o función & PU-19 / paymentSuccess()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_S3\textquotesingle{}, \textquotesingle{}Ana Morales\textquotesingle{}, \textquotesingle{}Consulta\textquotesingle{}, 12.5}\\
 Resultado esperado & Detalle termina en \textquotesingle{}\$12.50 en efectivo\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca paymentSuccess() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-19-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca paymentSuccess() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{detalle: \textquotesingle{}Ana Morales · Consulta · \$12.50 en efectivo\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,125 ms\\
+Tiempo de ejecución & 0,095 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-20-CP-01}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-20-CP-01\\
 Nombre & Nuevo servicio\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el formulario de alta de servicio.\\
 Módulo o función & PU-20 / serviceForm()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_SV1\textquotesingle{}}\\
 Resultado esperado & Título \textquotesingle{}Nuevo servicio\textquotesingle{}; Fluorización; precio \textquotesingle{}0.00\textquotesingle{} $\rightarrow$ SERVICE\_PRICE\_PICK; Guardar $\rightarrow$ SERVICE\_INVALID\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-01 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca serviceForm() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-01 pruebas/unidades.test.mjs}. 2) El caso invoca serviceForm() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}Nuevo servicio\textquotesingle{}, nombre: \textquotesingle{}Fluorización\textquotesingle{}, precio: \textquotesingle{}0.00\textquotesingle{}, precioInvalido: false, enlacePrecio: \textquotesingle{}SERVICE\_PRICE\_PICK\textquotesingle{}, mensaje: null, guardar: \textquotesingle{}SERVICE\_INVALID\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,461 ms\\
+Tiempo de ejecución & 0,179 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-20-CP-02}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-20-CP-02\\
 Nombre & Precio cero rechazado\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el error de precio igual a cero.\\
 Módulo o función & PU-20 / serviceForm()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_SV2\textquotesingle{}, \textquotesingle{}invalid\textquotesingle{}}\\
 Resultado esperado & Precio en rojo; ayuda \textquotesingle{}El precio debe ser mayor que cero.\textquotesingle{}; mensaje \textquotesingle{}No se puede guardar un precio igual a cero.\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-02 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca serviceForm() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-02 pruebas/unidades.test.mjs}. 2) El caso invoca serviceForm() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{precioInvalido: true, ayuda: \textquotesingle{}El precio debe ser mayor que cero.\textquotesingle{}, mensaje: \textquotesingle{}No se puede guardar un precio igual a cero.\textquotesingle{}, guardar: \textquotesingle{}SERVICE\_INVALID\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,227 ms\\
+Tiempo de ejecución & 0,155 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-20-CP-03}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-20-CP-03\\
 Nombre & Precio válido\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que con precio válido se guarda en el catálogo.\\
 Módulo o función & PU-20 / serviceForm()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_SV3\textquotesingle{}, \textquotesingle{}valid\textquotesingle{}}\\
 Resultado esperado & Precio \textquotesingle{}25.00\textquotesingle{}; Guardar $\rightarrow$ SERVICE\_CATALOG\_SAVED\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-03 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca serviceForm() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-03 pruebas/unidades.test.mjs}. 2) El caso invoca serviceForm() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{precio: \textquotesingle{}25.00\textquotesingle{}, precioInvalido: false, guardar: \textquotesingle{}SERVICE\_CATALOG\_SAVED\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,191 ms\\
+Tiempo de ejecución & 0,145 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-20-CP-04}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-20-CP-04\\
 Nombre & Editar servicio\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar el modo de edición de un servicio existente.\\
 Módulo o función & PU-20 / serviceForm()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_SV4\textquotesingle{}, \textquotesingle{}edit\textquotesingle{}}\\
 Resultado esperado & Título \textquotesingle{}Editar servicio\textquotesingle{}; Limpieza dental; precio \textquotesingle{}35.00\textquotesingle{}; Guardar $\rightarrow$ P09\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-04 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca serviceForm() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-04 pruebas/unidades.test.mjs}. 2) El caso invoca serviceForm() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{titulo: \textquotesingle{}Editar servicio\textquotesingle{}, nombre: \textquotesingle{}Limpieza dental\textquotesingle{}, precio: \textquotesingle{}35.00\textquotesingle{}, guardar: \textquotesingle{}P09\textquotesingle{}\}}\\
 Estado & Aprobado\\
-Tiempo de ejecución & 0,189 ms\\
+Tiempo de ejecución & 0,152 ms\\
 Observaciones & Sin defectos observados.\\
 \bottomrule\end{tabularx}\end{table}
 
 \begin{table}[H]\centering\caption{Ficha del caso PU-20-CP-05}\small\renewcommand{\arraystretch}{1.25}\begin{tabularx}{\linewidth}{@{}p{3.8cm}>{\raggedright\arraybackslash}X@{}}\toprule Campo & Detalle\\ \midrule
 ID del caso & PU-20-CP-05\\
 Nombre & Navegación desde el precio en edición\\
-Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc sin modificar, cargado con el objeto figma simulado.\\
+Precondiciones & Node.js v25.9.0; code.js del commit 795c8fc, cargado sin cambios con figma simulado.\\
 Objetivo & Comprobar que al tocar el precio de un servicio en edición se sigue editando el mismo servicio.\\
 Módulo o función & PU-20 / serviceForm()\\
 Datos de entrada & \texttt{\textquotesingle{}PRUEBA\_SV5\textquotesingle{}, \textquotesingle{}edit\textquotesingle{} y la pantalla de destino del campo precio}\\
 Resultado esperado & El destino tiene título \textquotesingle{}Editar servicio\textquotesingle{} y nombre \textquotesingle{}Limpieza dental\textquotesingle{}\\
-Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-05 pruebas/unidades.test.mjs}. 2) El cargador ejecuta code.js con figma simulado. 3) El caso invoca serviceForm() con los datos de entrada. 4) Se compara lo obtenido con lo esperado; la consola indica si el caso pasó o falló.\\
+Pasos de ejecución & 1) En la raíz del repositorio, ejecutar \texttt{node -{}-test -{}-test-name-pattern=PU-20-CP-05 pruebas/unidades.test.mjs}. 2) El caso invoca serviceForm() y compara lo obtenido con lo esperado.\\
 Resultado obtenido & \texttt{\{destino: \textquotesingle{}SERVICE\_VALID\textquotesingle{}, tituloDestino: \textquotesingle{}Nuevo servicio\textquotesingle{}, nombreDestino: \textquotesingle{}Fluorización\textquotesingle{}\}}\\
 Estado & \textbf{Fallido}\\
-Tiempo de ejecución & 0,458 ms\\
+Tiempo de ejecución & 0,550 ms\\
 Observaciones & Defecto D-06 (funcional) registrado.\\
 \bottomrule\end{tabularx}\end{table}

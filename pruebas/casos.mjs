@@ -159,7 +159,8 @@ unidad('PU-08', 'pill', [
     ejecutar: (h) => { const p = h.padre(); h.u.pill(p, 'Cerrado', 0, 0, 102, 'gray'); return etiqueta(h, p); } },
   { tipo: 'Negativo', nombre: 'Estilo inexistente', obj: 'Comprobar que un estilo no definido usa el estilo por defecto (green), como hace button().',
     entrada: "p, 'Activo', 0, 0, 118, 'azul'", esp: 'Sin error; fondo greenbg y texto green', esperado: { lanzaError: false, fondo: 'greenbg', colorTexto: 'green' },
-    ejecutar: (h) => h.intentar(() => { const p = h.padre(); h.u.pill(p, 'Activo', 0, 0, 118, 'azul'); return etiqueta(h, p); }) },
+    ejecutar: (h) => h.intentar(() => { const p = h.padre(); h.u.pill(p, 'Activo', 0, 0, 118, 'azul'); return etiqueta(h, p); }),
+    obs: 'Causa del defecto D-03: colors[style] no tiene valor por defecto. El plugin solo usa estilos válidos, por lo que hoy está latente.' },
 ]);
 
 unidad('PU-09', 'panel', [
@@ -217,7 +218,8 @@ unidad('PU-11', 'cell', [
     ejecutar: (h) => { const p = h.padre(); h.u.cell(p, 'Atendida', 0, 0, 99, 'green'); return celda(h, p); } },
   { tipo: 'Negativo', nombre: 'Estilo de celda inexistente', obj: 'Comprobar que un estilo no definido no interrumpe el dibujo de la tabla.',
     entrada: "p, 'X', 0, 0, 99, 'azul'", esp: 'Sin error; se dibuja una etiqueta', esperado: { lanzaError: false, tipo: 'etiqueta' },
-    ejecutar: (h) => h.intentar(() => { const p = h.padre(); h.u.cell(p, 'X', 0, 0, 99, 'azul'); return celda(h, p); }) },
+    ejecutar: (h) => h.intentar(() => { const p = h.padre(); h.u.cell(p, 'X', 0, 0, 99, 'azul'); return celda(h, p); }),
+    obs: 'Mismo defecto D-03: cell() delega en pill() cualquier estilo distinto de plain y hereda su fallo.' },
 ]);
 
 const aviso = (h, p) => { const [r, t] = p.children; return { fondo: h.color(r.fills), alto: r.height, radio: r.cornerRadius, texto: t.characters, colorTexto: h.color(t.fills), fuente: t.fontName.style, textoX: t.x, textoY: t.y, textoAncho: t.width }; };

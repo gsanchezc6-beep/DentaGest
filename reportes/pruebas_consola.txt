@@ -1,278 +1,278 @@
-✔ PU-01-CP-01 Convierte un color de la paleta (1.8072ms)
-✔ PU-01-CP-02 Negro, valor mínimo (0.1507ms)
-✔ PU-01-CP-03 Blanco sin «#», valor máximo (0.0904ms)
-✖ PU-01-CP-04 Notación abreviada de 3 dígitos (0.9668ms)
-✖ PU-01-CP-05 Caracteres no hexadecimales (0.2788ms)
-✔ PU-02-CP-01 Relleno sólido blanco (0.1323ms)
-✔ PU-02-CP-02 Rellenos independientes (0.122ms)
-✔ PU-02-CP-03 Color ausente (0.1507ms)
-✔ PU-03-CP-01 Rectángulo con fondo, radio y borde (0.2575ms)
-✔ PU-03-CP-02 Sin fondo y valores por defecto (0.158ms)
-✔ PU-03-CP-03 Borde sin fondo (0.1125ms)
-✔ PU-04-CP-01 Marco completo (0.1437ms)
-✔ PU-04-CP-02 Valores por defecto (0.0817ms)
-✔ PU-04-CP-03 Marco como contenedor (0.0822ms)
-✔ PU-05-CP-01 Texto con valores por defecto (0.1058ms)
-✔ PU-05-CP-02 Alto mínimo con letra pequeña (0.0841ms)
-✔ PU-05-CP-03 Contenido numérico (0.0527ms)
-✔ PU-06-CP-01 Registra un enlace (0.0813ms)
-✔ PU-06-CP-02 Destino nulo (0.0568ms)
-✔ PU-06-CP-03 Destino vacío (0.0436ms)
-✔ PU-06-CP-04 Todos los enlaces del prototipo tienen destino (0.6211ms)
-✔ PU-07-CP-01 Botón primario por defecto (0.2359ms)
-✔ PU-07-CP-02 Botón secundario con destino (0.0949ms)
-✔ PU-07-CP-03 Botón de peligro (0.1073ms)
-✔ PU-07-CP-04 Estilo inexistente (0.1692ms)
-✔ PU-07-CP-05 Margen vertical mínimo del texto (0.0744ms)
-✔ PU-08-CP-01 Etiqueta verde por defecto (0.1194ms)
-✔ PU-08-CP-02 Etiqueta naranja de pendiente (0.4ms)
-✔ PU-08-CP-03 Etiqueta gris de cerrado (0.3012ms)
-✖ PU-08-CP-04 Estilo inexistente (0.4922ms)
-✔ PU-09-CP-01 Tarjeta con título (0.1696ms)
-✔ PU-09-CP-02 Título vacío (0.0948ms)
-✔ PU-09-CP-03 Título nulo (0.0677ms)
-✔ PU-10-CP-01 Campo con valor (0.2989ms)
-✔ PU-10-CP-02 Campo vacío (0.155ms)
-✔ PU-10-CP-03 Campo inválido con ayuda (0.1733ms)
-✔ PU-10-CP-04 Desplegable con destino y marcador (0.1299ms)
-✔ PU-11-CP-01 Celda de texto plano (0.1226ms)
-✔ PU-11-CP-02 Celda con etiqueta de estado (0.0959ms)
-✖ PU-11-CP-03 Estilo de celda inexistente (0.3812ms)
-✔ PU-12-CP-01 Mensaje de error por defecto (0.1695ms)
-✔ PU-12-CP-02 Mensaje informativo (0.1173ms)
-✔ PU-12-CP-03 Tipo no previsto (0.1053ms)
-✔ PU-13-CP-01 Formulario vacío (0.0589ms)
-✔ PU-13-CP-02 Cita lista para agendar (0.0367ms)
-✔ PU-13-CP-03 Horario ocupado (0.031ms)
-✔ PU-13-CP-04 Hora de almuerzo (0.0429ms)
-✔ PU-13-CP-05 Otra paciente (0.0333ms)
-✔ PU-13-CP-06 Menú en minúsculas (0.03ms)
-✔ PU-13-CP-07 Todas las claves tienen pantalla (0.1383ms)
-✔ PU-14-CP-01 Pantalla completa (0.3292ms)
-✔ PU-14-CP-02 Valores por defecto (0.1831ms)
-✔ PU-14-CP-03 Sección inexistente (0.1324ms)
-✔ PU-14-CP-04 Claves únicas en el prototipo (0.0578ms)
-✔ PU-15-CP-01 Cita en horario libre (0.5576ms)
-✔ PU-15-CP-02 Cita superpuesta (0.3827ms)
-✔ PU-15-CP-03 Cita en el almuerzo (0.326ms)
-✔ PU-15-CP-04 Campos obligatorios vacíos (0.3099ms)
-✔ PU-15-CP-05 Atención sin cita (2.4962ms)
-✔ PU-15-CP-06 Menú de horas (0.3364ms)
-✖ PU-15-CP-07 Confirmación de otra paciente (0.4358ms)
-✔ PU-16-CP-01 Recordatorio pendiente de María (0.1888ms)
-✔ PU-16-CP-02 Recordatorio ya enviado de Pablo (0.1427ms)
-✔ PU-16-CP-03 El otro recordatorio ya se envió (0.123ms)
-✔ PU-16-CP-04 Texto del mensaje de WhatsApp (0.1143ms)
-✔ PU-17-CP-01 Cobro inicial sin monto (0.3276ms)
-✔ PU-17-CP-02 Monto válido (0.3654ms)
-✔ PU-17-CP-03 Monto cero rechazado (0.3133ms)
-✔ PU-17-CP-04 Monto cero aún no enviado (0.3937ms)
-✔ PU-17-CP-05 Cobro de Carla Torres (0.2924ms)
-✔ PU-17-CP-06 Tratamiento de varias sesiones (0.265ms)
-✔ PU-18-CP-01 Selector de monto de Ana (0.1759ms)
-✔ PU-18-CP-02 Selector de monto de Carla (0.1887ms)
-✖ PU-18-CP-03 Servicio coherente con la pantalla de cobro (0.367ms)
-✔ PU-19-CP-01 Confirmación con valores por defecto (0.2176ms)
-✔ PU-19-CP-02 Confirmación de Carla (0.1618ms)
-✔ PU-19-CP-03 Formato de importe con decimales (0.1249ms)
-✔ PU-20-CP-01 Nuevo servicio (0.4613ms)
-✔ PU-20-CP-02 Precio cero rechazado (0.227ms)
-✔ PU-20-CP-03 Precio válido (0.1909ms)
-✔ PU-20-CP-04 Editar servicio (0.1892ms)
-✖ PU-20-CP-05 Navegación desde el precio en edición (0.4584ms)
-ℹ tests 82
-ℹ suites 0
-ℹ pass 75
-ℹ fail 7
-ℹ cancelled 0
-ℹ skipped 0
-ℹ todo 0
-ℹ duration_ms 194.1318
+[32m✔ PU-01-CP-01 Convierte un color de la paleta [90m(1.5849ms)[39m[39m
+[32m✔ PU-01-CP-02 Negro, valor mínimo [90m(0.1156ms)[39m[39m
+[32m✔ PU-01-CP-03 Blanco sin «#», valor máximo [90m(0.0766ms)[39m[39m
+[31m✖ PU-01-CP-04 Notación abreviada de 3 dígitos [90m(0.9698ms)[39m[39m
+[31m✖ PU-01-CP-05 Caracteres no hexadecimales [90m(0.2871ms)[39m[39m
+[32m✔ PU-02-CP-01 Relleno sólido blanco [90m(0.134ms)[39m[39m
+[32m✔ PU-02-CP-02 Rellenos independientes [90m(0.1244ms)[39m[39m
+[32m✔ PU-02-CP-03 Color ausente [90m(0.4208ms)[39m[39m
+[32m✔ PU-03-CP-01 Rectángulo con fondo, radio y borde [90m(0.2735ms)[39m[39m
+[32m✔ PU-03-CP-02 Sin fondo y valores por defecto [90m(0.1624ms)[39m[39m
+[32m✔ PU-03-CP-03 Borde sin fondo [90m(0.1212ms)[39m[39m
+[32m✔ PU-04-CP-01 Marco completo [90m(0.1053ms)[39m[39m
+[32m✔ PU-04-CP-02 Valores por defecto [90m(0.0869ms)[39m[39m
+[32m✔ PU-04-CP-03 Marco como contenedor [90m(0.0781ms)[39m[39m
+[32m✔ PU-05-CP-01 Texto con valores por defecto [90m(0.1059ms)[39m[39m
+[32m✔ PU-05-CP-02 Alto mínimo con letra pequeña [90m(0.1432ms)[39m[39m
+[32m✔ PU-05-CP-03 Contenido numérico [90m(0.0979ms)[39m[39m
+[32m✔ PU-06-CP-01 Registra un enlace [90m(0.1103ms)[39m[39m
+[32m✔ PU-06-CP-02 Destino nulo [90m(0.058ms)[39m[39m
+[32m✔ PU-06-CP-03 Destino vacío [90m(0.0456ms)[39m[39m
+[32m✔ PU-06-CP-04 Todos los enlaces del prototipo tienen destino [90m(0.4063ms)[39m[39m
+[32m✔ PU-07-CP-01 Botón primario por defecto [90m(0.182ms)[39m[39m
+[32m✔ PU-07-CP-02 Botón secundario con destino [90m(0.0941ms)[39m[39m
+[32m✔ PU-07-CP-03 Botón de peligro [90m(0.1034ms)[39m[39m
+[32m✔ PU-07-CP-04 Estilo inexistente [90m(0.153ms)[39m[39m
+[32m✔ PU-07-CP-05 Margen vertical mínimo del texto [90m(0.0777ms)[39m[39m
+[32m✔ PU-08-CP-01 Etiqueta verde por defecto [90m(0.1238ms)[39m[39m
+[32m✔ PU-08-CP-02 Etiqueta naranja de pendiente [90m(0.088ms)[39m[39m
+[32m✔ PU-08-CP-03 Etiqueta gris de cerrado [90m(0.0858ms)[39m[39m
+[31m✖ PU-08-CP-04 Estilo inexistente [90m(0.3382ms)[39m[39m
+[32m✔ PU-09-CP-01 Tarjeta con título [90m(0.1445ms)[39m[39m
+[32m✔ PU-09-CP-02 Título vacío [90m(0.0944ms)[39m[39m
+[32m✔ PU-09-CP-03 Título nulo [90m(0.0686ms)[39m[39m
+[32m✔ PU-10-CP-01 Campo con valor [90m(0.2718ms)[39m[39m
+[32m✔ PU-10-CP-02 Campo vacío [90m(0.146ms)[39m[39m
+[32m✔ PU-10-CP-03 Campo inválido con ayuda [90m(0.1517ms)[39m[39m
+[32m✔ PU-10-CP-04 Desplegable con destino y marcador [90m(0.1178ms)[39m[39m
+[32m✔ PU-11-CP-01 Celda de texto plano [90m(0.1112ms)[39m[39m
+[32m✔ PU-11-CP-02 Celda con etiqueta de estado [90m(0.1784ms)[39m[39m
+[31m✖ PU-11-CP-03 Estilo de celda inexistente [90m(0.317ms)[39m[39m
+[32m✔ PU-12-CP-01 Mensaje de error por defecto [90m(0.5744ms)[39m[39m
+[32m✔ PU-12-CP-02 Mensaje informativo [90m(0.1568ms)[39m[39m
+[32m✔ PU-12-CP-03 Tipo no previsto [90m(0.1168ms)[39m[39m
+[32m✔ PU-13-CP-01 Formulario vacío [90m(0.0536ms)[39m[39m
+[32m✔ PU-13-CP-02 Cita lista para agendar [90m(0.0337ms)[39m[39m
+[32m✔ PU-13-CP-03 Horario ocupado [90m(0.0242ms)[39m[39m
+[32m✔ PU-13-CP-04 Hora de almuerzo [90m(0.0411ms)[39m[39m
+[32m✔ PU-13-CP-05 Otra paciente [90m(0.0294ms)[39m[39m
+[32m✔ PU-13-CP-06 Menú en minúsculas [90m(0.027ms)[39m[39m
+[32m✔ PU-13-CP-07 Todas las claves tienen pantalla [90m(0.1408ms)[39m[39m
+[32m✔ PU-14-CP-01 Pantalla completa [90m(0.3142ms)[39m[39m
+[32m✔ PU-14-CP-02 Valores por defecto [90m(0.1598ms)[39m[39m
+[32m✔ PU-14-CP-03 Sección inexistente [90m(0.1639ms)[39m[39m
+[32m✔ PU-14-CP-04 Claves únicas en el prototipo [90m(0.082ms)[39m[39m
+[32m✔ PU-15-CP-01 Cita en horario libre [90m(0.4917ms)[39m[39m
+[32m✔ PU-15-CP-02 Cita superpuesta [90m(0.3354ms)[39m[39m
+[32m✔ PU-15-CP-03 Cita en el almuerzo [90m(0.2996ms)[39m[39m
+[32m✔ PU-15-CP-04 Campos obligatorios vacíos [90m(0.2739ms)[39m[39m
+[32m✔ PU-15-CP-05 Atención sin cita [90m(2.2732ms)[39m[39m
+[32m✔ PU-15-CP-06 Menú de horas [90m(0.3015ms)[39m[39m
+[31m✖ PU-15-CP-07 Confirmación de otra paciente [90m(0.3762ms)[39m[39m
+[32m✔ PU-16-CP-01 Recordatorio pendiente de María [90m(0.1883ms)[39m[39m
+[32m✔ PU-16-CP-02 Recordatorio ya enviado de Pablo [90m(0.1255ms)[39m[39m
+[32m✔ PU-16-CP-03 El otro recordatorio ya se envió [90m(0.1816ms)[39m[39m
+[32m✔ PU-16-CP-04 Texto del mensaje de WhatsApp [90m(0.1379ms)[39m[39m
+[32m✔ PU-17-CP-01 Cobro inicial sin monto [90m(0.2829ms)[39m[39m
+[32m✔ PU-17-CP-02 Monto válido [90m(0.2351ms)[39m[39m
+[32m✔ PU-17-CP-03 Monto cero rechazado [90m(0.2098ms)[39m[39m
+[32m✔ PU-17-CP-04 Monto cero aún no enviado [90m(0.3457ms)[39m[39m
+[32m✔ PU-17-CP-05 Cobro de Carla Torres [90m(0.2376ms)[39m[39m
+[32m✔ PU-17-CP-06 Tratamiento de varias sesiones [90m(0.2252ms)[39m[39m
+[32m✔ PU-18-CP-01 Selector de monto de Ana [90m(0.1583ms)[39m[39m
+[32m✔ PU-18-CP-02 Selector de monto de Carla [90m(0.1628ms)[39m[39m
+[31m✖ PU-18-CP-03 Servicio coherente con la pantalla de cobro [90m(0.297ms)[39m[39m
+[32m✔ PU-19-CP-01 Confirmación con valores por defecto [90m(0.1485ms)[39m[39m
+[32m✔ PU-19-CP-02 Confirmación de Carla [90m(0.1163ms)[39m[39m
+[32m✔ PU-19-CP-03 Formato de importe con decimales [90m(0.0949ms)[39m[39m
+[32m✔ PU-20-CP-01 Nuevo servicio [90m(0.1789ms)[39m[39m
+[32m✔ PU-20-CP-02 Precio cero rechazado [90m(0.155ms)[39m[39m
+[32m✔ PU-20-CP-03 Precio válido [90m(0.1446ms)[39m[39m
+[32m✔ PU-20-CP-04 Editar servicio [90m(0.1521ms)[39m[39m
+[31m✖ PU-20-CP-05 Navegación desde el precio en edición [90m(0.5497ms)[39m[39m
+[34mℹ tests 82[39m
+[34mℹ suites 0[39m
+[34mℹ pass 75[39m
+[34mℹ fail 7[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 134.445[39m
 
-✖ failing tests:
+[31m✖ failing tests:[39m
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-01-CP-04 Notación abreviada de 3 dígitos (0.9668ms)
+[31m✖ PU-01-CP-04 Notación abreviada de 3 dígitos [90m(0.9698ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   b: NaN,
-  +   g: 0.058823529411764705,
-  -   b: 1,
-  -   g: 1,
-      r: 1
-    }
+  [39m  {
+  [32m+[39m   b: NaN,
+  [32m+[39m   g: 0.058823529411764705,
+  [31m-[39m   b: 1,
+  [31m-[39m   g: 1,
+  [39m    r: 1
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { r: 1, g: 0.058823529411764705, b: NaN },
-    expected: { r: 1, g: 1, b: 1 },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { r: [33m1[39m, g: [33m0.058823529411764705[39m, b: [33mNaN[39m },
+    expected: { r: [33m1[39m, g: [33m1[39m, b: [33m1[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-01-CP-05 Caracteres no hexadecimales (0.2788ms)
+[31m✖ PU-01-CP-05 Caracteres no hexadecimales [90m(0.2871ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   lanzaError: false
-  -   lanzaError: true
-    }
+  [39m  {
+  [32m+[39m   lanzaError: false
+  [31m-[39m   lanzaError: true
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { lanzaError: false },
-    expected: { lanzaError: true },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { lanzaError: [33mfalse[39m },
+    expected: { lanzaError: [33mtrue[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-08-CP-04 Estilo inexistente (0.4922ms)
+[31m✖ PU-08-CP-04 Estilo inexistente [90m(0.3382ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   colorTexto: undefined,
-  +   fondo: undefined,
-  +   lanzaError: true
-  -   colorTexto: 'green',
-  -   fondo: 'greenbg',
-  -   lanzaError: false
-    }
+  [39m  {
+  [32m+[39m   colorTexto: undefined,
+  [32m+[39m   fondo: undefined,
+  [32m+[39m   lanzaError: true
+  [31m-[39m   colorTexto: 'green',
+  [31m-[39m   fondo: 'greenbg',
+  [31m-[39m   lanzaError: false
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { lanzaError: true, fondo: undefined, colorTexto: undefined },
-    expected: { lanzaError: false, fondo: 'greenbg', colorTexto: 'green' },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { lanzaError: [33mtrue[39m, fondo: [90mundefined[39m, colorTexto: [90mundefined[39m },
+    expected: { lanzaError: [33mfalse[39m, fondo: [32m'greenbg'[39m, colorTexto: [32m'green'[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-11-CP-03 Estilo de celda inexistente (0.3812ms)
+[31m✖ PU-11-CP-03 Estilo de celda inexistente [90m(0.317ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   lanzaError: true,
-  +   tipo: undefined
-  -   lanzaError: false,
-  -   tipo: 'etiqueta'
-    }
+  [39m  {
+  [32m+[39m   lanzaError: true,
+  [32m+[39m   tipo: undefined
+  [31m-[39m   lanzaError: false,
+  [31m-[39m   tipo: 'etiqueta'
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { lanzaError: true, tipo: undefined },
-    expected: { lanzaError: false, tipo: 'etiqueta' },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { lanzaError: [33mtrue[39m, tipo: [90mundefined[39m },
+    expected: { lanzaError: [33mfalse[39m, tipo: [32m'etiqueta'[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-15-CP-07 Confirmación de otra paciente (0.4358ms)
+[31m✖ PU-15-CP-07 Confirmación de otra paciente [90m(0.3762ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   contienePaciente: false
-  -   contienePaciente: true
-    }
+  [39m  {
+  [32m+[39m   contienePaciente: false
+  [31m-[39m   contienePaciente: true
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { contienePaciente: false },
-    expected: { contienePaciente: true },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { contienePaciente: [33mfalse[39m },
+    expected: { contienePaciente: [33mtrue[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-18-CP-03 Servicio coherente con la pantalla de cobro (0.367ms)
+[31m✖ PU-18-CP-03 Servicio coherente con la pantalla de cobro [90m(0.297ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   coinciden: false
-  -   coinciden: true
-    }
+  [39m  {
+  [32m+[39m   coinciden: false
+  [31m-[39m   coinciden: true
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { coinciden: false },
-    expected: { coinciden: true },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { coinciden: [33mfalse[39m },
+    expected: { coinciden: [33mtrue[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
 
 test at pruebas\unidades.test.mjs:20:3
-✖ PU-20-CP-05 Navegación desde el precio en edición (0.4584ms)
+[31m✖ PU-20-CP-05 Navegación desde el precio en edición [90m(0.5497ms)[39m[39m
   AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
-  + actual - expected
+  [32m+ actual[39m [31m- expected[39m
   
-    {
-  +   nombreDestino: 'Fluorización',
-  +   tituloDestino: 'Nuevo servicio'
-  -   nombreDestino: 'Limpieza dental',
-  -   tituloDestino: 'Editar servicio'
-    }
+  [39m  {
+  [32m+[39m   nombreDestino: 'Fluorización',
+  [32m+[39m   tituloDestino: 'Nuevo servicio'
+  [31m-[39m   nombreDestino: 'Limpieza dental',
+  [31m-[39m   tituloDestino: 'Editar servicio'
+  [39m  }
   
-      at TestContext.<anonymous> (file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/pruebas/unidades.test.mjs:23:12)
-      at Test.runInAsyncScope (node:async_hooks:226:14)
-      at Test.run (node:internal/test_runner/test:1201:25)
-      at Test.processPendingSubtests (node:internal/test_runner/test:831:18)
-      at Test.postRun (node:internal/test_runner/test:1330:19)
-      at Test.run (node:internal/test_runner/test:1258:12)
-      at async Test.processPendingSubtests (node:internal/test_runner/test:831:7) {
-    generatedMessage: true,
-    code: 'ERR_ASSERTION',
-    actual: { tituloDestino: 'Nuevo servicio', nombreDestino: 'Fluorización' },
-    expected: { tituloDestino: 'Editar servicio', nombreDestino: 'Limpieza dental' },
-    operator: 'deepStrictEqual',
-    diff: 'simple'
+      at TestContext.<anonymous> [90m(file:///F:/Documentos%20UTEQ/Tareas%20materias/VV/Analisis%20estatico/DentaGest/[39mpruebas/unidades.test.mjs:23:12[90m)[39m
+  [90m    at Test.runInAsyncScope (node:async_hooks:226:14)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1201:25)[39m
+  [90m    at Test.processPendingSubtests (node:internal/test_runner/test:831:18)[39m
+  [90m    at Test.postRun (node:internal/test_runner/test:1330:19)[39m
+  [90m    at Test.run (node:internal/test_runner/test:1258:12)[39m
+  [90m    at async Test.processPendingSubtests (node:internal/test_runner/test:831:7)[39m {
+    generatedMessage: [33mtrue[39m,
+    code: [32m'ERR_ASSERTION'[39m,
+    actual: { tituloDestino: [32m'Nuevo servicio'[39m, nombreDestino: [32m'Fluorización'[39m },
+    expected: { tituloDestino: [32m'Editar servicio'[39m, nombreDestino: [32m'Limpieza dental'[39m },
+    operator: [32m'deepStrictEqual'[39m,
+    diff: [32m'simple'[39m
   }
